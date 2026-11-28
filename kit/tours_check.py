@@ -47,6 +47,9 @@ MAX_START_KM = 30.0                               # flight: from the start to th
 MAX_TOTAL_KM = {"flight": 600.0, "sub": 3000.0}
 MIN_STOPS_PER_LANG = 3                            # fewer stops with an article → hidden in that language
 MAX_TITLE, MAX_SUMMARY, MAX_NOTE, MAX_AUTHOR = 80, 300, 220, 60
+# Themes (1 or 2 per tour) and era (optional): fixed lists, translated in Offlined and on the website
+THEMES = ["history", "art", "nature", "science", "religion", "coast", "cities", "culture"]
+ERAS = ["prehistory", "ancient", "medieval", "early_modern", "c19", "c20"]
 SLUG_RX = re.compile(r"^[a-z0-9_]{2,40}$")
 LOGIN_RX = re.compile(r"^[a-z0-9_]{1,39}$")
 QID_RX = re.compile(r"^Q[1-9][0-9]{0,11}$")
@@ -161,7 +164,7 @@ def check(data, rep: Report) -> dict:
     stats = {"game": None, "stops": 0, "km": 0.0, "minutes": 0}
     if data.get("format") != FORMAT:
         rep.err(f"«format» must be \"{FORMAT}\".")
-    allowed = {"format", "slug", "game", "author", "license", "i18n", "start", "stops"}
+    allowed = {"format", "slug", "game", "author", "license", "themes", "era", "i18n", "start", "stops"}
     extra = set(data) - allowed
     if extra:
         rep.err(f"Unknown keys at the top: {', '.join(sorted(extra))} (allowed: {', '.join(sorted(allowed))}).")
@@ -179,6 +182,11 @@ def check(data, rep: Report) -> dict:
     if "license" in data and data["license"] not in LICENSES:
         rep.err(f"«license» must be one of: {', '.join(LICENSES)} (or be left out: you choose it in the form).")
     check_i18n_block(data.get("i18n"), rep, "i18n", {"title": (3, MAX_TITLE), "summary": (10, MAX_SUMMARY)})
+    th = data.get("themes")
+    if not isinstance(th, list) or not 1 <= len(th) <= 2 or any(t not in THEMES for t in th) or len(set(th)) != len(th):
+        rep.err(f"«themes» must be a list of 1 or 2 of: {', '.join(THEMES)}.")
+    if "era" in data and data["era"] not in ERAS:
+        rep.err(f"«era» must be one of: {', '.join(ERAS)} (or be left out).")
 
     start = data.get("start")
     if start is not None:
@@ -206,10 +214,19 @@ def check(data, rep: Report) -> dict:
             rep.err(f"{where}: must be an object.")
             continue
         if game == "flight":
-            extra = set(s) - {"qid", "lat", "lon", "type", "note"}
+            extra = set(s) - {"qid", "title", "lang", "lat", "lon", "type", "note"}
             key = s.get("qid")
-            if not isinstance(key, str) or not QID_RX.match(key):
-                rep.err(f"{where}: «qid» must be a Wikidata id like \"Q207281\".")
+            if "qid" in s:
+                if not isinstance(key, str) or not QID_RX.match(key):
+                    rep.err(f"{where}: «qid» must be a Wikidata id like \"Q207281\".")
+                if "title" in s or "lang" in s:
+                    rep.err(f"{where}: use «qid» or «title» + «lang», not both.")
+            else:
+                # Offlined exports the stop by its Wikipedia article (no internet); the bot finds the qid
+                t = clean_text(s.get("title"))
+                key = f"{s.get('lang')}:{t}"
+                if not t or len(t) > 250 or BAD_CHARS.search(t) or "#" in t or s.get("lang") not in LANGS:
+                    rep.err(f"{where}: needs «qid» (a Wikidata id) or «title» (a Wikipedia article) + «lang» (one of the 10 languages).")
             if not _num(s.get("lat")) or not _num(s.get("lon")) or not -85 <= s["lat"] <= 85 or not -180 <= s["lon"] <= 180:
                 rep.err(f"{where}: «lat» and «lon» (decimal degrees) are required.")
             else:
@@ -303,8 +320,51 @@ def wikidata(qids: list[str]) -> dict:
                 if isinstance(v, dict) and _num(v.get("latitude")):
                     coord = (v["latitude"], v["longitude"])
                     break
-            out[asked] = {"missing": False, "titles": titles, "coord": coord,
+            country = None
+            for c in (e.get("claims") or {}).get("P17", []):
+                v = ((c.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+                if isinstance(v, dict) and str(v.get("id", "")).startswith("Q"):
+                    country = v["id"]
+                    break
+            out[asked] = {"missing": False, "titles": titles, "coord": coord, "country": country,
                           "redirect": e["id"] if e.get("id") != asked else None}
+    return out
+
+
+def titles_to_qids(pairs: list[tuple[str, str]]) -> dict:
+    """{(lang, title): qid | None} for Wikipedia articles (redirects followed by Wikidata)."""
+    out = {}
+    by_lang: dict = {}
+    for lang, t in pairs:
+        by_lang.setdefault(lang, []).append(t)
+    for lang, titles in by_lang.items():
+        for i in range(0, len(titles), 50):
+            part = titles[i:i + 50]
+            q = urllib.parse.urlencode({"action": "wbgetentities", "sites": f"{lang}wiki", "titles": "|".join(part),
+                                        "props": "sitelinks", "sitefilter": f"{lang}wiki", "format": "json"})
+            ents = (_get_json(f"{WIKIDATA_API}?{q}").get("entities") or {}).values()
+            found = {}
+            for e in ents:
+                t = ((e.get("sitelinks") or {}).get(f"{lang}wiki") or {}).get("title")
+                if t and str(e.get("id", "")).startswith("Q"):
+                    found[t.replace("_", " ").casefold()] = e["id"]
+            for t in part:
+                out[(lang, t)] = found.get(t.replace("_", " ").casefold())
+    return out
+
+
+def country_codes(qids: set) -> dict:
+    """{country qid: ISO 3166-1 alpha-2} (Wikidata P297)."""
+    out = {}
+    qids = sorted(q for q in qids if q)
+    for i in range(0, len(qids), 50):
+        q = urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(qids[i:i + 50]), "props": "claims", "format": "json"})
+        for e in (_get_json(f"{WIKIDATA_API}?{q}").get("entities") or {}).values():
+            for c in (e.get("claims") or {}).get("P297", []):
+                v = (c.get("mainsnak") or {}).get("datavalue", {}).get("value")
+                if isinstance(v, str) and re.fullmatch(r"[A-Z]{2}", v):
+                    out[e["id"]] = v.lower()
+                    break
     return out
 
 
@@ -331,6 +391,28 @@ def resolve(data: dict, rep: Report) -> list[dict] | None:
     out = []
     try:
         if game == "flight":
+            # Stops given by their Wikipedia article (as Offlined exports them): find the Wikidata id.
+            # The stop in `data` is rewritten with its qid, so the bot commits it that way.
+            by_title = [(s["lang"], clean_text(s["title"])) for s in stops if "qid" not in s]
+            if by_title:
+                found = titles_to_qids(by_title)
+                for i, s in enumerate(stops, 1):
+                    if "qid" in s:
+                        continue
+                    q = found.get((s["lang"], clean_text(s["title"])))
+                    if not q:
+                        rep.err(f"stop {i}: there is no article «{s['title']}» in the {LANG_NAMES[s['lang']]} Wikipedia "
+                                "(or it has no Wikidata item).")
+                        continue
+                    s["qid"] = q
+                    s.pop("title", None)
+                    s.pop("lang", None)
+                if not rep.ok:
+                    return None
+                dup = [q for q in {s["qid"] for s in stops} if sum(1 for s in stops if s["qid"] == q) > 1]
+                if dup:
+                    rep.err(f"Some stops are the same place: {', '.join(dup)}.")
+                    return None
             wd = wikidata([s["qid"] for s in stops])
             for i, s in enumerate(stops, 1):
                 w = wd.get(s["qid"]) or {"missing": True}
@@ -350,7 +432,7 @@ def resolve(data: dict, rep: Report) -> list[dict] | None:
                 else:
                     rep.warn(f"stop {i}: {s['qid']} has no coordinates in Wikidata; the reviewer will check the position by hand.")
                 out.append({"qid": s["qid"], "lat": round(s["lat"], 6), "lon": round(s["lon"], 6),
-                            "type": s.get("type") or "landmark", "titles": w["titles"]}
+                            "type": s.get("type") or "landmark", "titles": w["titles"], "_country": w.get("country")}
                            | ({"note": {l: clean_text(s["note"][l]) for l in LANGS}} if s.get("note") else {}))
         else:
             models = sea3d()
@@ -381,6 +463,23 @@ def resolve(data: dict, rep: Report) -> list[dict] | None:
         elif game == "flight" and per[l] < len(out):
             rep.warn(f"{LANG_NAMES[l]}: {len(out) - per[l]} stop(s) without an article; they are skipped in this language.")
     return out
+
+
+def countries_of(resolved: list[dict]) -> list[str]:
+    """ISO codes of the countries the tour goes through (Wikidata P17 of its stops), most stops first.
+    Removes the internal «_country» key from the stops."""
+    qs = [s.pop("_country", None) for s in resolved]
+    if not any(qs):
+        return []
+    try:
+        codes = country_codes(set(qs))
+    except Exception:
+        return []
+    count: dict = {}
+    for q in qs:
+        if q in codes:
+            count[codes[q]] = count.get(codes[q], 0) + 1
+    return sorted(count, key=lambda c: -count[c])
 
 
 def langs_of(resolved: list[dict], game: str) -> dict:
@@ -444,12 +543,15 @@ def site(repo: Path, out: Path) -> int:
         start = data.get("start")
         if game == "flight" and not start:
             start = default_start(resolved)
+        countries = countries_of(resolved) if game == "flight" else []
         tour = {"format": FORMAT, "id": tid, "game": game, "author": clean_text(data["author"]),
                 "github": sub.get("github") or m.group(1), "license": LICENSES[data["license"]][0],
+                "themes": data["themes"], "era": data.get("era"), "countries": countries,
                 "i18n": i18n, "start": start, "stops": resolved}
         dst = ddir / "tours" / f"{tid}.json"
         dst.write_text(json.dumps(tour, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         entry = {"id": tid, "game": game, "author": tour["author"], "github": tour["github"], "i18n": i18n,
+                 "themes": tour["themes"], "era": tour["era"], "countries": countries,
                  "stops": len(resolved), "langs": langs_of(resolved, game), "km": stats["km"], "minutes": stats["minutes"],
                  "center": [round(sum(s["lat"] for s in resolved) / len(resolved), 4), round(sum(s["lon"] for s in resolved) / len(resolved), 4)],
                  "date": sub.get("date") or "", "issue": sub.get("issue"), "license": tour["license"],

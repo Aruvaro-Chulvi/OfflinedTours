@@ -1,0 +1,194 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "madrid_borbonico",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "early_modern",
+ "i18n": {
+  "en": {
+   "title": "Bourbon Madrid (1600–1800)",
+   "summary": "From the centre of Madrid to El Escorial along the roads of the kings: the palace built after the fire of 1734, the royal guards’ barracks, the gate to the hunting grounds of El Pardo, an unfinished dam of Carlos III and the little palaces of the princes."
+  },
+  "es": {
+   "title": "Madrid borbónico (1600–1800)",
+   "summary": "Del centro de Madrid a El Escorial por los caminos de los reyes: el palacio levantado tras el incendio de 1734, el cuartel de la guardia real, la puerta del monte de El Pardo, una presa inacabada de Carlos III y las casitas de los príncipes."
+  },
+  "fr": {
+   "title": "Le Madrid des Bourbons (1600–1800)",
+   "summary": "Du centre de Madrid à l’Escurial par les routes des rois : le palais bâti après l’incendie de 1734, la caserne de la garde royale, la porte des chasses du Pardo, un barrage inachevé de Charles III et les petites maisons des princes."
+  },
+  "pt": {
+   "title": "Madrid dos Bourbons (1600–1800)",
+   "summary": "Do centro de Madrid ao Escorial pelos caminhos dos reis: o palácio erguido após o incêndio de 1734, o quartel da guarda real, a porta da coutada de El Pardo, uma barragem inacabada de Carlos III e as pequenas casas dos príncipes."
+  },
+  "it": {
+   "title": "La Madrid dei Borbone (1600–1800)",
+   "summary": "Dal centro di Madrid all’Escorial lungo le strade dei re: il palazzo costruito dopo l’incendio del 1734, la caserma della guardia reale, la porta della riserva di caccia di El Pardo, una diga incompiuta di Carlo III e le casette dei principi."
+  },
+  "de": {
+   "title": "Das bourbonische Madrid (1600–1800)",
+   "summary": "Vom Zentrum Madrids zum Escorial auf den Wegen der Könige: der nach dem Brand von 1734 erbaute Palast, die Kaserne der königlichen Garde, das Tor zum Jagdrevier El Pardo, ein unvollendeter Staudamm Karls III. und die Lustschlösschen der Prinzen."
+  },
+  "ru": {
+   "title": "Мадрид Бурбонов (1600–1800)",
+   "summary": "Из центра Мадрида в Эскориал по дорогам королей: дворец, построенный после пожара 1734 года, казармы королевской гвардии, ворота охотничьих угодий Эль-Пардо, недостроенная плотина Карла III и маленькие дворцы принцев."
+  },
+  "zh": {
+   "title": "波旁王朝的马德里（1600–1800）",
+   "summary": "沿着国王们走过的道路，从马德里市中心飞往埃斯科里亚尔：1734年大火后重建的王宫、皇家卫队兵营、帕尔多狩猎林的大门、卡洛斯三世未完工的水坝，以及王子们的小宫殿。"
+  },
+  "hi": {
+   "title": "बूर्बों राजवंश का मैड्रिड (1600–1800)",
+   "summary": "राजाओं के रास्तों से मैड्रिड के केंद्र से एल एस्कोरियाल तक: 1734 की आग के बाद बना महल, शाही रक्षकों की छावनी, एल पार्दो के शिकारगाह का द्वार, कार्लोस तृतीय का अधूरा बाँध और राजकुमारों के छोटे महल।"
+  },
+  "ar": {
+   "title": "مدريد في عهد آل بوربون (1600–1800)",
+   "summary": "من وسط مدريد إلى الإسكوريال عبر طرق الملوك: القصر الذي شُيّد بعد حريق 1734، وثكنة الحرس الملكي، وبوابة غابة الصيد في إل باردو، وسدّ لم يكتمل من عهد كارلوس الثالث، والقصور الصغيرة للأمراء."
+  }
+ },
+ "start": {
+  "lat": 40.441,
+  "lon": -3.7055,
+  "alt": 400,
+  "heading": 195
+ },
+ "stops": [
+  {
+   "qid": "Q1326261",
+   "lat": 40.42339,
+   "lon": -3.71223,
+   "type": "landmark",
+   "note": {
+    "en": "Here stood a big convent begun under Carlos III for friars who never moved in; it became the San Gil barracks and was knocked down in 1908–1909 to make room for this square.",
+    "es": "Aquí hubo un gran convento iniciado en tiempos de Carlos III para unos frailes que nunca llegaron a vivir en él; fue el cuartel de San Gil y se derribó en 1908–1909 para abrir esta plaza.",
+    "fr": "Ici se dressait un grand couvent commencé sous Charles III pour des moines qui n’y vécurent jamais ; devenu la caserne de San Gil, il fut démoli en 1908–1909 pour ouvrir cette place.",
+    "pt": "Aqui houve um grande convento iniciado no tempo de Carlos III para frades que nunca lá viveram; tornou-se o quartel de San Gil e foi demolido em 1908–1909 para abrir esta praça.",
+    "it": "Qui sorgeva un grande convento iniziato sotto Carlo III per frati che non vi abitarono mai; divenne la caserma di San Gil e fu demolito nel 1908–1909 per aprire questa piazza.",
+    "de": "Hier stand ein unter Karl III. begonnenes großes Kloster, in das die Mönche nie einzogen; es wurde zur Kaserne San Gil und 1908–1909 abgerissen, um Platz für diesen Platz zu schaffen.",
+    "ru": "Здесь стоял большой монастырь, начатый при Карле III для монахов, которые так в него и не въехали; он стал казармой Сан-Хиль и был снесён в 1908–1909 годах ради этой площади.",
+    "zh": "这里曾有一座卡洛斯三世时期动工的大修道院，修士们却从未入住；它后来成了圣希尔兵营，并在1908至1909年被拆除，腾出地方建成这座广场。",
+    "hi": "यहाँ कार्लोस तृतीय के समय शुरू हुआ एक बड़ा मठ था, जिसमें भिक्षु कभी रहने नहीं आए; बाद में यह सान ख़िल छावनी बना और 1908–1909 में इस चौक के लिए गिरा दिया गया।",
+    "ar": "كان هنا دير كبير بُدئ بناؤه في عهد كارلوس الثالث لرهبان لم يسكنوه قط؛ صار ثكنة سان خيل، ثم هُدم في 1908–1909 لإفساح المكان لهذه الساحة."
+   }
+  },
+  {
+   "qid": "Q171517",
+   "lat": 40.41795,
+   "lon": -3.71431,
+   "type": "landmark",
+   "note": {
+    "en": "The old Alcázar that stood here burned down on Christmas Eve 1734; the palace built in its place has 3,418 rooms and is the largest royal palace in Western Europe.",
+    "es": "El viejo Alcázar que se alzaba aquí ardió en la Nochebuena de 1734; el palacio construido en su lugar tiene 3418 salas y es el palacio real más grande de Europa occidental.",
+    "fr": "Le vieil Alcázar qui se dressait ici brûla la veille de Noël 1734 ; le palais bâti à sa place compte 3 418 pièces et c’est le plus grand palais royal d’Europe occidentale.",
+    "pt": "O velho Alcázar que aqui existia ardeu na véspera de Natal de 1734; o palácio construído no seu lugar tem 3418 salas e é o maior palácio real da Europa Ocidental.",
+    "it": "Il vecchio Alcázar che sorgeva qui bruciò la vigilia di Natale del 1734; il palazzo costruito al suo posto ha 3418 stanze ed è il palazzo reale più grande dell’Europa occidentale.",
+    "de": "Der alte Alcázar, der hier stand, brannte an Heiligabend 1734 nieder; der an seiner Stelle erbaute Palast hat 3418 Räume und ist der größte Königspalast Westeuropas.",
+    "ru": "Старый Алькасар, стоявший здесь, сгорел в сочельник 1734 года; построенный на его месте дворец насчитывает 3418 залов и комнат — это самый большой королевский дворец Западной Европы.",
+    "zh": "原先矗立在这里的旧王城于1734年平安夜被大火焚毁；在原址新建的王宫有3418个房间，是西欧最大的王宫。",
+    "hi": "यहाँ खड़ा पुराना अलकाज़ार 1734 की क्रिसमस की पूर्व संध्या पर जल गया; उसकी जगह बने महल में 3,418 कमरे हैं और यह पश्चिमी यूरोप का सबसे बड़ा शाही महल है।",
+    "ar": "احترق القصر القديم «الألكاثار» الذي كان قائمًا هنا ليلة عيد الميلاد عام 1734؛ وفي القصر الذي بُني مكانه 3418 غرفة، وهو أكبر قصر ملكي في أوروبا الغربية."
+   }
+  },
+  {
+   "qid": "Q5191859",
+   "lat": 40.42785,
+   "lon": -3.71068,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q2859883",
+   "lat": 40.43591,
+   "lon": -3.72019,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q962107",
+   "lat": 40.45333,
+   "lon": -3.7446,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q1368571",
+   "lat": 40.52129,
+   "lon": -3.77506,
+   "type": "landmark",
+   "note": {
+    "en": "Goya painted big pictures used as models for weaving tapestries, and five of his seven famous series were made for the walls of this palace.",
+    "es": "Goya pintó grandes cuadros que servían de modelo para tejer tapices, y cinco de sus siete famosas series se hicieron para las paredes de este palacio.",
+    "fr": "Goya a peint de grands tableaux qui servaient de modèles pour tisser des tapisseries, et cinq de ses sept célèbres séries ont été faites pour les murs de ce palais.",
+    "pt": "Goya pintou grandes quadros que serviam de modelo para tecer tapeçarias, e cinco das suas sete famosas séries foram feitas para as paredes deste palácio.",
+    "it": "Goya dipinse grandi quadri che servivano da modello per tessere arazzi, e cinque delle sue sette famose serie furono fatte per le pareti di questo palazzo.",
+    "de": "Goya malte große Bilder als Vorlagen für Wandteppiche, und fünf seiner sieben berühmten Serien entstanden für die Wände dieses Palastes.",
+    "ru": "Гойя писал большие картины — образцы для тканья гобеленов, и пять из семи его знаменитых серий были созданы для стен этого дворца.",
+    "zh": "戈雅曾画过许多用作挂毯编织样稿的大幅画作，他著名的七个系列中有五个是为这座宫殿的墙壁而作的。",
+    "hi": "गोया ने कालीनों जैसे दीवार-पर्दे बुनने के नमूने के रूप में बड़े चित्र बनाए, और उनकी सात प्रसिद्ध शृंखलाओं में से पाँच इसी महल की दीवारों के लिए बनी थीं।",
+    "ar": "رسم غويا لوحات كبيرة كانت نماذج لنسج المنسوجات الجدارية، وخمس من سلاسله السبع الشهيرة صُنعت لجدران هذا القصر."
+   }
+  },
+  {
+   "qid": "Q1297922",
+   "lat": 40.55056,
+   "lon": -3.94528,
+   "type": "landmark",
+   "note": {
+    "en": "This unfinished dam was meant to feed a 667 km canal so that boats could sail from Madrid to the Atlantic; work stopped in 1799, when the wall was 53 m high.",
+    "es": "Esta presa inacabada debía alimentar un canal de 667 km para que los barcos navegaran de Madrid al Atlántico; las obras se pararon en 1799, con el muro a 53 m de altura.",
+    "fr": "Ce barrage inachevé devait alimenter un canal de 667 km pour que les bateaux aillent de Madrid à l’Atlantique ; les travaux s’arrêtèrent en 1799, avec un mur haut de 53 m.",
+    "pt": "Esta barragem inacabada devia alimentar um canal de 667 km para que os barcos navegassem de Madrid até ao Atlântico; as obras pararam em 1799, com o muro a 53 m de altura.",
+    "it": "Questa diga incompiuta doveva alimentare un canale di 667 km per far navigare le barche da Madrid all’Atlantico; i lavori si fermarono nel 1799, con il muro alto 53 m.",
+    "de": "Dieser unvollendete Damm sollte einen 667 km langen Kanal speisen, auf dem Schiffe von Madrid bis zum Atlantik fahren sollten; 1799 wurde der Bau bei 53 m Mauerhöhe eingestellt.",
+    "ru": "Эта недостроенная плотина должна была питать канал длиной 667 км, чтобы суда могли плыть из Мадрида к Атлантике; работы остановили в 1799 году, когда стена достигла 53 м.",
+    "zh": "这座未完工的水坝原本要为一条长667公里的运河供水，让船只能从马德里航行到大西洋；1799年工程停止时，坝墙已高53米。",
+    "hi": "यह अधूरा बाँध 667 किमी लंबी नहर को पानी देने के लिए था, ताकि नावें मैड्रिड से अटलांटिक तक जा सकें; 1799 में काम रुक गया, जब दीवार 53 मीटर ऊँची हो चुकी थी।",
+    "ar": "كان هذا السدّ غير المكتمل سيغذّي قناة طولها 667 كم لتبحر القوارب من مدريد إلى المحيط الأطلسي؛ توقّف العمل عام 1799 وقد بلغ ارتفاع الجدار 53 مترًا."
+   }
+  },
+  {
+   "qid": "Q28471",
+   "lat": 40.58917,
+   "lon": -4.14778,
+   "type": "landmark",
+   "note": {
+    "en": "In 1671 a great fire in the library burned about 5,280 handwritten books, but the printed books were saved.",
+    "es": "En 1671 un gran incendio en la biblioteca quemó unos 5280 libros escritos a mano, pero los libros impresos se salvaron.",
+    "fr": "En 1671, un grand incendie dans la bibliothèque brûla environ 5 280 livres écrits à la main, mais les livres imprimés furent sauvés.",
+    "pt": "Em 1671 um grande incêndio na biblioteca queimou cerca de 5280 livros escritos à mão, mas os livros impressos salvaram-se.",
+    "it": "Nel 1671 un grande incendio nella biblioteca bruciò circa 5280 libri scritti a mano, ma i libri stampati si salvarono.",
+    "de": "1671 verbrannte ein großes Feuer in der Bibliothek etwa 5280 handgeschriebene Bücher, die gedruckten Bücher aber wurden gerettet.",
+    "ru": "В 1671 году большой пожар в библиотеке уничтожил около 5280 рукописных книг, но печатные книги удалось спасти.",
+    "zh": "1671年，图书馆发生大火，烧毁了约5280部手抄本，但印刷书籍都被抢救了下来。",
+    "hi": "1671 में पुस्तकालय में लगी भीषण आग में लगभग 5,280 हस्तलिखित पुस्तकें जल गईं, लेकिन छपी हुई किताबें बचा ली गईं।",
+    "ar": "في عام 1671 أحرق حريق كبير في المكتبة نحو 5280 كتابًا مكتوبًا بخط اليد، لكن الكتب المطبوعة نجت."
+   }
+  },
+  {
+   "qid": "Q3848635",
+   "lat": 40.58438,
+   "lon": -4.13651,
+   "type": "landmark",
+   "note": {
+    "en": "This little palace was built without bedrooms: the prince and princess went back to sleep in the great palace of El Escorial.",
+    "es": "Este pequeño palacio se construyó sin dormitorios: el príncipe y la princesa volvían a dormir al gran palacio de El Escorial.",
+    "fr": "Ce petit palais fut construit sans chambres : le prince et la princesse retournaient dormir dans le grand palais de l’Escurial.",
+    "pt": "Este pequeno palácio foi construído sem quartos: o príncipe e a princesa voltavam a dormir no grande palácio do Escorial.",
+    "it": "Questo piccolo palazzo fu costruito senza camere da letto: il principe e la principessa tornavano a dormire nel grande palazzo dell’Escorial.",
+    "de": "Dieses kleine Schloss wurde ohne Schlafzimmer gebaut: Prinz und Prinzessin gingen zum Schlafen in den großen Palast des Escorial zurück.",
+    "ru": "Этот маленький дворец построили без спален: принц и принцесса возвращались ночевать в большой дворец Эскориала.",
+    "zh": "这座小宫殿建造时没有卧室：王子和王妃晚上要回到埃斯科里亚尔的大宫殿去睡觉。",
+    "hi": "यह छोटा महल बिना शयनकक्षों के बनाया गया था: राजकुमार और राजकुमारी सोने के लिए एल एस्कोरियाल के बड़े महल में लौट जाते थे।",
+    "ar": "بُني هذا القصر الصغير من دون غرف نوم: فكان الأمير والأميرة يعودان للنوم في قصر الإسكوريال الكبير."
+   }
+  },
+  {
+   "qid": "Q953919",
+   "lat": 40.58531,
+   "lon": -4.15806,
+   "type": "landmark"
+  }
+ ]
+}

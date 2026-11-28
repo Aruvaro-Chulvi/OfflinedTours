@@ -1,8 +1,8 @@
 # Make a tour with an AI assistant · Haz un tour con un asistente de IA
 
-The easiest way is inside Offlined (Wiki Flight → Guided Tours → My tours). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, fill in the first two lines and paste it.
+The easiest way is inside Offlined (Wiki Flight → Guided Tours → My tours → Export to share). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, fill in the first two lines and paste it.
 
-La forma más fácil es dentro de Offlined (Wiki Flight → Tours Guiados → Mis tours). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, rellena las dos primeras líneas y pégalo.
+La forma más fácil es dentro de Offlined (Wiki Flight → Tours Guiados → Mis tours → Exportar para compartir). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, rellena las dos primeras líneas y pégalo.
 
 ---
 
@@ -24,6 +24,8 @@ Rules:
   en, es, fr, pt, it, de, ru, zh, hi, ar.
 - Optional "note" on a few stops: one sentence (max 220 characters) with a true, interesting
   fact, in the 10 languages. Plain text, no links.
+- "themes": 1 or 2 of history, art, nature, science, religion, coast, cities, culture;
+  optional "era": prehistory, ancient, medieval, early_modern, c19 or c20.
 - Everything suitable for children.
 Give me only the JSON file.
 ```

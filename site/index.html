@@ -27,6 +27,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 60px; display: grid;
 .card h3 { margin: 0 0 2px; font-size: 16px; }
 .card .meta { color: var(--muted); font-size: 13px; }
 .tag { font-size: 12px; font-weight: 600; } .tag.flight { color: var(--flight); } .tag.sub { color: var(--sub); }
+.th { display: inline-block; font-size: 11px; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin: 3px 4px 0 0; color: var(--muted); }
 #side { position: sticky; top: 12px; align-self: start; }
 #map { height: 420px; border-radius: 10px; border: 1px solid var(--line); }
 #detail { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
@@ -45,6 +46,8 @@ footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--m
   </div>
   <div class="bar">
     <span class="chip on" data-g="">All</span><span class="chip" data-g="flight">✈️ Wiki Flight</span><span class="chip" data-g="sub">🤿 Wiki Submarine</span>
+    <select id="theme" aria-label="Theme"></select>
+    <select id="era" aria-label="Era"></select>
     <select id="lang" aria-label="Language"></select>
     <a id="add" href="https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md">+</a>
   </div>

@@ -20,8 +20,8 @@ body:
     attributes:
       label: "Tour file / Archivo del tour"
       description: |
-        Drag your `.json` file into this box (it becomes a link). Only one tour per issue. Offlined creates it for you with «Send to the community».
-        Arrastra tu archivo `.json` a esta caja (se convierte en un enlace). Un solo tour por issue. Offlined te lo crea con «Enviar a la comunidad».
+        Drag your `.json` file into this box (it becomes a link). Only one tour per issue. Offlined saves it in your `Exports\Community` folder with «Export to share».
+        Arrastra tu archivo `.json` a esta caja (se convierte en un enlace). Un solo tour por issue. Offlined lo guarda en tu carpeta `Exports\Community` con «Exportar para compartir».
       placeholder: "[my_tour.json](https://github.com/user-attachments/files/…)"
     validations:
       required: true

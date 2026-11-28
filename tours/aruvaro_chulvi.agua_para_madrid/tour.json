@@ -1,0 +1,176 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "agua_para_madrid",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "science",
+  "nature"
+ ],
+ "era": "c19",
+ "i18n": {
+  "en": {
+   "title": "Water for Madrid",
+   "summary": "Fly over the dams of the Canal de Isabel II, which brings drinking water to Madrid: from the first dam of 1858, which leaked, to the great dams of the Lozoya, the Manzanares and the Aulencia, and on to the city itself."
+  },
+  "es": {
+   "title": "Agua para Madrid",
+   "summary": "Sobrevuela las presas del Canal de Isabel II, que lleva el agua potable a Madrid: desde la primera presa de 1858, que perdía agua, hasta las grandes presas del Lozoya, el Manzanares y el Aulencia, y llega hasta la propia ciudad."
+  },
+  "fr": {
+   "title": "De l’eau pour Madrid",
+   "summary": "Survolez les barrages du Canal de Isabel II, qui apporte l’eau potable à Madrid : du premier barrage de 1858, qui fuyait, aux grands barrages du Lozoya, du Manzanares et de l’Aulencia, jusqu’à la ville elle-même."
+  },
+  "pt": {
+   "title": "Água para Madrid",
+   "summary": "Sobrevoa as barragens do Canal de Isabel II, que leva a água potável a Madrid: desde a primeira barragem de 1858, que perdia água, até às grandes barragens do Lozoya, do Manzanares e do Aulencia, e chega à própria cidade."
+  },
+  "it": {
+   "title": "Acqua per Madrid",
+   "summary": "Sorvola le dighe del Canal de Isabel II, che porta l’acqua potabile a Madrid: dalla prima diga del 1858, che perdeva acqua, alle grandi dighe del Lozoya, del Manzanares e dell’Aulencia, fino alla città stessa."
+  },
+  "de": {
+   "title": "Wasser für Madrid",
+   "summary": "Überfliege die Staudämme des Canal de Isabel II, der Madrid mit Trinkwasser versorgt: vom ersten, undichten Damm von 1858 bis zu den großen Dämmen an Lozoya, Manzanares und Aulencia und weiter bis in die Stadt."
+  },
+  "ru": {
+   "title": "Вода для Мадрида",
+   "summary": "Пролети над плотинами Канала Изабеллы II, который снабжает Мадрид питьевой водой: от первой, протекавшей плотины 1858 года до больших плотин на реках Лосойя, Мансанарес и Ауленсия и дальше — до самого города."
+  },
+  "zh": {
+   "title": "马德里之水",
+   "summary": "飞越为马德里输送饮用水的伊莎贝尔二世运河沿线水坝：从1858年那座会漏水的第一座水坝，到洛索亚河、曼萨纳雷斯河和奥伦西亚河上的大坝，最后飞抵马德里城中。"
+  },
+  "hi": {
+   "title": "मैड्रिड के लिए पानी",
+   "summary": "मैड्रिड को पीने का पानी पहुँचाने वाली इसाबेल द्वितीय नहर के बाँधों के ऊपर उड़ें: 1858 के पहले बाँध से, जिससे पानी रिसता था, लोसोया, मांसानारेस और आउलेंसिया नदियों के बड़े बाँधों तक, और फिर शहर तक।"
+  },
+  "ar": {
+   "title": "ماء لمدريد",
+   "summary": "حلّق فوق سدود قناة إيزابيل الثانية التي توصل مياه الشرب إلى مدريد: من السدّ الأول عام 1858 الذي كان يسرّب الماء، إلى السدود الكبيرة على أنهار لوثويا ومانثاناريس وأولينثيا، وصولًا إلى المدينة نفسها."
+  }
+ },
+ "stops": [
+  {
+   "qid": "Q5678588",
+   "lat": 40.88341,
+   "lon": -3.44195,
+   "type": "landmark",
+   "note": {
+    "en": "While building this dam, the engineers sent messages between the work sites with carrier pigeons, which they called «winged telegraphy».",
+    "es": "Mientras construían esta presa, los ingenieros se enviaban mensajes entre las obras con palomas mensajeras: lo llamaban «telegrafía alada».",
+    "fr": "Pendant la construction de ce barrage, les ingénieurs s’envoyaient des messages entre les chantiers par pigeons voyageurs : ils appelaient cela la « télégraphie ailée ».",
+    "pt": "Enquanto construíam esta barragem, os engenheiros enviavam mensagens entre as obras com pombos-correio: chamavam-lhe «telegrafia alada».",
+    "it": "Mentre costruivano questa diga, gli ingegneri si mandavano messaggi tra i cantieri con i piccioni viaggiatori: la chiamavano «telegrafia alata».",
+    "de": "Beim Bau dieses Damms schickten sich die Ingenieure Nachrichten zwischen den Baustellen mit Brieftauben – sie nannten das «geflügelte Telegrafie».",
+    "ru": "Во время строительства этой плотины инженеры пересылали сообщения между участками работ с почтовыми голубями и называли это «крылатым телеграфом».",
+    "zh": "修建这座水坝时，工程师们用信鸽在各个工地之间传递消息，他们称之为“带翅膀的电报”。",
+    "hi": "यह बाँध बनाते समय इंजीनियर निर्माण स्थलों के बीच संदेश भेजने के लिए संदेशवाहक कबूतरों का उपयोग करते थे, जिसे वे «पंखों वाला तार» कहते थे।",
+    "ar": "أثناء بناء هذا السدّ كان المهندسون يتبادلون الرسائل بين مواقع العمل بواسطة الحمام الزاجل، وسمّوا ذلك «التلغراف المجنّح»."
+   }
+  },
+  {
+   "qid": "Q513846",
+   "lat": 40.91229,
+   "lon": -3.47295,
+   "type": "waterbody",
+   "note": {
+    "en": "Its curved concrete wall is 134 m high, and its lake holds almost half of all the water stored in the reservoirs of the Madrid region.",
+    "es": "Su muro curvo de hormigón mide 134 m de alto, y su lago guarda casi la mitad de toda el agua embalsada en la Comunidad de Madrid.",
+    "fr": "Son mur courbe en béton mesure 134 m de haut, et son lac contient presque la moitié de toute l’eau retenue dans les barrages de la région de Madrid.",
+    "pt": "O seu muro curvo de betão tem 134 m de altura, e o seu lago guarda quase metade de toda a água armazenada nas albufeiras da região de Madrid.",
+    "it": "Il suo muro curvo di cemento è alto 134 m, e il suo lago contiene quasi metà di tutta l’acqua invasata nella regione di Madrid.",
+    "de": "Seine gekrümmte Betonmauer ist 134 m hoch, und sein See fasst fast die Hälfte des gesamten in der Region Madrid gestauten Wassers.",
+    "ru": "Его изогнутая бетонная стена высотой 134 м, а в его озере хранится почти половина всей воды водохранилищ региона Мадрид.",
+    "zh": "它弯曲的混凝土坝墙高134米，水库里储存的水几乎占马德里大区所有水库储水量的一半。",
+    "hi": "इसकी घुमावदार कंक्रीट की दीवार 134 मीटर ऊँची है, और इसकी झील में मैड्रिड क्षेत्र के जलाशयों में जमा कुल पानी का लगभग आधा हिस्सा रहता है।",
+    "ar": "يبلغ ارتفاع جداره الخرساني المقوّس 134 مترًا، وتحتفظ بحيرته بنحو نصف كل المياه المخزّنة في خزانات منطقة مدريد."
+   }
+  },
+  {
+   "qid": "Q5830463",
+   "lat": 40.94744,
+   "lon": -3.56323,
+   "type": "waterbody",
+   "note": {
+    "en": "When it opened in 1873 this was the tallest dam in Spain, and it is the oldest dam of the Canal de Isabel II still in use.",
+    "es": "Cuando se inauguró en 1873 era la presa más alta de España, y es la más antigua del Canal de Isabel II que sigue en servicio.",
+    "fr": "À son ouverture en 1873, c’était le plus haut barrage d’Espagne, et c’est le plus ancien barrage du Canal de Isabel II encore en service.",
+    "pt": "Quando foi inaugurada em 1873 era a barragem mais alta de Espanha, e é a mais antiga do Canal de Isabel II ainda em funcionamento.",
+    "it": "Quando fu inaugurata nel 1873 era la diga più alta della Spagna, ed è la più antica del Canal de Isabel II ancora in funzione.",
+    "de": "Bei seiner Eröffnung 1873 war er der höchste Staudamm Spaniens, und er ist der älteste noch genutzte Damm des Canal de Isabel II.",
+    "ru": "При открытии в 1873 году это была самая высокая плотина Испании, и это старейшая из действующих плотин Канала Изабеллы II.",
+    "zh": "这座水坝1873年启用时是西班牙最高的水坝，也是伊莎贝尔二世运河至今仍在使用的最古老水坝。",
+    "hi": "1873 में खुलने के समय यह स्पेन का सबसे ऊँचा बाँध था, और यह इसाबेल द्वितीय नहर का आज भी काम कर रहा सबसे पुराना बाँध है।",
+    "ar": "عند افتتاحه عام 1873 كان أعلى سدّ في إسبانيا، وهو أقدم سدود قناة إيزابيل الثانية التي لا تزال تعمل."
+   }
+  },
+  {
+   "qid": "Q8775374",
+   "lat": 40.99317,
+   "lon": -3.57107,
+   "type": "waterbody"
+  },
+  {
+   "qid": "Q2834413",
+   "lat": 40.9854,
+   "lon": -3.64937,
+   "type": "waterbody"
+  },
+  {
+   "qid": "Q3373807",
+   "lat": 40.70652,
+   "lon": -3.81806,
+   "type": "waterbody",
+   "note": {
+    "en": "The new dam, 1,355 m long, was built in just 12 months and doubled the amount of water this reservoir can hold.",
+    "es": "La presa nueva, de 1355 m de largo, se construyó en solo 12 meses y duplicó el agua que puede guardar este embalse.",
+    "fr": "Le nouveau barrage, long de 1 355 m, fut construit en seulement 12 mois et doubla la quantité d’eau que peut contenir ce réservoir.",
+    "pt": "A nova barragem, com 1355 m de comprimento, foi construída em apenas 12 meses e duplicou a água que esta albufeira pode guardar.",
+    "it": "La nuova diga, lunga 1355 m, fu costruita in soli 12 mesi e raddoppiò l’acqua che questo bacino può contenere.",
+    "de": "Der neue, 1355 m lange Damm wurde in nur 12 Monaten gebaut und verdoppelte die Wassermenge, die dieser Stausee fassen kann.",
+    "ru": "Новую плотину длиной 1355 м построили всего за 12 месяцев, и она вдвое увеличила объём воды, который вмещает это водохранилище.",
+    "zh": "这座长1355米的新坝仅用12个月就建成，使这座水库的蓄水量翻了一番。",
+    "hi": "1,355 मीटर लंबा नया बाँध सिर्फ़ 12 महीनों में बना और इससे इस जलाशय में पानी रखने की क्षमता दोगुनी हो गई।",
+    "ar": "بُني السدّ الجديد، وطوله 1355 مترًا، في 12 شهرًا فقط، فضاعف كمية الماء التي يتسع لها هذا الخزان."
+   }
+  },
+  {
+   "qid": "Q8775397",
+   "lat": 40.5356,
+   "lon": -4.04709,
+   "type": "waterbody",
+   "note": {
+    "en": "Finished in 1976, this dam made of piled-up rocks was then the tallest of its kind in Spain.",
+    "es": "Terminada en 1976, esta presa hecha de rocas amontonadas era entonces la más alta de su tipo en España.",
+    "fr": "Achevé en 1976, ce barrage fait de roches entassées était alors le plus haut de son type en Espagne.",
+    "pt": "Terminada em 1976, esta barragem feita de rochas amontoadas era então a mais alta do seu tipo em Espanha.",
+    "it": "Terminata nel 1976, questa diga fatta di rocce ammucchiate era allora la più alta del suo tipo in Spagna.",
+    "de": "Dieser 1976 fertiggestellte Damm aus aufgeschütteten Felsblöcken war damals der höchste seiner Art in Spanien.",
+    "ru": "Достроенная в 1976 году, эта плотина из насыпанных камней была тогда самой высокой плотиной такого типа в Испании.",
+    "zh": "这座由堆石筑成的大坝于1976年完工，当时是西班牙同类水坝中最高的。",
+    "hi": "1976 में पूरा हुआ, ढेर किए गए पत्थरों से बना यह बाँध उस समय स्पेन में अपनी तरह का सबसे ऊँचा बाँध था।",
+    "ar": "اكتمل هذا السدّ المبني من صخور مكدّسة عام 1976، وكان حينها الأعلى من نوعه في إسبانيا."
+   }
+  },
+  {
+   "qid": "Q2407104",
+   "lat": 40.43931,
+   "lon": -3.70072,
+   "type": "landmark",
+   "note": {
+    "en": "On 24 June 1858, with Queen Isabel II present, Madrid celebrated in San Bernardo street the arrival of the first water brought from the Lozoya river.",
+    "es": "El 24 de junio de 1858, ante la reina Isabel II, Madrid celebró en la calle de San Bernardo la llegada de la primera agua traída desde el río Lozoya.",
+    "fr": "Le 24 juin 1858, en présence de la reine Isabelle II, Madrid fêta rue San Bernardo l’arrivée de la première eau venue du Lozoya.",
+    "pt": "A 24 de junho de 1858, perante a rainha Isabel II, Madrid celebrou na rua de San Bernardo a chegada da primeira água trazida do rio Lozoya.",
+    "it": "Il 24 giugno 1858, alla presenza della regina Isabella II, Madrid festeggiò in via San Bernardo l’arrivo della prima acqua portata dal fiume Lozoya.",
+    "de": "Am 24. Juni 1858 feierte Madrid in Anwesenheit von Königin Isabella II. in der Calle San Bernardo die Ankunft des ersten Wassers aus dem Fluss Lozoya.",
+    "ru": "24 июня 1858 года в присутствии королевы Изабеллы II Мадрид отпраздновал на улице Сан-Бернардо прибытие первой воды из реки Лосойя.",
+    "zh": "1858年6月24日，在伊莎贝尔二世女王的见证下，马德里在圣贝尔纳多街庆祝从洛索亚河引来的第一股水抵达城中。",
+    "hi": "24 जून 1858 को रानी इसाबेल द्वितीय की उपस्थिति में मैड्रिड ने सान बेर्नार्दो सड़क पर लोसोया नदी से लाए गए पहले पानी के आगमन का उत्सव मनाया।",
+    "ar": "في 24 يونيو 1858، وبحضور الملكة إيزابيل الثانية، احتفلت مدريد في شارع سان برناردو بوصول أول ماء جُلب من نهر لوثويا."
+   }
+  }
+ ]
+}

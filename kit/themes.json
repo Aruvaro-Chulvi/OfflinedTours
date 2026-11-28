@@ -1,0 +1,21 @@
+{
+ "note": "Themes (1 or 2 per tour) and eras (optional) of Offlined Guided Tours, with their names in the 10 languages. CC0 1.0.",
+ "themes": {
+  "history": {"en": "History", "es": "Historia", "fr": "Histoire", "pt": "História", "it": "Storia", "de": "Geschichte", "ru": "История", "zh": "历史", "hi": "इतिहास", "ar": "التاريخ"},
+  "art": {"en": "Art and architecture", "es": "Arte y arquitectura", "fr": "Art et architecture", "pt": "Arte e arquitetura", "it": "Arte e architettura", "de": "Kunst und Architektur", "ru": "Искусство и архитектура", "zh": "艺术与建筑", "hi": "कला और वास्तुकला", "ar": "الفن والعمارة"},
+  "nature": {"en": "Nature and landscape", "es": "Naturaleza y paisaje", "fr": "Nature et paysages", "pt": "Natureza e paisagem", "it": "Natura e paesaggio", "de": "Natur und Landschaft", "ru": "Природа и пейзажи", "zh": "自然与风景", "hi": "प्रकृति और परिदृश्य", "ar": "الطبيعة والمناظر"},
+  "science": {"en": "Science and engineering", "es": "Ciencia e ingeniería", "fr": "Sciences et ingénierie", "pt": "Ciência e engenharia", "it": "Scienza e ingegneria", "de": "Wissenschaft und Technik", "ru": "Наука и инженерия", "zh": "科学与工程", "hi": "विज्ञान और इंजीनियरिंग", "ar": "العلوم والهندسة"},
+  "religion": {"en": "Religion and pilgrimage", "es": "Religión y peregrinación", "fr": "Religion et pèlerinage", "pt": "Religião e peregrinação", "it": "Religione e pellegrinaggio", "de": "Religion und Pilgerwege", "ru": "Религия и паломничество", "zh": "宗教与朝圣", "hi": "धर्म और तीर्थयात्रा", "ar": "الدين والحج"},
+  "coast": {"en": "Coast and sea", "es": "Costa y mar", "fr": "Côte et mer", "pt": "Costa e mar", "it": "Costa e mare", "de": "Küste und Meer", "ru": "Побережье и море", "zh": "海岸与海洋", "hi": "तट और समुद्र", "ar": "الساحل والبحر"},
+  "cities": {"en": "Cities", "es": "Ciudades", "fr": "Villes", "pt": "Cidades", "it": "Città", "de": "Städte", "ru": "Города", "zh": "城市", "hi": "शहर", "ar": "المدن"},
+  "culture": {"en": "Literature, film and legends", "es": "Literatura, cine y leyendas", "fr": "Littérature, cinéma et légendes", "pt": "Literatura, cinema e lendas", "it": "Letteratura, cinema e leggende", "de": "Literatur, Film und Legenden", "ru": "Литература, кино и легенды", "zh": "文学、电影与传说", "hi": "साहित्य, सिनेमा और किंवदंतियाँ", "ar": "الأدب والسينما والأساطير"}
+ },
+ "eras": {
+  "prehistory": {"en": "Prehistory", "es": "Prehistoria", "fr": "Préhistoire", "pt": "Pré-história", "it": "Preistoria", "de": "Vorgeschichte", "ru": "Доисторическая эпоха", "zh": "史前", "hi": "प्रागैतिहासिक काल", "ar": "ما قبل التاريخ"},
+  "ancient": {"en": "Antiquity", "es": "Antigüedad", "fr": "Antiquité", "pt": "Antiguidade", "it": "Antichità", "de": "Antike", "ru": "Античность", "zh": "古代", "hi": "प्राचीन काल", "ar": "العصور القديمة"},
+  "medieval": {"en": "Middle Ages", "es": "Edad Media", "fr": "Moyen Âge", "pt": "Idade Média", "it": "Medioevo", "de": "Mittelalter", "ru": "Средние века", "zh": "中世纪", "hi": "मध्यकाल", "ar": "العصور الوسطى"},
+  "early_modern": {"en": "Early modern age (1500–1800)", "es": "Edad Moderna (1500–1800)", "fr": "Époque moderne (1500–1800)", "pt": "Idade Moderna (1500–1800)", "it": "Età moderna (1500–1800)", "de": "Frühe Neuzeit (1500–1800)", "ru": "Новое время (1500–1800)", "zh": "近代早期（1500–1800）", "hi": "प्रारंभिक आधुनिक काल (1500–1800)", "ar": "العصر الحديث المبكر (1500–1800)"},
+  "c19": {"en": "19th century", "es": "Siglo XIX", "fr": "XIXe siècle", "pt": "Século XIX", "it": "Ottocento", "de": "19. Jahrhundert", "ru": "XIX век", "zh": "19世纪", "hi": "19वीं सदी", "ar": "القرن التاسع عشر"},
+  "c20": {"en": "20th–21st centuries", "es": "Siglos XX–XXI", "fr": "XXe–XXIe siècles", "pt": "Séculos XX–XXI", "it": "XX–XXI secolo", "de": "20.–21. Jahrhundert", "ru": "XX–XXI века", "zh": "20–21世纪", "hi": "20वीं–21वीं सदी", "ar": "القرنان العشرون والحادي والعشرون"}
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "granada_nazari",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "Nasrid Granada",
+   "summary": "The last Muslim kingdom of al-Andalus: enter through the Gate of Elvira, cross the Albaicín and the Darro, fly over the Alhambra and the Generalife, go down to the old centre and end at the tombs of the Catholic Monarchs, who took Granada in 1492."
+  },
+  "es": {
+   "title": "Granada nazarí",
+   "summary": "El último reino musulmán de al-Ándalus: entra por la Puerta de Elvira, cruza el Albaicín y el Darro, sobrevuela la Alhambra y el Generalife, baja al centro antiguo y termina ante las tumbas de los Reyes Católicos, que tomaron Granada en 1492."
+  },
+  "fr": {
+   "title": "Grenade nasride",
+   "summary": "Le dernier royaume musulman d’al-Andalus : entrez par la porte d’Elvira, traversez l’Albaicín et le Darro, survolez l’Alhambra et le Generalife, descendez vers le vieux centre et finissez devant les tombeaux des Rois catholiques, qui prirent Grenade en 1492."
+  },
+  "pt": {
+   "title": "Granada nacérida",
+   "summary": "O último reino muçulmano do al-Ândalus: entra pela Porta de Elvira, atravessa o Albaicín e o Darro, sobrevoa a Alhambra e o Generalife, desce ao centro antigo e termina junto aos túmulos dos Reis Católicos, que tomaram Granada em 1492."
+  },
+  "it": {
+   "title": "Granada nasride",
+   "summary": "L’ultimo regno musulmano di al-Andalus: entra dalla Porta di Elvira, attraversa l’Albaicín e il Darro, sorvola l’Alhambra e il Generalife, scendi nel centro antico e termina davanti alle tombe dei Re Cattolici, che presero Granada nel 1492."
+  },
+  "de": {
+   "title": "Das nasridische Granada",
+   "summary": "Das letzte muslimische Reich von al-Andalus: Flieg durch das Elvira-Tor, über den Albaicín und den Darro, die Alhambra und den Generalife, hinab in die Altstadt bis zu den Gräbern der Katholischen Könige, die Granada 1492 einnahmen."
+  },
+  "ru": {
+   "title": "Насридская Гранада",
+   "summary": "Последнее мусульманское государство аль-Андалуса: влети через ворота Эльвиры, пересеки Альбайсин и реку Дарро, пролети над Альгамброй и Хенералифе, спустись в старый центр и закончи у гробниц Католических королей, взявших Гранаду в 1492 году."
+  },
+  "zh": {
+   "title": "奈斯尔王朝的格拉纳达",
+   "summary": "安达卢斯最后的穆斯林王国：从埃尔维拉门进城，飞越阿尔拜辛区和达罗河，掠过阿尔罕布拉宫和赫内拉利费宫，再降到老城中心，最后来到1492年攻取格拉纳达的天主教双王的陵墓前。"
+  },
+  "hi": {
+   "title": "नस्री वंश का ग्रानादा",
+   "summary": "अल-अंदलुस का आख़िरी मुस्लिम राज्य: एल्विरा द्वार से प्रवेश करें, अल्बाइसिन और दार्रो नदी पार करें, अलहम्ब्रा और ख़ेनेरालिफ़े के ऊपर से उड़ें, फिर पुराने शहर में उतरकर उन कैथोलिक सम्राटों की कब्रों तक जाएँ जिन्होंने 1492 में ग्रानादा जीता।"
+  },
+  "ar": {
+   "title": "غرناطة النصرية",
+   "summary": "آخر مملكة إسلامية في الأندلس: ادخل من باب إلبيرة، واعبر حي البيازين ونهر حدرّة، وحلّق فوق الحمراء وجنة العريف، ثم انزل إلى وسط المدينة القديم واختم عند قبور الملكين الكاثوليكيين اللذين استوليا على غرناطة عام 1492."
+  }
+ },
+ "start": {
+  "lat": 37.192,
+  "lon": -3.64,
+  "heading": 107
+ },
+ "stops": [
+  {
+   "qid": "Q2452989",
+   "lat": 37.18214,
+   "lon": -3.59962
+  },
+  {
+   "qid": "Q576339",
+   "lat": 37.18104,
+   "lon": -3.59266,
+   "type": "city",
+   "note": {
+    "en": "Its narrow streets still follow their medieval plan; from the San Nicolás viewpoint, where this ring is, there is a famous view of the Alhambra.",
+    "es": "Sus calles estrechas conservan el trazado medieval; desde el mirador de San Nicolás, donde está este aro, hay una vista famosa de la Alhambra.",
+    "fr": "Ses ruelles suivent toujours leur tracé médiéval ; depuis le belvédère de San Nicolás, où se trouve cet anneau, on a une vue célèbre sur l’Alhambra.",
+    "pt": "As suas ruas estreitas mantêm o traçado medieval; do miradouro de San Nicolás, onde está este anel, há uma vista famosa da Alhambra.",
+    "it": "Le sue stradine seguono ancora la pianta medievale; dal belvedere di San Nicolás, dove si trova questo anello, si gode una famosa vista sull’Alhambra.",
+    "de": "Seine engen Gassen folgen noch dem mittelalterlichen Grundriss; vom Aussichtspunkt San Nicolás, wo dieser Ring hängt, hat man einen berühmten Blick auf die Alhambra.",
+    "ru": "Его узкие улочки сохранили средневековую планировку; со смотровой площадки Сан-Николас, где висит это кольцо, открывается знаменитый вид на Альгамбру.",
+    "zh": "这里狭窄的街巷仍保留着中世纪的布局；在这个圆环所在的圣尼古拉斯观景台，可以看到著名的阿尔罕布拉宫景色。",
+    "hi": "इसकी सँकरी गलियाँ आज भी मध्ययुगीन नक़्शे पर चलती हैं; सान निकोलास व्यू-पॉइंट से, जहाँ यह छल्ला है, अलहम्ब्रा का मशहूर नज़ारा दिखता है।",
+    "ar": "لا تزال أزقته الضيقة تتبع تخطيطها في العصور الوسطى؛ ومن شرفة سان نيكولاس، حيث توجد هذه الحلقة، يُرى منظر شهير لقصر الحمراء."
+   }
+  },
+  {
+   "qid": "Q97603021",
+   "lat": 37.17845,
+   "lon": -3.59308,
+   "note": {
+    "en": "These Arab baths, from the 11th or 12th century, have vaults dotted with small star-shaped skylights that let in light and let out steam.",
+    "es": "Estos baños árabes, del siglo XI o XII, tienen bóvedas con pequeñas lucernas en forma de estrella que dejaban entrar la luz y salir el vapor.",
+    "fr": "Ces bains arabes du XIe ou XIIe siècle ont des voûtes percées de petites lucarnes en forme d’étoile qui laissaient entrer la lumière et sortir la vapeur.",
+    "pt": "Estes banhos árabes, do século XI ou XII, têm abóbadas com pequenas claraboias em forma de estrela que deixavam entrar a luz e sair o vapor.",
+    "it": "Questi bagni arabi dell’XI o XII secolo hanno volte con piccoli lucernari a forma di stella che facevano entrare la luce e uscire il vapore.",
+    "de": "Diese arabischen Bäder aus dem 11. oder 12. Jahrhundert haben Gewölbe mit kleinen sternförmigen Oberlichtern, die Licht herein- und Dampf hinausließen.",
+    "ru": "В сводах этих арабских бань XI или XII века есть маленькие окошки в форме звёзд: через них проникал свет и выходил пар.",
+    "zh": "这座11或12世纪的阿拉伯浴场，拱顶上开着许多星形小天窗，既能透进光线，也能让蒸汽散出。",
+    "hi": "11वीं या 12वीं सदी के इन अरबी स्नानघरों की छतों में तारे के आकार के छोटे रोशनदान हैं, जिनसे रोशनी अंदर आती थी और भाप बाहर निकलती थी।",
+    "ar": "في قباب هذا الحمّام العربي، العائد إلى القرن الحادي عشر أو الثاني عشر، فتحات صغيرة على شكل نجوم كانت تُدخل الضوء وتُخرج البخار."
+   }
+  },
+  {
+   "qid": "Q52866272",
+   "lat": 37.17695,
+   "lon": -3.59178,
+   "note": {
+    "en": "It is the oldest part of the Alhambra; the bell of its Torre de la Vela became a symbol of Granada and appears on the city’s coat of arms.",
+    "es": "Es la parte más antigua de la Alhambra; la campana de su Torre de la Vela se convirtió en símbolo de Granada y aparece en el escudo de la ciudad.",
+    "fr": "C’est la partie la plus ancienne de l’Alhambra ; la cloche de sa tour de la Vela est devenue un symbole de Grenade et figure sur les armoiries de la ville.",
+    "pt": "É a parte mais antiga da Alhambra; o sino da sua Torre de la Vela tornou-se símbolo de Granada e aparece no brasão da cidade.",
+    "it": "È la parte più antica dell’Alhambra; la campana della sua Torre de la Vela è diventata un simbolo di Granada e compare nello stemma della città.",
+    "de": "Sie ist der älteste Teil der Alhambra; die Glocke ihres Torre de la Vela wurde zum Symbol Granadas und steht im Stadtwappen.",
+    "ru": "Это самая древняя часть Альгамбры; колокол её башни Торре-де-ла-Вела стал символом Гранады и изображён на гербе города.",
+    "zh": "这是阿尔罕布拉宫最古老的部分；守望塔上的大钟成了格拉纳达的象征，还出现在城市的徽章上。",
+    "hi": "यह अलहम्ब्रा का सबसे पुराना हिस्सा है; इसके तोरे दे ला वेला बुर्ज की घंटी ग्रानादा का प्रतीक बन गई और शहर के कुलचिह्न पर दिखती है।",
+    "ar": "إنها أقدم أجزاء الحمراء؛ وقد صار جرس برج لا بيلا فيها رمزًا لغرناطة ويظهر في شعار المدينة."
+   }
+  },
+  {
+   "qid": "Q47476",
+   "lat": 37.17634,
+   "lon": -3.58821,
+   "note": {
+    "en": "Its name comes from the Arabic for ‘the red one’, after the reddish colour of its walls, made of earth rich in iron.",
+    "es": "Su nombre viene del árabe y significa «la roja», por el color rojizo de sus muros, hechos de tierra rica en hierro.",
+    "fr": "Son nom vient de l’arabe et signifie « la rouge », à cause de la couleur rougeâtre de ses murs en terre riche en fer.",
+    "pt": "O seu nome vem do árabe e significa «a vermelha», pela cor avermelhada das suas muralhas, feitas de terra rica em ferro.",
+    "it": "Il suo nome viene dall’arabo e significa «la rossa», per il colore rossiccio delle sue mura, fatte di terra ricca di ferro.",
+    "de": "Ihr Name kommt aus dem Arabischen und bedeutet „die Rote“ – wegen der rötlichen Farbe ihrer Mauern aus eisenreicher Erde.",
+    "ru": "Её название по-арабски означает «красная» — из-за красноватого цвета стен, сложенных из богатой железом земли.",
+    "zh": "它的名字源自阿拉伯语，意思是“红色的”，因为它的城墙用富含铁质的泥土筑成，呈红褐色。",
+    "hi": "इसका नाम अरबी के ‘लाल वाली’ शब्द से आया है, क्योंकि लोहे से भरपूर मिट्टी से बनी इसकी दीवारें लालिमा लिए हुए हैं।",
+    "ar": "اسمها مأخوذ من العربية «الحمراء»، بسبب اللون المائل إلى الحمرة لأسوارها المبنية من تراب غني بالحديد."
+   }
+  },
+  {
+   "qid": "Q525811",
+   "lat": 37.17694,
+   "lon": -3.58528
+  },
+  {
+   "qid": "Q98501260",
+   "lat": 37.17556,
+   "lon": -3.59333
+  },
+  {
+   "qid": "Q4115057",
+   "lat": 37.17606,
+   "lon": -3.59827
+  },
+  {
+   "qid": "Q954839",
+   "lat": 37.17493,
+   "lon": -3.59798,
+   "note": {
+    "en": "It was an inn and warehouse for merchants, the only Nasrid one still standing; later it was a theatre and a coal store, which gave it its name.",
+    "es": "Fue posada y almacén de mercaderes, la única alhóndiga nazarí que se conserva; después fue teatro y almacén de carbón, de donde le viene el nombre.",
+    "fr": "C’était une auberge et un entrepôt pour marchands, le seul de l’époque nasride encore debout ; il devint ensuite un théâtre puis un dépôt de charbon, d’où son nom.",
+    "pt": "Foi estalagem e armazém de mercadores, o único nacérida que se conserva; depois foi teatro e depósito de carvão, daí o seu nome.",
+    "it": "Era una locanda e un magazzino per mercanti, l’unico di epoca nasride rimasto; poi fu teatro e deposito di carbone, da cui il nome.",
+    "de": "Es war Herberge und Lager für Kaufleute, das einzige erhaltene aus nasridischer Zeit; später diente es als Theater und Kohlenlager, daher sein Name.",
+    "ru": "Это был постоялый двор и склад для купцов — единственный сохранившийся с насридских времён; позже здесь был театр, а затем угольный склад, отсюда и название.",
+    "zh": "这里原是商人的客栈和货栈，是奈斯尔王朝唯一留存至今的一座；后来做过剧场和煤仓，“煤场”之名由此而来。",
+    "hi": "यह व्यापारियों की सराय और गोदाम था, नस्री काल का अकेला बचा हुआ ऐसा भवन; बाद में यह रंगमंच और कोयले का भंडार बना, जिससे इसका नाम पड़ा।",
+    "ar": "كان خانًا ومخزنًا للتجار، وهو الوحيد الباقي من العهد النصري؛ ثم صار مسرحًا ومستودعًا للفحم، ومن هنا جاء اسمه."
+   }
+  },
+  {
+   "qid": "Q429192",
+   "lat": 37.1763,
+   "lon": -3.59862,
+   "note": {
+    "en": "In the crypt, five lead coffins marked with initials hold Isabella, Ferdinand, their daughter Joanna, her husband Philip and a young grandson.",
+    "es": "En la cripta, cinco ataúdes de plomo marcados con iniciales guardan a Isabel, Fernando, su hija Juana, el esposo de esta, Felipe, y un nieto pequeño.",
+    "fr": "Dans la crypte, cinq cercueils de plomb marqués d’initiales renferment Isabelle, Ferdinand, leur fille Jeanne, son mari Philippe et un petit-fils mort enfant.",
+    "pt": "Na cripta, cinco caixões de chumbo marcados com iniciais guardam Isabel, Fernando, a sua filha Joana, o marido desta, Filipe, e um neto pequeno.",
+    "it": "Nella cripta, cinque bare di piombo segnate con le iniziali custodiscono Isabella, Ferdinando, la figlia Giovanna, suo marito Filippo e un nipotino.",
+    "de": "In der Krypta liegen in fünf mit Initialen versehenen Bleisärgen Isabella, Ferdinand, ihre Tochter Johanna, deren Mann Philipp und ein kleiner Enkel.",
+    "ru": "В крипте стоят пять свинцовых гробов с инициалами: Изабелла, Фердинанд, их дочь Хуана, её муж Филипп и маленький внук.",
+    "zh": "地下墓室里有五具刻着姓名首字母的铅棺，安葬着伊莎贝拉、斐迪南、他们的女儿胡安娜、胡安娜的丈夫腓力，以及一个年幼的外孙。",
+    "hi": "तहख़ाने में नाम के पहले अक्षर वाले सीसे के पाँच ताबूत हैं: इसाबेला, फ़र्डिनेंड, उनकी बेटी जुआना, उसके पति फ़िलिप और एक छोटा नाती।",
+    "ar": "في السرداب خمسة توابيت من الرصاص تحمل الأحرف الأولى من الأسماء، وفيها إيزابيلا وفرديناند وابنتهما خوانا وزوجها فيليب وحفيد صغير."
+   }
+  }
+ ]
+}

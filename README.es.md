@@ -6,7 +6,7 @@ Tours guiados para **Wiki Flight** (una ruta de aros sobre lugares reales, con e
 
 - 🌍 **Ver los tours:** https://aruvaro-chulvi.github.io/OfflinedTours/
 - ✈️ **Jugarlos:** en Offlined, Wiki Flight o Mares y Océanos → «Tours Guiados» → «Comunidad».
-- 🧭 **Hacer uno:** en Offlined (Tours Guiados → Mis tours → Enviar a la comunidad), o a mano / con un asistente de IA: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
+- 🧭 **Hacer uno:** en Offlined (Tours Guiados → Mis tours → Exportar para compartir, y lo subes tú aquí), o a mano / con un asistente de IA: [CONTRIBUTING.es.md](CONTRIBUTING.es.md).
 
 > **Enviar un tour no lo publica.** Cada tour lo comprueba un bot y después lo **revisa a mano** el responsable. Puede tardar, te pueden pedir cambios y puede no aceptarse. Solo los tours aprobados aparecen en Offlined.
 

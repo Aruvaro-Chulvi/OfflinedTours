@@ -5,17 +5,26 @@ const LANG_NAMES = { en: "English", es: "Español", fr: "Français", pt: "Portug
 const UI = {
   en: { h1: "Guided Tours", intro: "Routes for Wiki Flight and dives for Wiki Submarine, made by the Offlined community and reviewed before publishing. Download them inside Offlined.",
         all: "All", add: "+ Send your tour", stops: "stops", min: "min", by: "by", none: "No tours yet.", pick: "Choose a tour to see its route.",
-        nolang: "Not available in this language", foot: "Each tour has its own licence (shown on it). Map © OpenStreetMap contributors.", check: "Tour checker" },
+        nolang: "Not available in this language", allThemes: "All themes", allEras: "All eras", foot: "Each tour has its own licence (shown on it). Map © OpenStreetMap contributors.", check: "Tour checker" },
   es: { h1: "Tours Guiados", intro: "Rutas para Wiki Flight e inmersiones para Wiki Submarino, hechas por la comunidad de Offlined y revisadas antes de publicarse. Se descargan dentro de Offlined.",
         all: "Todos", add: "+ Envía tu tour", stops: "paradas", min: "min", by: "por", none: "Todavía no hay tours.", pick: "Elige un tour para ver su ruta.",
-        nolang: "No disponible en este idioma", foot: "Cada tour tiene su propia licencia (aparece en él). Mapa © colaboradores de OpenStreetMap.", check: "Comprobador de tours" },
+        nolang: "No disponible en este idioma", allThemes: "Todos los temas", allEras: "Todas las épocas", foot: "Cada tour tiene su propia licencia (aparece en él). Mapa © colaboradores de OpenStreetMap.", check: "Comprobador de tours" },
 };
 let lang = (navigator.language || "en").slice(0, 2); if (!LANGS.includes(lang)) lang = "en";
 try { const s = localStorage.getItem("tours_lang"); if (LANGS.includes(s)) lang = s; } catch { }
 const T = k => (UI[lang] || UI.en)[k] || UI.en[k];
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const $ = id => document.getElementById(id);
-let index = { tours: [] }, game = "", sel = null, map, layer;
+let index = { tours: [] }, game = "", sel = null, map, layer, names = { themes: {}, eras: {} }, theme = "", era = "";
+const tn = (g, k) => ((names[g] || {})[k] || {})[lang] || ((names[g] || {})[k] || {}).en || k;
+function fillFilters() {
+  const used = (k) => new Set(index.tours.flatMap(t => k === "themes" ? (t.themes || []) : (t.era ? [t.era] : [])));
+  const th = used("themes"), er = used("eras");
+  $("theme").innerHTML = `<option value="">${esc(T("allThemes"))}</option>` + Object.keys(names.themes).filter(k => th.has(k))
+    .map(k => `<option value="${k}"${k === theme ? " selected" : ""}>${esc(tn("themes", k))}</option>`).join("");
+  $("era").innerHTML = `<option value="">${esc(T("allEras"))}</option>` + Object.keys(names.eras).filter(k => er.has(k))
+    .map(k => `<option value="${k}"${k === era ? " selected" : ""}>${esc(tn("eras", k))}</option>`).join("");
+}
 const cache = {};
 
 function initMap() {
@@ -29,7 +38,8 @@ function render() {
   $("h1").textContent = T("h1"); $("intro").textContent = T("intro"); $("add").textContent = T("add");
   document.querySelector('.chip[data-g=""]').textContent = T("all");
   $("foot").innerHTML = `${esc(T("foot"))} · <a href="kit/check.html">${esc(T("check"))}</a> · <a href="https://github.com/Aruvaro-Chulvi/OfflinedTours">GitHub</a>`;
-  const list = index.tours.filter(t => !game || t.game === game);
+  fillFilters();
+  const list = index.tours.filter(t => (!game || t.game === game) && (!theme || (t.themes || []).includes(theme)) && (!era || t.era === era));
   if (!list.length) { $("list").innerHTML = `<p class="empty">${esc(T("none"))}</p>`; }
   else $("list").innerHTML = list.map(t => {
     const i = t.i18n[lang] || t.i18n.en, avail = (t.langs || {})[lang] >= 3 || t.game === "sub";
@@ -38,6 +48,7 @@ function render() {
       <div class="cv" ${cv}>${t.cover ? "" : (t.game === "flight" ? "✈️" : "🤿")}</div>
       <div class="tx"><span class="tag ${t.game}">${t.game === "flight" ? "Wiki Flight" : "Wiki Submarine"}</span>
       <h3>${esc(i.title)}</h3><div class="meta">${t.stops} ${esc(T("stops"))} · ~${t.minutes} ${esc(T("min"))}${t.km ? ` · ${t.km} km` : ""} · ${esc(T("by"))} ${esc(t.author)}</div>
+      <div>${(t.themes || []).map(k => `<span class="th">${esc(tn("themes", k))}</span>`).join("")}${t.era ? `<span class="th">${esc(tn("eras", t.era))}</span>` : ""}</div>
       ${avail ? "" : `<div class="meta">⚠ ${esc(T("nolang"))}</div>`}</div></article>`;
   }).join("");
   document.querySelectorAll(".card").forEach(c => c.onclick = () => open(c.dataset.id));
@@ -65,5 +76,9 @@ async function open(id) {
 $("lang").innerHTML = LANGS.map(l => `<option value="${l}"${l === lang ? " selected" : ""}>${LANG_NAMES[l]}</option>`).join("");
 $("lang").onchange = e => { lang = e.target.value; try { localStorage.setItem("tours_lang", lang); } catch { } render(); };
 document.querySelectorAll(".chip").forEach(c => c.onclick = () => { game = c.dataset.g; document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === c)); render(); });
+$("theme").onchange = e => { theme = e.target.value; render(); };
+$("era").onchange = e => { era = e.target.value; render(); };
 initMap();
-fetch("data/index.json").then(r => r.json()).then(d => { index = d; render(); }).catch(() => render());
+Promise.all([fetch("data/index.json").then(r => r.json()).catch(() => ({ tours: [] })),
+             fetch("kit/themes.json").then(r => r.json()).catch(() => names)])
+  .then(([d, n]) => { index = d; names = n; render(); });

@@ -1,0 +1,169 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "cordoba_al_andalus",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "religion"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "Córdoba of al-Andalus",
+   "summary": "From the ruins of Medina Azahara, the palace-city of the caliphs, to the old walled city: a medieval gate, the synagogue, the Alcázar, the Mosque–Cathedral, the bridge over the Guadalquivir and the tower that guards it."
+  },
+  "es": {
+   "title": "Córdoba de al-Ándalus",
+   "summary": "De las ruinas de Medina Azahara, la ciudad palacio de los califas, a la vieja ciudad amurallada: una puerta medieval, la sinagoga, el Alcázar, la Mezquita-catedral, el puente sobre el Guadalquivir y la torre que lo guarda."
+  },
+  "fr": {
+   "title": "Cordoue d’al-Andalus",
+   "summary": "Des ruines de Medina Azahara, la ville-palais des califes, à la vieille ville fortifiée : une porte médiévale, la synagogue, l’Alcazar, la Mosquée-cathédrale, le pont sur le Guadalquivir et la tour qui le garde."
+  },
+  "pt": {
+   "title": "Córdova do al-Ândalus",
+   "summary": "Das ruínas de Medina Azahara, a cidade-palácio dos califas, até à velha cidade amuralhada: uma porta medieval, a sinagoga, o Alcácer, a Mesquita-Catedral, a ponte sobre o Guadalquivir e a torre que a guarda."
+  },
+  "it": {
+   "title": "Cordova di al-Andalus",
+   "summary": "Dalle rovine di Medina Azahara, la città-palazzo dei califfi, alla vecchia città murata: una porta medievale, la sinagoga, l’Alcázar, la Moschea-cattedrale, il ponte sul Guadalquivir e la torre che lo sorveglia."
+  },
+  "de": {
+   "title": "Córdoba in al-Andalus",
+   "summary": "Von den Ruinen von Medina Azahara, der Palaststadt der Kalifen, in die alte ummauerte Stadt: ein mittelalterliches Tor, die Synagoge, der Alcázar, die Mezquita-Kathedrale, die Brücke über den Guadalquivir und der Turm, der sie bewacht."
+  },
+  "ru": {
+   "title": "Кордова времён аль-Андалуса",
+   "summary": "От руин Мадинат аз-Захры, города-дворца халифов, к старому городу за стенами: средневековые ворота, синагога, Алькасар, Мечеть-собор, мост через Гвадалквивир и башня, которая его охраняет."
+  },
+  "zh": {
+   "title": "安达卢斯时代的科尔多瓦",
+   "summary": "从哈里发的宫城扎赫拉古城遗址出发，飞往古老的城墙之内：一座中世纪城门、犹太会堂、王宫城堡、清真寺-主教座堂、瓜达尔基维尔河上的古桥，以及守护它的塔楼。"
+  },
+  "hi": {
+   "title": "अल-अंदलुस का कोर्डोबा",
+   "summary": "ख़लीफ़ाओं के महल-नगर मदीनत अल-ज़हरा के खंडहरों से पुराने परकोटे वाले शहर तक: एक मध्ययुगीन द्वार, यहूदी उपासनागृह, अलकाज़ार, मस्जिद-कैथेड्रल, ग्वादलक्विविर नदी का पुल और उसकी रखवाली करता बुर्ज।"
+  },
+  "ar": {
+   "title": "قرطبة الأندلسية",
+   "summary": "من أطلال مدينة الزهراء، مدينة الخلفاء وقصرهم، إلى المدينة القديمة داخل الأسوار: باب من العصور الوسطى، والكنيس، والقصر، والمسجد الكاتدرائية، والجسر على الوادي الكبير والبرج الذي يحرسه."
+  }
+ },
+ "start": {
+  "lat": 37.872,
+  "lon": -4.915,
+  "alt": 500,
+  "heading": 69
+ },
+ "stops": [
+  {
+   "qid": "Q211252",
+   "lat": 37.88608,
+   "lon": -4.86779,
+   "note": {
+    "en": "Digging began in 1911, yet only about 10 of the city’s 112 hectares have been uncovered so far.",
+    "es": "Las excavaciones empezaron en 1911 y, aun así, solo se han descubierto unas 10 de las 112 hectáreas de la ciudad.",
+    "fr": "Les fouilles ont commencé en 1911, et pourtant seuls environ 10 des 112 hectares de la ville ont été dégagés.",
+    "pt": "As escavações começaram em 1911 e, mesmo assim, só foram descobertos cerca de 10 dos 112 hectares da cidade.",
+    "it": "Gli scavi sono iniziati nel 1911, eppure finora sono stati riportati alla luce solo circa 10 dei 112 ettari della città.",
+    "de": "Die Ausgrabungen begannen 1911, und doch sind bisher nur etwa 10 der 112 Hektar der Stadt freigelegt.",
+    "ru": "Раскопки начались в 1911 году, но пока открыто лишь около 10 из 112 гектаров города.",
+    "zh": "考古发掘始于1911年，但到目前为止，这座城112公顷的面积中只发掘了约10公顷。",
+    "hi": "खुदाई 1911 में शुरू हुई थी, फिर भी अब तक शहर के 112 हेक्टेयर में से केवल लगभग 10 हेक्टेयर ही खोदे जा सके हैं।",
+    "ar": "بدأت الحفريات عام 1911، ومع ذلك لم يُكشف حتى الآن إلا نحو 10 هكتارات من أصل 112 هكتارًا هي مساحة المدينة."
+   }
+  },
+  {
+   "qid": "Q9064500",
+   "lat": 37.88065,
+   "lon": -4.78407
+  },
+  {
+   "qid": "Q2643179",
+   "lat": 37.87979,
+   "lon": -4.78344,
+   "note": {
+    "en": "Finished in 1315, it is the only synagogue in Córdoba that survived; after 1492 it became a hospital and later a shoemakers’ meeting house.",
+    "es": "Terminada en 1315, es la única sinagoga de Córdoba que se salvó; después de 1492 fue hospital y más tarde sede del gremio de zapateros.",
+    "fr": "Achevée en 1315, c’est la seule synagogue de Cordoue qui ait survécu ; après 1492, elle devint un hôpital, puis le siège de la confrérie des cordonniers.",
+    "pt": "Concluída em 1315, é a única sinagoga de Córdova que sobreviveu; depois de 1492 foi hospital e, mais tarde, sede da corporação dos sapateiros.",
+    "it": "Terminata nel 1315, è l’unica sinagoga di Cordova sopravvissuta; dopo il 1492 divenne un ospedale e poi la sede della corporazione dei calzolai.",
+    "de": "Die 1315 vollendete Synagoge ist die einzige erhaltene in Córdoba; nach 1492 wurde sie ein Krankenhaus und später das Haus der Schuhmacherzunft.",
+    "ru": "Построенная в 1315 году, это единственная уцелевшая синагога Кордовы; после 1492 года здесь был госпиталь, а позже — дом цеха сапожников.",
+    "zh": "这座犹太会堂建成于1315年，是科尔多瓦唯一幸存的犹太会堂；1492年后它先成了医院，后来又成了鞋匠行会的会所。",
+    "hi": "1315 में बना यह कोर्डोबा का अकेला बचा हुआ यहूदी उपासनागृह है; 1492 के बाद यह अस्पताल बना और बाद में मोचियों के संघ का भवन।",
+    "ar": "اكتمل بناؤه عام 1315، وهو الكنيس الوحيد الباقي في قرطبة؛ وبعد عام 1492 صار مستشفى، ثم مقرًا لنقابة الإسكافيين."
+   }
+  },
+  {
+   "qid": "Q212625",
+   "lat": 37.87660,
+   "lon": -4.78138,
+   "note": {
+    "en": "In this palace Christopher Columbus first met Queen Isabella and King Ferdinand to ask for their support for his voyage west.",
+    "es": "En este palacio Cristóbal Colón se reunió por primera vez con Isabel y Fernando para pedirles apoyo para su viaje hacia el oeste.",
+    "fr": "C’est dans ce palais que Christophe Colomb rencontra pour la première fois la reine Isabelle et le roi Ferdinand pour leur demander de soutenir son voyage vers l’ouest.",
+    "pt": "Neste palácio, Cristóvão Colombo encontrou-se pela primeira vez com a rainha Isabel e o rei Fernando para lhes pedir apoio para a sua viagem para oeste.",
+    "it": "In questo palazzo Cristoforo Colombo incontrò per la prima volta la regina Isabella e il re Ferdinando per chiedere il loro aiuto per il suo viaggio verso ovest.",
+    "de": "In diesem Palast traf Christoph Kolumbus zum ersten Mal Königin Isabella und König Ferdinand, um sie um Unterstützung für seine Reise nach Westen zu bitten.",
+    "ru": "В этом дворце Христофор Колумб впервые встретился с королевой Изабеллой и королём Фердинандом, чтобы попросить поддержать его плавание на запад.",
+    "zh": "正是在这座宫殿里，哥伦布第一次觐见伊莎贝拉女王和斐迪南国王，请求他们支持他向西航行。",
+    "hi": "इसी महल में क्रिस्टोफ़र कोलंबस पहली बार रानी इसाबेला और राजा फ़र्डिनेंड से मिले थे, ताकि पश्चिम की ओर अपनी यात्रा के लिए उनका साथ माँग सकें।",
+    "ar": "في هذا القصر التقى كريستوفر كولومبوس لأول مرة بالملكة إيزابيلا والملك فرديناند ليطلب دعمهما لرحلته نحو الغرب."
+   }
+  },
+  {
+   "qid": "Q33200",
+   "lat": 37.87887,
+   "lon": -4.77934,
+   "note": {
+    "en": "Some 850 columns of jasper, onyx, marble and granite hold up its double arches, like a forest of stone.",
+    "es": "Unas 850 columnas de jaspe, ónice, mármol y granito sostienen sus arcos dobles, como un bosque de piedra.",
+    "fr": "Quelque 850 colonnes de jaspe, d’onyx, de marbre et de granit soutiennent ses doubles arcs, comme une forêt de pierre.",
+    "pt": "Cerca de 850 colunas de jaspe, ónix, mármore e granito sustentam os seus arcos duplos, como uma floresta de pedra.",
+    "it": "Circa 850 colonne di diaspro, onice, marmo e granito reggono i suoi archi doppi, come una foresta di pietra.",
+    "de": "Rund 850 Säulen aus Jaspis, Onyx, Marmor und Granit tragen ihre doppelten Bögen – wie ein Wald aus Stein.",
+    "ru": "Около 850 колонн из яшмы, оникса, мрамора и гранита держат её двойные арки, словно каменный лес.",
+    "zh": "约850根由碧玉、缟玛瑙、大理石和花岗岩制成的柱子撑起双层拱券，宛如一片石头森林。",
+    "hi": "जैस्पर, गोमेद, संगमरमर और ग्रेनाइट के लगभग 850 स्तंभ इसकी दोहरी मेहराबों को थामे हुए हैं, मानो पत्थर का जंगल हो।",
+    "ar": "نحو 850 عمودًا من اليشب والجزع والرخام والغرانيت تحمل أقواسه المزدوجة، كأنها غابة من حجر."
+   }
+  },
+  {
+   "qid": "Q97625652",
+   "lat": 37.87663,
+   "lon": -4.77788,
+   "note": {
+    "en": "For some two thousand years it was Córdoba’s only bridge over the Guadalquivir, until a new one was built in the mid-20th century.",
+    "es": "Durante unos dos mil años fue el único puente de Córdoba sobre el Guadalquivir, hasta que se construyó otro a mediados del siglo XX.",
+    "fr": "Pendant quelque deux mille ans, ce fut le seul pont de Cordoue sur le Guadalquivir, jusqu’à la construction d’un autre au milieu du XXe siècle.",
+    "pt": "Durante cerca de dois mil anos foi a única ponte de Córdova sobre o Guadalquivir, até se construir outra em meados do século XX.",
+    "it": "Per circa duemila anni è stato l’unico ponte di Cordova sul Guadalquivir, finché a metà del Novecento ne fu costruito un altro.",
+    "de": "Rund zweitausend Jahre lang war sie Córdobas einzige Brücke über den Guadalquivir, bis Mitte des 20. Jahrhunderts eine neue gebaut wurde.",
+    "ru": "Около двух тысяч лет это был единственный мост Кордовы через Гвадалквивир — пока в середине XX века не построили новый.",
+    "zh": "大约两千年间，它一直是科尔多瓦横跨瓜达尔基维尔河的唯一一座桥，直到20世纪中叶才建起另一座。",
+    "hi": "लगभग दो हज़ार वर्षों तक यह ग्वादलक्विविर नदी पर कोर्डोबा का इकलौता पुल था, जब तक 20वीं सदी के मध्य में दूसरा पुल नहीं बना।",
+    "ar": "ظل نحو ألفي عام الجسر الوحيد في قرطبة على نهر الوادي الكبير، إلى أن بُني جسر آخر في منتصف القرن العشرين."
+   }
+  },
+  {
+   "qid": "Q97625199",
+   "lat": 37.87565,
+   "lon": -4.77659,
+   "note": {
+    "en": "Built to guard the bridge, this fortress was later a prison for nobles and a girls’ school; today it is a museum about al-Andalus.",
+    "es": "Construida para proteger el puente, esta fortaleza fue después prisión de nobles y escuela de niñas; hoy es un museo sobre al-Ándalus.",
+    "fr": "Construite pour garder le pont, cette forteresse fut ensuite une prison pour nobles et une école de filles ; c’est aujourd’hui un musée sur al-Andalus.",
+    "pt": "Construída para proteger a ponte, esta fortaleza foi depois prisão de nobres e escola de meninas; hoje é um museu sobre o al-Ândalus.",
+    "it": "Costruita per difendere il ponte, questa fortezza fu poi prigione per nobili e scuola femminile; oggi è un museo su al-Andalus.",
+    "de": "Die Festung wurde zum Schutz der Brücke gebaut und war später ein Gefängnis für Adlige und eine Mädchenschule; heute ist sie ein Museum über al-Andalus.",
+    "ru": "Эта крепость, построенная для охраны моста, позже была тюрьмой для знати и школой для девочек; сегодня здесь музей аль-Андалуса.",
+    "zh": "这座堡垒原本用来守护古桥，后来做过关押贵族的监狱和女子学校；如今是一座介绍安达卢斯的博物馆。",
+    "hi": "पुल की रक्षा के लिए बना यह क़िला बाद में सरदारों की जेल और लड़कियों का विद्यालय रहा; आज यह अल-अंदलुस का संग्रहालय है।",
+    "ar": "بُنيت هذه القلعة لحماية الجسر، ثم صارت سجنًا للنبلاء ومدرسة للبنات؛ وهي اليوم متحف عن الأندلس."
+   }
+  }
+ ]
+}

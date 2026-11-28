@@ -1,0 +1,176 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "toledo_tres_culturas",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "religion"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "Toledo of the Three Cultures",
+   "summary": "A low flight over medieval Toledo, where Christians, Muslims and Jews lived side by side: a mosque from the year 999, a Gothic cathedral, two synagogues, a royal monastery and the two bridges that guard the city above the Tagus."
+  },
+  "es": {
+   "title": "Toledo de las tres culturas",
+   "summary": "Un vuelo bajo sobre el Toledo medieval, donde convivieron cristianos, musulmanes y judíos: una mezquita del año 999, una catedral gótica, dos sinagogas, un monasterio real y los dos puentes que guardan la ciudad sobre el Tajo."
+  },
+  "fr": {
+   "title": "Tolède des trois cultures",
+   "summary": "Un vol à basse altitude sur la Tolède médiévale, où vivaient côte à côte chrétiens, musulmans et juifs : une mosquée de l’an 999, une cathédrale gothique, deux synagogues, un monastère royal et les deux ponts qui gardent la ville au-dessus du Tage."
+  },
+  "pt": {
+   "title": "Toledo das três culturas",
+   "summary": "Um voo baixo sobre a Toledo medieval, onde conviveram cristãos, muçulmanos e judeus: uma mesquita do ano 999, uma catedral gótica, duas sinagogas, um mosteiro real e as duas pontes que guardam a cidade sobre o Tejo."
+  },
+  "it": {
+   "title": "Toledo delle tre culture",
+   "summary": "Un volo radente sulla Toledo medievale, dove convivevano cristiani, musulmani ed ebrei: una moschea dell’anno 999, una cattedrale gotica, due sinagoghe, un monastero reale e i due ponti che custodiscono la città sul Tago."
+  },
+  "de": {
+   "title": "Toledo der drei Kulturen",
+   "summary": "Ein Tiefflug über das mittelalterliche Toledo, wo Christen, Muslime und Juden nebeneinander lebten: eine Moschee aus dem Jahr 999, eine gotische Kathedrale, zwei Synagogen, ein königliches Kloster und die zwei Brücken, die die Stadt über dem Tajo bewachen."
+  },
+  "ru": {
+   "title": "Толедо трёх культур",
+   "summary": "Полёт на малой высоте над средневековым Толедо, где жили рядом христиане, мусульмане и евреи: мечеть 999 года, готический собор, две синагоги, королевский монастырь и два моста, охраняющие город над Тахо."
+  },
+  "zh": {
+   "title": "三种文化的托莱多",
+   "summary": "低空飞越中世纪的托莱多，这里曾是基督徒、穆斯林和犹太人比邻而居的城市：一座建于999年的清真寺、一座哥特式大教堂、两座犹太会堂、一座王家修道院，以及在塔霍河上守护城市的两座古桥。"
+  },
+  "hi": {
+   "title": "तीन संस्कृतियों का तोलेदो",
+   "summary": "मध्यकालीन तोलेदो के ऊपर नीची उड़ान, जहाँ ईसाई, मुसलमान और यहूदी साथ-साथ रहते थे: वर्ष 999 की एक मस्जिद, एक गॉथिक गिरजाघर, दो सिनेगॉग, एक शाही मठ और ताहो नदी पर शहर की रखवाली करते दो पुल।"
+  },
+  "ar": {
+   "title": "طليطلة الثقافات الثلاث",
+   "summary": "طيران منخفض فوق طليطلة في العصور الوسطى، حيث عاش المسيحيون والمسلمون واليهود جنبًا إلى جنب: مسجد من عام 999، وكاتدرائية قوطية، وكنيسان يهوديان، ودير ملكي، والجسران اللذان يحرسان المدينة فوق نهر تاجه."
+  }
+ },
+ "stops": [
+  {
+   "qid": "Q581532",
+   "lat": 39.8603,
+   "lon": -4.0175,
+   "type": "landmark",
+   "note": {
+    "en": "Its name comes from the Arabic al-qantara, which means «the bridge», so «Puente de Alcántara» really means «Bridge of the Bridge».",
+    "es": "Su nombre viene del árabe al-qantara, que significa «el puente», así que «puente de Alcántara» quiere decir en realidad «puente del Puente».",
+    "fr": "Son nom vient de l’arabe al-qantara, qui veut dire « le pont » : « Puente de Alcántara » signifie donc en réalité « pont du Pont ».",
+    "pt": "O seu nome vem do árabe al-qantara, que significa «a ponte», por isso «Puente de Alcántara» quer dizer na verdade «ponte da Ponte».",
+    "it": "Il suo nome viene dall’arabo al-qantara, che significa «il ponte», quindi «Puente de Alcántara» vuol dire in realtà «ponte del Ponte».",
+    "de": "Sein Name kommt vom arabischen al-qantara, «die Brücke» – «Puente de Alcántara» heißt also eigentlich «Brücke der Brücke».",
+    "ru": "Его название происходит от арабского «аль-кантара» — «мост», так что «Пуэнте-де-Алькантара» на самом деле значит «мост Моста».",
+    "zh": "它的名字来自阿拉伯语al-qantara，意思是“桥”，所以“阿尔坎塔拉桥”其实就是“桥之桥”。",
+    "hi": "इसका नाम अरबी शब्द अल-क़न्तरा से आया है, जिसका अर्थ है «पुल», इसलिए «पुएन्ते दे आल्कान्तारा» का असली अर्थ है «पुल का पुल»।",
+    "ar": "يأتي اسمه من الكلمة العربية «القنطرة» أي الجسر، لذا فإن «بوينتي دي ألكانتارا» تعني في الحقيقة «جسر القنطرة»."
+   }
+  },
+  {
+   "qid": "Q1324080",
+   "lat": 39.86056,
+   "lon": -4.02425,
+   "type": "landmark",
+   "note": {
+    "en": "An Arabic inscription made of bricks on its façade says that this little mosque was built in the year 999.",
+    "es": "Una inscripción árabe hecha con ladrillos en su fachada dice que esta pequeña mezquita se construyó en el año 999.",
+    "fr": "Une inscription arabe faite de briques sur sa façade indique que cette petite mosquée fut construite en l’an 999.",
+    "pt": "Uma inscrição árabe feita de tijolos na sua fachada diz que esta pequena mesquita foi construída no ano 999.",
+    "it": "Un’iscrizione araba fatta di mattoni sulla facciata dice che questa piccola moschea fu costruita nell’anno 999.",
+    "de": "Eine arabische Inschrift aus Ziegeln an der Fassade sagt, dass diese kleine Moschee im Jahr 999 erbaut wurde.",
+    "ru": "Арабская надпись из кирпичей на фасаде сообщает, что эта маленькая мечеть была построена в 999 году.",
+    "zh": "正面墙上一段用砖砌成的阿拉伯文铭文写着，这座小清真寺建于999年。",
+    "hi": "इसके अग्रभाग पर ईंटों से बना एक अरबी शिलालेख बताता है कि यह छोटी मस्जिद वर्ष 999 में बनी थी।",
+    "ar": "تقول كتابة عربية مصنوعة من الآجرّ على واجهته إن هذا المسجد الصغير بُني عام 999."
+   }
+  },
+  {
+   "qid": "Q1326589",
+   "lat": 39.85806,
+   "lon": -4.02056,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q1123180",
+   "lat": 39.85708,
+   "lon": -4.02389,
+   "type": "landmark",
+   "note": {
+    "en": "It was begun in 1226 where the city’s main mosque had stood, and its great central vaults were not finished until 1493.",
+    "es": "Se empezó en 1226 donde había estado la mezquita mayor de la ciudad, y sus grandes bóvedas centrales no se terminaron hasta 1493.",
+    "fr": "Elle fut commencée en 1226 là où se dressait la grande mosquée de la ville, et ses grandes voûtes centrales ne furent achevées qu’en 1493.",
+    "pt": "Foi começada em 1226 onde estivera a mesquita principal da cidade, e as suas grandes abóbadas centrais só ficaram prontas em 1493.",
+    "it": "Fu iniziata nel 1226 dove sorgeva la moschea principale della città, e le sue grandi volte centrali furono finite solo nel 1493.",
+    "de": "Sie wurde 1226 dort begonnen, wo die Hauptmoschee der Stadt gestanden hatte, und ihre großen Mittelgewölbe wurden erst 1493 fertig.",
+    "ru": "Собор начали строить в 1226 году на месте главной мечети города, а его большие центральные своды закончили только в 1493 году.",
+    "zh": "大教堂于1226年在城市大清真寺的旧址上动工，中殿的巨大拱顶直到1493年才完工。",
+    "hi": "इसका निर्माण 1226 में वहाँ शुरू हुआ जहाँ शहर की मुख्य मस्जिद थी, और इसकी बड़ी बीच की मेहराबदार छतें 1493 में जाकर पूरी हुईं।",
+    "ar": "بدأ بناؤها عام 1226 في موضع المسجد الجامع للمدينة، ولم تكتمل قبوها المركزية الكبيرة إلا عام 1493."
+   }
+  },
+  {
+   "qid": "Q1811506",
+   "lat": 39.85572,
+   "lon": -4.02944,
+   "type": "landmark",
+   "note": {
+    "en": "It was built around 1357 as the private synagogue of Samuel ha-Levi, treasurer of King Peter of Castile; since 1910 it has been the Sephardic Museum.",
+    "es": "Se construyó hacia 1357 como sinagoga privada de Samuel ha-Leví, tesorero del rey Pedro I de Castilla; desde 1910 es el Museo Sefardí.",
+    "fr": "Elle fut construite vers 1357 comme synagogue privée de Samuel ha-Levi, trésorier du roi Pierre Ier de Castille ; depuis 1910, c’est le Musée séfarade.",
+    "pt": "Foi construída por volta de 1357 como sinagoga privada de Samuel ha-Levi, tesoureiro do rei Pedro I de Castela; desde 1910 é o Museu Sefardita.",
+    "it": "Fu costruita verso il 1357 come sinagoga privata di Samuel ha-Levi, tesoriere del re Pietro I di Castiglia; dal 1910 è il Museo Sefardita.",
+    "de": "Sie wurde um 1357 als private Synagoge von Samuel ha-Levi erbaut, dem Schatzmeister König Peters I. von Kastilien; seit 1910 ist sie das Sephardische Museum.",
+    "ru": "Её построили около 1357 года как частную синагогу Самуэля ха-Леви, казначея короля Педро I Кастильского; с 1910 года здесь Сефардский музей.",
+    "zh": "它约建于1357年，是卡斯蒂利亚国王佩德罗一世的财政大臣撒母耳·哈列维的私人犹太会堂；自1910年起成为塞法迪犹太博物馆。",
+    "hi": "यह लगभग 1357 में कास्तीया के राजा पेद्रो प्रथम के कोषाध्यक्ष सामुएल हा-लेवी के निजी सिनेगॉग के रूप में बना था; 1910 से यह सेफ़ार्दी संग्रहालय है।",
+    "ar": "بُني نحو عام 1357 كنيسًا خاصًا لصموئيل هاليفي، أمين خزانة ملك قشتالة بيدرو الأول؛ ومنذ 1910 صار المتحف السفاردي."
+   }
+  },
+  {
+   "qid": "Q1568115",
+   "lat": 39.85694,
+   "lon": -4.03044,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q1289106",
+   "lat": 39.85769,
+   "lon": -4.03158,
+   "type": "landmark",
+   "note": {
+    "en": "The chains hanging on its walls were worn by Christian prisoners freed during the war of Granada; Queen Isabella ordered them to be hung there in 1494.",
+    "es": "Las cadenas que cuelgan de sus muros las llevaron prisioneros cristianos liberados durante la guerra de Granada; la reina Isabel mandó colgarlas en 1494.",
+    "fr": "Les chaînes accrochées à ses murs ont été portées par des prisonniers chrétiens libérés pendant la guerre de Grenade ; la reine Isabelle ordonna de les y suspendre en 1494.",
+    "pt": "As correntes penduradas nas suas paredes foram usadas por prisioneiros cristãos libertados durante a guerra de Granada; a rainha Isabel mandou pendurá-las em 1494.",
+    "it": "Le catene appese ai suoi muri furono portate da prigionieri cristiani liberati durante la guerra di Granada; la regina Isabella ordinò di appenderle nel 1494.",
+    "de": "Die Ketten an seinen Mauern trugen christliche Gefangene, die im Krieg um Granada befreit wurden; Königin Isabella ließ sie 1494 dort aufhängen.",
+    "ru": "Цепи на его стенах носили христианские пленники, освобождённые во время Гранадской войны; королева Изабелла велела повесить их здесь в 1494 году.",
+    "zh": "挂在外墙上的锁链，曾属于格拉纳达战争中获释的基督徒囚犯；伊莎贝拉女王于1494年下令把它们挂在这里。",
+    "hi": "इसकी दीवारों पर लटकी ज़ंजीरें ग्रानादा के युद्ध के दौरान छुड़ाए गए ईसाई क़ैदियों ने पहनी थीं; रानी इसाबेल ने 1494 में इन्हें यहाँ टाँगने का आदेश दिया।",
+    "ar": "السلاسل المعلّقة على جدرانه كان يرتديها أسرى مسيحيون أُطلق سراحهم خلال حرب غرناطة؛ وقد أمرت الملكة إيزابيل بتعليقها هنا عام 1494."
+   }
+  },
+  {
+   "qid": "Q1518670",
+   "lat": 39.8566,
+   "lon": -4.03423,
+   "type": "landmark",
+   "note": {
+    "en": "A legend says that its builder found a mistake that would make the bridge fall, so his wife secretly set it on fire at night and it was rebuilt properly.",
+    "es": "Cuenta una leyenda que su constructor descubrió un error que haría caer el puente, así que su mujer le prendió fuego en secreto de noche y se rehízo bien.",
+    "fr": "Une légende raconte que son bâtisseur découvrit une erreur qui allait faire tomber le pont ; sa femme y mit le feu en secret la nuit, et il fut reconstruit correctement.",
+    "pt": "Conta uma lenda que o seu construtor descobriu um erro que faria cair a ponte, por isso a mulher dele lhe pegou fogo em segredo à noite e ela foi refeita como devia.",
+    "it": "Una leggenda racconta che il costruttore scoprì un errore che avrebbe fatto crollare il ponte; sua moglie gli diede fuoco di nascosto di notte e fu ricostruito come si deve.",
+    "de": "Eine Legende erzählt, der Baumeister habe einen Fehler entdeckt, durch den die Brücke einstürzen würde; seine Frau zündete sie heimlich nachts an, und sie wurde richtig neu gebaut.",
+    "ru": "Легенда гласит, что строитель нашёл ошибку, из-за которой мост рухнул бы; его жена тайком подожгла мост ночью, и его отстроили заново как следует.",
+    "zh": "传说建桥师发现了一个会让桥倒塌的错误，于是他的妻子趁夜偷偷放火烧了桥，后来这座桥被正确地重建。",
+    "hi": "एक किंवदंती कहती है कि इसके निर्माता को एक ऐसी ग़लती का पता चला जिससे पुल गिर जाता, इसलिए उसकी पत्नी ने रात में चुपके से उसमें आग लगा दी और पुल ठीक से दोबारा बनाया गया।",
+    "ar": "تروي أسطورة أن بانيه اكتشف خطأ سيُسقط الجسر، فأشعلت زوجته فيه النار سرًّا ليلًا، ثم أُعيد بناؤه على نحو صحيح."
+   }
+  }
+ ]
+}

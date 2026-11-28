@@ -1,0 +1,169 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "merida_romana",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "ancient",
+ "i18n": {
+  "en": {
+   "title": "Roman Mérida",
+   "summary": "Augusta Emerita, founded in 25 BC for retired Roman soldiers: fly from the Proserpina dam and the Aqueduct of the Miracles to the circus, the amphitheatre, the theatre, the temple of the forum and the great bridge over the Guadiana."
+  },
+  "es": {
+   "title": "Mérida romana",
+   "summary": "Augusta Emerita, fundada en el 25 a. C. para soldados veteranos de Roma: vuela desde la presa de Proserpina y el acueducto de los Milagros hasta el circo, el anfiteatro, el teatro, el templo del foro y el gran puente sobre el Guadiana."
+  },
+  "fr": {
+   "title": "Mérida romaine",
+   "summary": "Augusta Emerita, fondée en 25 av. J.-C. pour des vétérans de l’armée romaine : volez du barrage de Proserpina et de l’aqueduc des Miracles jusqu’au cirque, à l’amphithéâtre, au théâtre, au temple du forum et au grand pont sur le Guadiana."
+  },
+  "pt": {
+   "title": "Mérida romana",
+   "summary": "Augusta Emerita, fundada em 25 a.C. para soldados veteranos de Roma: voa desde a barragem de Proserpina e o aqueduto dos Milagres até ao circo, ao anfiteatro, ao teatro, ao templo do fórum e à grande ponte sobre o Guadiana."
+  },
+  "it": {
+   "title": "Mérida romana",
+   "summary": "Augusta Emerita, fondata nel 25 a.C. per i veterani dell’esercito romano: vola dalla diga di Proserpina e dall’acquedotto dei Miracoli fino al circo, all’anfiteatro, al teatro, al tempio del foro e al grande ponte sul Guadiana."
+  },
+  "de": {
+   "title": "Das römische Mérida",
+   "summary": "Augusta Emerita, 25 v. Chr. für altgediente römische Soldaten gegründet: Flieg vom Proserpina-Damm und dem Aquädukt Los Milagros zum Circus, zum Amphitheater, zum Theater, zum Tempel am Forum und zur großen Brücke über den Guadiana."
+  },
+  "ru": {
+   "title": "Римская Мерида",
+   "summary": "Августа Эмерита, основанная в 25 году до н. э. для римских ветеранов: пролети от плотины Прозерпина и акведука Милагрос к цирку, амфитеатру, театру, храму на форуме и большому мосту через Гвадиану."
+  },
+  "zh": {
+   "title": "罗马时代的梅里达",
+   "summary": "奥古斯塔·埃梅里塔建于公元前25年，用来安置罗马退伍老兵：从普罗塞尔皮纳水坝和奇迹水道桥出发，飞过战车竞技场、圆形竞技场、剧场和广场上的神庙，直到瓜迪亚纳河上的长桥。"
+  },
+  "hi": {
+   "title": "रोमन मेरिडा",
+   "summary": "ऑगस्टा एमेरिटा, जिसे 25 ईसा पूर्व में रोम के पूर्व सैनिकों के लिए बसाया गया था: प्रोसेरपिना बाँध और चमत्कारों के जलसेतु से उड़कर सर्कस, एम्फ़ीथिएटर, रंगमंच, फ़ोरम के मंदिर और ग्वादियाना नदी पर बने लंबे पुल तक जाइए।"
+  },
+  "ar": {
+   "title": "ميريدا الرومانية",
+   "summary": "أوغستا إميريتا، التي أُسست عام 25 ق.م لقدامى جنود روما: حلّق من سد بروسيربينا وقناة المعجزات إلى ميدان السباق والمدرج والمسرح ومعبد الساحة العامة والجسر الكبير على نهر وادي آنة."
+  }
+ },
+ "start": {
+  "lat": 39.012,
+  "lon": -6.376,
+  "alt": 500,
+  "heading": 170
+ },
+ "stops": [
+  {
+   "qid": "Q1818061",
+   "lat": 38.96963,
+   "lon": -6.36670,
+   "note": {
+    "en": "Its granite wall, about 428 m long, still holds back a reservoir; in summer people come here to swim.",
+    "es": "Su muro de granito, de unos 428 m de largo, todavía retiene el agua del embalse; en verano la gente viene aquí a bañarse.",
+    "fr": "Son mur de granit, long d’environ 428 m, retient toujours l’eau du réservoir ; en été, on vient s’y baigner.",
+    "pt": "O seu muro de granito, com cerca de 428 m de comprimento, ainda retém a água da albufeira; no verão, as pessoas vêm cá tomar banho.",
+    "it": "Il suo muro di granito, lungo circa 428 m, trattiene ancora l’acqua del bacino; d’estate la gente viene qui a fare il bagno.",
+    "de": "Ihre etwa 428 m lange Granitmauer staut noch heute das Wasser auf; im Sommer kommen die Leute zum Baden hierher.",
+    "ru": "Её гранитная стена длиной около 428 м до сих пор удерживает воду водохранилища; летом сюда приезжают купаться.",
+    "zh": "它约428米长的花岗岩坝墙至今仍拦着一湖水；夏天，人们会来这里游泳。",
+    "hi": "इसकी लगभग 428 मीटर लंबी ग्रेनाइट की दीवार आज भी जलाशय का पानी रोके हुए है; गर्मियों में लोग यहाँ तैरने आते हैं।",
+    "ar": "لا يزال جداره الغرانيتي، البالغ طوله نحو 428 مترًا، يحجز مياه الخزان؛ وفي الصيف يأتي الناس إلى هنا للسباحة."
+   }
+  },
+  {
+   "qid": "Q3774528",
+   "lat": 38.92444,
+   "lon": -6.34806,
+   "note": {
+    "en": "People in Mérida named it the Aqueduct of the Miracles because it seemed a miracle that it had stood for so many centuries.",
+    "es": "Los emeritenses lo llamaron acueducto de los Milagros porque parecía un milagro que siguiera en pie después de tantos siglos.",
+    "fr": "Les habitants de Mérida l’ont appelé aqueduc des Miracles, car il semblait miraculeux qu’il tienne encore debout après tant de siècles.",
+    "pt": "Os habitantes de Mérida chamaram-lhe aqueduto dos Milagres porque parecia um milagre continuar de pé após tantos séculos.",
+    "it": "Gli abitanti di Mérida lo chiamarono acquedotto dei Miracoli perché sembrava un miracolo che fosse ancora in piedi dopo tanti secoli.",
+    "de": "Die Einwohner von Mérida nannten ihn Aquädukt der Wunder, weil es wie ein Wunder schien, dass er nach so vielen Jahrhunderten noch stand.",
+    "ru": "Жители Мериды назвали его акведуком Чудес: казалось чудом, что он простоял столько веков.",
+    "zh": "梅里达人称它为“奇迹水道桥”，因为它屹立了这么多个世纪，简直像个奇迹。",
+    "hi": "मेरिडा के लोगों ने इसे ‘चमत्कारों का जलसेतु’ नाम दिया, क्योंकि इतनी सदियों तक इसका खड़ा रहना किसी चमत्कार जैसा लगता था।",
+    "ar": "سمّاها أهل ميريدا قناة المعجزات، لأن بقاءها قائمة طوال هذه القرون بدا لهم معجزة."
+   }
+  },
+  {
+   "qid": "Q1984155",
+   "lat": 38.91981,
+   "lon": -6.33231,
+   "note": {
+    "en": "Chariot races were held here: the circus is more than 400 m long and could hold up to 30,000 spectators.",
+    "es": "Aquí se celebraban carreras de carros: el circo mide más de 400 m de largo y cabían hasta 30 000 espectadores.",
+    "fr": "On y organisait des courses de chars : le cirque mesure plus de 400 m de long et pouvait accueillir jusqu’à 30 000 spectateurs.",
+    "pt": "Aqui faziam-se corridas de carros: o circo tem mais de 400 m de comprimento e cabiam até 30 000 espectadores.",
+    "it": "Qui si correvano le gare dei carri: il circo è lungo più di 400 m e poteva ospitare fino a 30.000 spettatori.",
+    "de": "Hier fanden Wagenrennen statt: Der Circus ist über 400 m lang und bot bis zu 30.000 Zuschauern Platz.",
+    "ru": "Здесь проходили гонки колесниц: цирк длиной более 400 м вмещал до 30 000 зрителей.",
+    "zh": "这里曾举行战车比赛：竞技场长400多米，最多可容纳3万名观众。",
+    "hi": "यहाँ रथ-दौड़ें होती थीं: यह सर्कस 400 मीटर से ज़्यादा लंबा है और इसमें 30,000 तक दर्शक बैठ सकते थे।",
+    "ar": "كانت تُقام هنا سباقات العربات: يزيد طول الميدان على 400 متر، وكان يتسع لما يصل إلى 30 ألف متفرج."
+   }
+  },
+  {
+   "qid": "Q2360379",
+   "lat": 38.91619,
+   "lon": -6.33772
+  },
+  {
+   "qid": "Q2700544",
+   "lat": 38.91536,
+   "lon": -6.33866,
+   "note": {
+    "en": "Opened around 16–15 BC, it still has an audience: the Mérida Classical Theatre Festival has been held here since 1933.",
+    "es": "Inaugurado hacia el 16-15 a. C., todavía tiene público: desde 1933 acoge el Festival Internacional de Teatro Clásico de Mérida.",
+    "fr": "Inauguré vers 16-15 av. J.-C., il a toujours du public : le Festival de théâtre classique de Mérida s’y tient depuis 1933.",
+    "pt": "Inaugurado por volta de 16-15 a.C., ainda tem público: desde 1933 acolhe o Festival de Teatro Clássico de Mérida.",
+    "it": "Inaugurato intorno al 16-15 a.C., ha ancora un pubblico: dal 1933 ospita il Festival di teatro classico di Mérida.",
+    "de": "Um 16–15 v. Chr. eröffnet, hat es noch immer Publikum: Seit 1933 findet hier das Festival des klassischen Theaters von Mérida statt.",
+    "ru": "Открытый около 16–15 годов до н. э., театр и сегодня собирает зрителей: с 1933 года здесь проходит фестиваль классического театра.",
+    "zh": "这座剧场约在公元前16至前15年落成，如今仍有观众：自1933年起，梅里达古典戏剧节一直在这里举办。",
+    "hi": "लगभग 16–15 ईसा पूर्व खुले इस रंगमंच में आज भी दर्शक आते हैं: 1933 से यहाँ मेरिडा का शास्त्रीय रंगमंच महोत्सव होता है।",
+    "ar": "افتُتح نحو عام 16–15 ق.م وما زال يستقبل الجمهور: إذ يُقام فيه منذ عام 1933 مهرجان ميريدا للمسرح الكلاسيكي."
+   }
+  },
+  {
+   "qid": "Q18808444",
+   "lat": 38.91639,
+   "lon": -6.34417,
+   "note": {
+    "en": "Despite its name, it was not a temple of the goddess Diana but of the cult of the emperors; in the 16th century a palace was built inside it.",
+    "es": "Pese a su nombre, no era un templo de la diosa Diana, sino del culto a los emperadores; en el siglo XVI se construyó un palacio en su interior.",
+    "fr": "Malgré son nom, ce n’était pas un temple de la déesse Diane mais du culte des empereurs ; au XVIe siècle, on construisit un palais à l’intérieur.",
+    "pt": "Apesar do nome, não era um templo da deusa Diana, mas do culto aos imperadores; no século XVI construiu-se um palácio no seu interior.",
+    "it": "Nonostante il nome, non era un tempio della dea Diana ma del culto degli imperatori; nel XVI secolo vi fu costruito dentro un palazzo.",
+    "de": "Trotz seines Namens war er kein Tempel der Göttin Diana, sondern des Kaiserkults; im 16. Jahrhundert baute man einen Palast in sein Inneres.",
+    "ru": "Несмотря на название, это был храм не богини Дианы, а культа императоров; в XVI веке внутри него построили дворец.",
+    "zh": "尽管名叫“狄安娜神庙”，它供奉的其实不是女神狄安娜，而是罗马皇帝；16世纪，人们还在神庙里面建了一座宫殿。",
+    "hi": "नाम के बावजूद यह देवी डायना का नहीं, बल्कि सम्राटों की पूजा का मंदिर था; 16वीं सदी में इसके भीतर एक महल बना दिया गया।",
+    "ar": "رغم اسمه، لم يكن معبدًا للإلهة ديانا بل لعبادة الأباطرة؛ وفي القرن السادس عشر بُني قصر داخله."
+   }
+  },
+  {
+   "qid": "Q588535",
+   "lat": 38.91306,
+   "lon": -6.35083,
+   "note": {
+    "en": "About 790 m long with 60 arches, it is one of the longest bridges left from Roman times; since 1991 only people on foot cross it.",
+    "es": "Con unos 790 m de largo y 60 arcos, es uno de los puentes más largos que quedan de época romana; desde 1991 solo se cruza a pie.",
+    "fr": "Long d’environ 790 m avec 60 arches, c’est l’un des plus longs ponts hérités de l’époque romaine ; depuis 1991, on ne le traverse qu’à pied.",
+    "pt": "Com cerca de 790 m e 60 arcos, é uma das pontes mais longas que restam do tempo dos romanos; desde 1991 só se atravessa a pé.",
+    "it": "Lungo circa 790 m e con 60 arcate, è uno dei ponti più lunghi rimasti dall’epoca romana; dal 1991 si attraversa solo a piedi.",
+    "de": "Mit rund 790 m Länge und 60 Bögen ist sie eine der längsten erhaltenen Brücken aus römischer Zeit; seit 1991 überquert man sie nur zu Fuß.",
+    "ru": "Длиной около 790 м и с 60 арками, это один из самых длинных мостов, сохранившихся с римских времён; с 1991 года по нему ходят только пешком.",
+    "zh": "这座桥长约790米，有60个桥拱，是罗马时代留存至今最长的桥梁之一；自1991年起只供行人通行。",
+    "hi": "लगभग 790 मीटर लंबा और 60 मेहराबों वाला यह पुल रोमन काल के बचे सबसे लंबे पुलों में से एक है; 1991 से इस पर केवल पैदल चला जाता है।",
+    "ar": "يبلغ طوله نحو 790 مترًا وله 60 قوسًا، وهو من أطول الجسور الباقية من العصر الروماني؛ ومنذ عام 1991 لا يُعبر إلا سيرًا على الأقدام."
+   }
+  }
+ ]
+}

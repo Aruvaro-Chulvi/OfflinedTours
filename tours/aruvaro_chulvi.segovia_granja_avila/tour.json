@@ -1,0 +1,170 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "segovia_granja_avila",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "art",
+  "history"
+ ],
+ "era": "early_modern",
+ "i18n": {
+  "en": {
+   "title": "Segovia, La Granja and Ávila",
+   "summary": "From the Roman aqueduct and the late Gothic cathedral of Segovia to its castle on the rock, the palaces of the first Bourbon kings at La Granja and Riofrío, and the walls and fortress cathedral of Ávila."
+  },
+  "es": {
+   "title": "Segovia, La Granja y Ávila",
+   "summary": "Del acueducto romano y la catedral gótica tardía de Segovia a su alcázar sobre la roca, los palacios de los primeros Borbones en La Granja y Riofrío, y la muralla y la catedral fortaleza de Ávila."
+  },
+  "fr": {
+   "title": "Ségovie, La Granja et Ávila",
+   "summary": "De l’aqueduc romain et de la cathédrale gothique tardive de Ségovie à son alcazar sur son rocher, des palais des premiers Bourbons à La Granja et Riofrío jusqu’aux remparts et à la cathédrale forteresse d’Ávila."
+  },
+  "pt": {
+   "title": "Segóvia, La Granja e Ávila",
+   "summary": "Do aqueduto romano e da catedral gótica tardia de Segóvia ao seu alcácer sobre a rocha, os palácios dos primeiros Bourbons em La Granja e Riofrío, e as muralhas e a catedral fortaleza de Ávila."
+  },
+  "it": {
+   "title": "Segovia, La Granja e Ávila",
+   "summary": "Dall’acquedotto romano e dalla cattedrale tardogotica di Segovia al suo alcázar sulla roccia, ai palazzi dei primi Borbone a La Granja e Riofrío, fino alle mura e alla cattedrale fortezza di Ávila."
+  },
+  "de": {
+   "title": "Segovia, La Granja und Ávila",
+   "summary": "Vom römischen Aquädukt und der spätgotischen Kathedrale Segovias über den Alcázar auf seinem Felsen und die Paläste der ersten Bourbonen in La Granja und Riofrío bis zu Stadtmauer und Wehrkathedrale von Ávila."
+  },
+  "ru": {
+   "title": "Сеговия, Ла-Гранха и Авила",
+   "summary": "От римского акведука и позднеготического собора Сеговии к её алькасару на скале, дворцам первых Бурбонов в Ла-Гранхе и Риофрио, а затем к стенам и собору-крепости Авилы."
+  },
+  "zh": {
+   "title": "塞哥维亚、拉格兰哈与阿维拉",
+   "summary": "从塞哥维亚的古罗马引水渠和晚期哥特式大教堂，到矗立在岩石上的城堡，再到首批波旁国王在拉格兰哈和里奥弗里奥的宫殿，最后飞往阿维拉的城墙和堡垒式大教堂。"
+  },
+  "hi": {
+   "title": "सेगोविया, ला ग्रान्ख़ा और आविला",
+   "summary": "सेगोविया के रोमन जलसेतु और उत्तर-गॉथिक गिरजाघर से चट्टान पर बने उसके किले तक, ला ग्रान्ख़ा और रियोफ़्रीओ में पहले बूर्बों राजाओं के महलों तक, और फिर आविला की शहरपनाह और क़िलेनुमा गिरजाघर तक।"
+  },
+  "ar": {
+   "title": "شقوبية ولا غرانخا وآبلة",
+   "summary": "من القناة الرومانية والكاتدرائية القوطية المتأخرة في شقوبية إلى قصرها المحصّن فوق الصخرة، ثم قصور أوائل ملوك آل بوربون في لا غرانخا وريوفريو، وصولًا إلى أسوار آبلة وكاتدرائيتها الحصينة."
+  }
+ },
+ "stops": [
+  {
+   "qid": "Q244947",
+   "lat": 40.94789,
+   "lon": -4.11781,
+   "type": "landmark",
+   "note": {
+    "en": "Its granite blocks stand without any mortar holding them together, and it carried water into Segovia until 1973.",
+    "es": "Sus bloques de granito se sostienen sin ninguna argamasa que los una, y llevó agua a Segovia hasta 1973.",
+    "fr": "Ses blocs de granit tiennent sans aucun mortier pour les lier, et il a amené l’eau à Ségovie jusqu’en 1973.",
+    "pt": "Os seus blocos de granito mantêm-se de pé sem qualquer argamassa a uni-los, e levou água a Segóvia até 1973.",
+    "it": "I suoi blocchi di granito stanno in piedi senza alcuna malta a tenerli uniti, e ha portato l’acqua a Segovia fino al 1973.",
+    "de": "Seine Granitblöcke halten ganz ohne Mörtel zusammen, und bis 1973 brachte es Wasser nach Segovia.",
+    "ru": "Его гранитные блоки держатся без всякого раствора, и до 1973 года он подавал воду в Сеговию.",
+    "zh": "它的花岗岩石块之间没有用任何灰浆黏合，这座引水渠一直为塞哥维亚供水到1973年。",
+    "hi": "इसके ग्रेनाइट के पत्थर बिना किसी गारे के एक-दूसरे पर टिके हैं, और यह 1973 तक सेगोविया में पानी पहुँचाता रहा।",
+    "ar": "تقف كتله الغرانيتية من دون أي ملاط يربطها، وظلّ ينقل الماء إلى شقوبية حتى عام 1973."
+   }
+  },
+  {
+   "qid": "Q1499912",
+   "lat": 40.95018,
+   "lon": -4.12562,
+   "type": "landmark",
+   "note": {
+    "en": "Its first stone was laid in 1525, which makes it one of the last Gothic cathedrals in Europe, built when most builders had already moved on to the Renaissance style.",
+    "es": "Su primera piedra se puso en 1525, lo que la convierte en una de las últimas catedrales góticas de Europa, cuando casi todos ya construían al estilo renacentista.",
+    "fr": "Sa première pierre fut posée en 1525 : c’est l’une des dernières cathédrales gothiques d’Europe, bâtie quand presque tous construisaient déjà dans le style Renaissance.",
+    "pt": "A sua primeira pedra foi colocada em 1525, o que faz dela uma das últimas catedrais góticas da Europa, quando quase todos já construíam ao estilo renascentista.",
+    "it": "La sua prima pietra fu posata nel 1525: è una delle ultime cattedrali gotiche d’Europa, costruita quando quasi tutti erano già passati allo stile rinascimentale.",
+    "de": "Ihr Grundstein wurde 1525 gelegt – damit ist sie eine der letzten gotischen Kathedralen Europas, erbaut, als fast alle schon im Renaissancestil bauten.",
+    "ru": "Первый камень заложили в 1525 году: это один из последних готических соборов Европы, построенный, когда почти все уже строили в стиле Возрождения.",
+    "zh": "它于1525年奠基，是欧洲最后的哥特式大教堂之一，那时大多数建筑师早已转向文艺复兴风格。",
+    "hi": "इसकी आधारशिला 1525 में रखी गई, इसलिए यह यूरोप के अंतिम गॉथिक गिरजाघरों में से एक है, जब ज़्यादातर निर्माता पुनर्जागरण शैली अपना चुके थे।",
+    "ar": "وُضع حجر أساسها عام 1525، فهي من آخر الكاتدرائيات القوطية في أوروبا، بُنيت حين كان معظم البنّائين قد انتقلوا إلى طراز عصر النهضة."
+   }
+  },
+  {
+   "qid": "Q557337",
+   "lat": 40.9525,
+   "lon": -4.1325,
+   "type": "landmark",
+   "note": {
+    "en": "In 1764, in the time of Carlos III, a Royal College of Artillery opened inside this castle to train young officers.",
+    "es": "En 1764, en tiempos de Carlos III, se abrió dentro de este castillo un Real Colegio de Artillería para formar a jóvenes oficiales.",
+    "fr": "En 1764, sous Charles III, un Collège royal d’artillerie ouvrit dans ce château pour former de jeunes officiers.",
+    "pt": "Em 1764, no tempo de Carlos III, abriu dentro deste castelo um Real Colégio de Artilharia para formar jovens oficiais.",
+    "it": "Nel 1764, al tempo di Carlo III, dentro questo castello fu aperto un Real Collegio di Artiglieria per formare giovani ufficiali.",
+    "de": "1764, unter Karl III., wurde in dieser Burg ein Königliches Artilleriekolleg eröffnet, um junge Offiziere auszubilden.",
+    "ru": "В 1764 году, при Карле III, в этом замке открылся Королевский артиллерийский колледж для подготовки молодых офицеров.",
+    "zh": "1764年，卡洛斯三世在位时，这座城堡里开办了一所皇家炮兵学院，用来培养年轻军官。",
+    "hi": "1764 में, कार्लोस तृतीय के समय, युवा अफ़सरों को प्रशिक्षण देने के लिए इस किले के भीतर एक शाही तोपख़ाना विद्यालय खोला गया।",
+    "ar": "في عام 1764، في عهد كارلوس الثالث، افتُتحت داخل هذا القصر المحصّن كلية ملكية للمدفعية لتدريب الضباط الشبان."
+   }
+  },
+  {
+   "qid": "Q1540732",
+   "lat": 40.8975,
+   "lon": -4.00458,
+   "type": "landmark",
+   "note": {
+    "en": "Felipe V modelled these gardens on Versailles; their 26 sculpted fountains are made of lead, painted to look like bronze or marble.",
+    "es": "Felipe V se inspiró en Versalles para estos jardines; sus 26 fuentes con esculturas son de plomo, pintado para que parezca bronce o mármol.",
+    "fr": "Philippe V s’inspira de Versailles pour ces jardins ; leurs 26 fontaines sculptées sont en plomb, peint pour imiter le bronze ou le marbre.",
+    "pt": "Filipe V inspirou-se em Versalhes para estes jardins; as suas 26 fontes com esculturas são de chumbo, pintado para parecer bronze ou mármore.",
+    "it": "Filippo V si ispirò a Versailles per questi giardini; le loro 26 fontane scolpite sono di piombo, dipinto per sembrare bronzo o marmo.",
+    "de": "Philipp V. nahm sich für diese Gärten Versailles zum Vorbild; ihre 26 Figurenbrunnen sind aus Blei, bemalt, damit sie wie Bronze oder Marmor aussehen.",
+    "ru": "Филипп V создавал эти сады по образцу Версаля; их 26 скульптурных фонтанов сделаны из свинца, окрашенного под бронзу или мрамор.",
+    "zh": "腓力五世以凡尔赛宫为榜样修建了这些花园；园中26座雕塑喷泉都是铅制的，表面上漆，看起来像青铜或大理石。",
+    "hi": "फ़ेलिपे पंचम ने ये बाग़ वर्साय की तर्ज़ पर बनवाए; इनके 26 मूर्तियों वाले फ़व्वारे सीसे के बने हैं, जिन्हें काँसे या संगमरमर जैसा दिखने के लिए रंगा गया है।",
+    "ar": "استلهم فيليبي الخامس هذه الحدائق من فرساي؛ ونوافيرها الست والعشرون المزيّنة بالتماثيل مصنوعة من الرصاص، مطليّة لتبدو كالبرونز أو الرخام."
+   }
+  },
+  {
+   "qid": "Q1972987",
+   "lat": 40.87361,
+   "lon": -4.15083,
+   "type": "landmark",
+   "note": {
+    "en": "Queen Isabel de Farnesio had this palace built, but she died in 1766 without ever living in it; today deer roam the forest around it.",
+    "es": "La reina Isabel de Farnesio mandó construir este palacio, pero murió en 1766 sin haber vivido nunca en él; hoy los ciervos y gamos recorren su bosque.",
+    "fr": "La reine Élisabeth Farnèse fit construire ce palais, mais elle mourut en 1766 sans jamais y avoir vécu ; aujourd’hui, des cerfs et des daims parcourent sa forêt.",
+    "pt": "A rainha Isabel Farnésio mandou construir este palácio, mas morreu em 1766 sem nunca lá ter vivido; hoje veados e gamos percorrem o seu bosque.",
+    "it": "La regina Elisabetta Farnese fece costruire questo palazzo, ma morì nel 1766 senza averci mai abitato; oggi cervi e daini girano per il suo bosco.",
+    "de": "Königin Elisabetta Farnese ließ diesen Palast bauen, starb aber 1766, ohne je darin gewohnt zu haben; heute streifen Hirsche und Damhirsche durch seinen Wald.",
+    "ru": "Королева Елизавета Фарнезе велела построить этот дворец, но умерла в 1766 году, так и не пожив в нём; сегодня в окрестном лесу бродят олени и лани.",
+    "zh": "伊莎贝尔·法尔内塞王后下令修建了这座宫殿，但她1766年去世时从未在这里住过；如今宫殿周围的森林里有马鹿和黇鹿出没。",
+    "hi": "रानी इसाबेल दे फ़ार्नेसियो ने यह महल बनवाया, लेकिन 1766 में उनकी मृत्यु हो गई और वे इसमें कभी नहीं रहीं; आज इसके आसपास के जंगल में हिरण घूमते हैं।",
+    "ar": "أمرت الملكة إيزابيل فارنيزي ببناء هذا القصر، لكنها توفيت عام 1766 من دون أن تسكنه قط؛ واليوم تجول الأيائل في الغابة المحيطة به."
+   }
+  },
+  {
+   "qid": "Q3050235",
+   "lat": 40.65747,
+   "lon": -4.70729,
+   "type": "landmark"
+  },
+  {
+   "qid": "Q1402296",
+   "lat": 40.65583,
+   "lon": -4.69722,
+   "type": "landmark",
+   "note": {
+    "en": "This cathedral was planned as both a church and a fortress: the rounded back of its apse is one of the towers of the city wall.",
+    "es": "Esta catedral se proyectó a la vez como templo y fortaleza: la parte trasera redondeada de su ábside es uno de los cubos de la muralla.",
+    "fr": "Cette cathédrale fut conçue à la fois comme église et comme forteresse : l’arrière arrondi de son abside est l’une des tours du rempart.",
+    "pt": "Esta catedral foi pensada ao mesmo tempo como igreja e fortaleza: a parte de trás arredondada da sua abside é uma das torres da muralha.",
+    "it": "Questa cattedrale fu progettata insieme come chiesa e fortezza: il retro arrotondato della sua abside è una delle torri delle mura.",
+    "de": "Diese Kathedrale wurde zugleich als Kirche und als Festung geplant: Die runde Rückseite ihrer Apsis ist einer der Türme der Stadtmauer.",
+    "ru": "Этот собор задумывали одновременно как храм и как крепость: закруглённая задняя часть его апсиды — одна из башен городской стены.",
+    "zh": "这座大教堂当初被设计成既是教堂又是堡垒：它圆形的后殿背面就是城墙上的一座塔楼。",
+    "hi": "इस गिरजाघर को एक साथ चर्च और क़िले के रूप में बनाया गया था: इसके गोल पिछले हिस्से (एप्स) की दीवार शहरपनाह की एक बुर्ज है।",
+    "ar": "صُمّمت هذه الكاتدرائية لتكون كنيسة وحصنًا في آن واحد: فالجزء الخلفي المستدير من حنيتها هو أحد أبراج سور المدينة."
+   }
+  }
+ ]
+}

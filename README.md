@@ -6,7 +6,7 @@ Guided tours for **Wiki Flight** (a route of rings over real places, with the Wi
 
 - 🌍 **See the tours:** https://aruvaro-chulvi.github.io/OfflinedTours/
 - ✈️ **Play them:** in Offlined, Wiki Flight or Mares y Océanos → «Guided Tours» → «Community».
-- 🧭 **Make one:** in Offlined (Guided Tours → My tours → Send to the community), or by hand / with an AI assistant: [CONTRIBUTING.md](CONTRIBUTING.md).
+- 🧭 **Make one:** in Offlined (Guided Tours → My tours → Export to share, then you upload it here), or by hand / with an AI assistant: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > **Sending a tour does not publish it.** Every tour is checked by a bot and then **reviewed by hand** by the maintainer. It may take a while, you may be asked for changes, and it may not be accepted. Only approved tours appear in Offlined.
 

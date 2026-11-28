@@ -4,20 +4,56 @@
  "game": "sub",
  "author": "Álvaro C. Chulvi",
  "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "coast"
+ ],
+ "era": "c20",
  "i18n": {
-  "en": {"title": "Wrecks of Scapa Flow and Orkney", "summary": "Four dives in the Orkney Islands: the battleship sunk inside the anchorage in 1939, two ships of the German fleet scuttled in 1919 and the cruiser lost off Marwick Head."},
-  "es": {"title": "Pecios de Scapa Flow y las Orcadas", "summary": "Cuatro inmersiones en las islas Orcadas: el acorazado hundido dentro del fondeadero en 1939, dos barcos de la flota alemana hundidos por su tripulación en 1919 y el crucero perdido frente a Marwick Head."},
-  "fr": {"title": "Épaves de Scapa Flow et des Orcades", "summary": "Quatre plongées dans les Orcades : le cuirassé coulé dans la rade en 1939, deux navires de la flotte allemande sabordés en 1919 et le croiseur perdu au large de Marwick Head."},
-  "pt": {"title": "Naufrágios de Scapa Flow e das Órcadas", "summary": "Quatro mergulhos nas ilhas Órcadas: o couraçado afundado dentro do ancoradouro em 1939, dois navios da frota alemã afundados pela tripulação em 1919 e o cruzador perdido ao largo de Marwick Head."},
-  "it": {"title": "Relitti di Scapa Flow e delle Orcadi", "summary": "Quattro immersioni nelle isole Orcadi: la corazzata affondata nella rada nel 1939, due navi della flotta tedesca autoaffondate nel 1919 e l’incrociatore perduto al largo di Marwick Head."},
-  "de": {"title": "Wracks von Scapa Flow und Orkney", "summary": "Vier Tauchgänge auf den Orkneyinseln: das 1939 im Ankerplatz versenkte Schlachtschiff, zwei 1919 selbst versenkte Schiffe der deutschen Flotte und der vor Marwick Head verlorene Kreuzer."},
-  "ru": {"title": "Затонувшие корабли Скапа-Флоу и Оркнейских островов", "summary": "Четыре погружения у Оркнейских островов: линкор, потопленный на стоянке в 1939 году, два корабля германского флота, затопленные своими экипажами в 1919 году, и крейсер, погибший у мыса Марвик-Хед."},
-  "zh": {"title": "斯卡帕湾与奥克尼群岛沉船", "summary": "在奥克尼群岛的四次潜水：1939年在锚地内被击沉的战列舰、1919年被船员自沉的两艘德国舰队战舰，以及在马威克角外海沉没的巡洋舰。"},
-  "hi": {"title": "स्कापा फ़्लो और ओर्कनी के मलबे", "summary": "ओर्कनी द्वीपों में चार गोते: 1939 में लंगरगाह के अंदर डुबोया गया युद्धपोत, 1919 में अपने ही नाविकों द्वारा डुबोए गए जर्मन बेड़े के दो जहाज़ और मारविक हेड के पास खोया क्रूज़र।"},
-  "ar": {"title": "حطام سكابا فلو وجزر أوركني", "summary": "أربع غطسات في جزر أوركني: البارجة التي أُغرقت داخل المرسى عام 1939، وسفينتان من الأسطول الألماني أغرقهما طاقماهما عام 1919، والطراد الذي فُقد قبالة رأس ماروك."}
+  "en": {
+   "title": "Wrecks of Scapa Flow and Orkney",
+   "summary": "Four dives in the Orkney Islands: the battleship sunk inside the anchorage in 1939, two ships of the German fleet scuttled in 1919 and the cruiser lost off Marwick Head."
+  },
+  "es": {
+   "title": "Pecios de Scapa Flow y las Orcadas",
+   "summary": "Cuatro inmersiones en las islas Orcadas: el acorazado hundido dentro del fondeadero en 1939, dos barcos de la flota alemana hundidos por su tripulación en 1919 y el crucero perdido frente a Marwick Head."
+  },
+  "fr": {
+   "title": "Épaves de Scapa Flow et des Orcades",
+   "summary": "Quatre plongées dans les Orcades : le cuirassé coulé dans la rade en 1939, deux navires de la flotte allemande sabordés en 1919 et le croiseur perdu au large de Marwick Head."
+  },
+  "pt": {
+   "title": "Naufrágios de Scapa Flow e das Órcadas",
+   "summary": "Quatro mergulhos nas ilhas Órcadas: o couraçado afundado dentro do ancoradouro em 1939, dois navios da frota alemã afundados pela tripulação em 1919 e o cruzador perdido ao largo de Marwick Head."
+  },
+  "it": {
+   "title": "Relitti di Scapa Flow e delle Orcadi",
+   "summary": "Quattro immersioni nelle isole Orcadi: la corazzata affondata nella rada nel 1939, due navi della flotta tedesca autoaffondate nel 1919 e l’incrociatore perduto al largo di Marwick Head."
+  },
+  "de": {
+   "title": "Wracks von Scapa Flow und Orkney",
+   "summary": "Vier Tauchgänge auf den Orkneyinseln: das 1939 im Ankerplatz versenkte Schlachtschiff, zwei 1919 selbst versenkte Schiffe der deutschen Flotte und der vor Marwick Head verlorene Kreuzer."
+  },
+  "ru": {
+   "title": "Затонувшие корабли Скапа-Флоу и Оркнейских островов",
+   "summary": "Четыре погружения у Оркнейских островов: линкор, потопленный на стоянке в 1939 году, два корабля германского флота, затопленные своими экипажами в 1919 году, и крейсер, погибший у мыса Марвик-Хед."
+  },
+  "zh": {
+   "title": "斯卡帕湾与奥克尼群岛沉船",
+   "summary": "在奥克尼群岛的四次潜水：1939年在锚地内被击沉的战列舰、1919年被船员自沉的两艘德国舰队战舰，以及在马威克角外海沉没的巡洋舰。"
+  },
+  "hi": {
+   "title": "स्कापा फ़्लो और ओर्कनी के मलबे",
+   "summary": "ओर्कनी द्वीपों में चार गोते: 1939 में लंगरगाह के अंदर डुबोया गया युद्धपोत, 1919 में अपने ही नाविकों द्वारा डुबोए गए जर्मन बेड़े के दो जहाज़ और मारविक हेड के पास खोया क्रूज़र।"
+  },
+  "ar": {
+   "title": "حطام سكابا فلو وجزر أوركني",
+   "summary": "أربع غطسات في جزر أوركني: البارجة التي أُغرقت داخل المرسى عام 1939، وسفينتان من الأسطول الألماني أغرقهما طاقماهما عام 1919، والطراد الذي فُقد قبالة رأس ماروك."
+  }
  },
  "stops": [
-  {"model": "Q620472",
+  {
+   "model": "Q620472",
    "note": {
     "en": "This wreck is a war grave: in Offlined you can look, but real divers may not enter it.",
     "es": "Este pecio es una tumba de guerra: en Offlined puedes verlo, pero los buceadores reales no pueden entrar.",
@@ -29,8 +65,10 @@
     "zh": "这艘沉船是战争墓地：在 Offlined 中可以观看，但现实中的潜水员不得进入。",
     "hi": "यह मलबा एक युद्ध-समाधि है: Offlined में आप इसे देख सकते हैं, लेकिन असली गोताखोर इसके अंदर नहीं जा सकते।",
     "ar": "هذا الحطام مقبرة حرب: يمكنك مشاهدته في Offlined، لكن لا يُسمح للغواصين الحقيقيين بدخوله."
-   }},
-  {"model": "Q481485",
+   }
+  },
+  {
+   "model": "Q481485",
    "note": {
     "en": "Scuttled on 21 June 1919 with the rest of the German fleet; it lies upside down.",
     "es": "Hundido por su tripulación el 21 de junio de 1919 con el resto de la flota alemana; descansa boca abajo.",
@@ -42,8 +80,13 @@
     "zh": "1919年6月21日与德国舰队其余战舰一同被船员自沉，如今倒扣在海底。",
     "hi": "21 जून 1919 को बाक़ी जर्मन बेड़े के साथ इसके नाविकों ने इसे डुबो दिया; यह उल्टा पड़ा है।",
     "ar": "أغرقه طاقمه في 21 يونيو 1919 مع بقية الأسطول الألماني، ويرقد مقلوبًا."
-   }},
-  {"model": "Q470400"},
-  {"model": "Q1060785"}
+   }
+  },
+  {
+   "model": "Q470400"
+  },
+  {
+   "model": "Q1060785"
+  }
  ]
 }

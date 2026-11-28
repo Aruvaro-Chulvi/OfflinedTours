@@ -9,7 +9,7 @@
 **In Offlined (easiest):**
 - *Wiki Flight:* «Guided Tours» → «My tours» → «New tour». Pick the stops on the map, write the title, the summary and, if you want, a note for some stops, in your language. Fly it to try it.
 - *Wiki Submarine:* in Mares y Océanos, «Guided Tours» → «My tours» → «New tour», and add wrecks that have their own 3D model.
-- Then «Send to the community»: Offlined translates your texts to the other 9 languages with its local AI model, lets you review them, saves the `.json` file and opens the form.
+- Then «Export to share»: Offlined translates your texts to the other 9 languages with its local AI model, lets you review them and saves the `.json` file in your `Exports\Community` folder. All offline: Offlined never connects to GitHub nor sends anything. If you want to share it, you upload it yourself from your computer with the form (step 3).
 
 **By hand or with an AI assistant:** follow [kit/FORMAT.md](kit/FORMAT.md) or use [kit/PROMPT.md](kit/PROMPT.md).
 

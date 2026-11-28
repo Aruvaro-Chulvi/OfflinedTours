@@ -7,6 +7,8 @@ const LANGS = ["en", "es", "fr", "pt", "it", "de", "ru", "zh", "hi", "ar"];
 const LANG_NAMES = { en: "English", es: "Español", fr: "Français", pt: "Português", it: "Italiano", de: "Deutsch", ru: "Русский", zh: "中文", hi: "हिन्दी", ar: "العربية" };
 const TYPES = ["landmark", "city", "mountain", "river", "waterbody", "isle", "edu", "railwaystation", "forest", "glacier", "event"];
 const LICENSES = ["CC-BY-4.0", "CC0-1.0"];
+const THEMES = ["history", "art", "nature", "science", "religion", "coast", "cities", "culture"];
+const ERAS = ["prehistory", "ancient", "medieval", "early_modern", "c19", "c20"];
 const MAX_LEG = { flight: 80, sub: 400 }, WARN_LEG = { flight: 40, sub: 100 }, MAX_TOTAL = { flight: 600, sub: 3000 };
 const MIN_STOPS = 3, MAX_STOPS = 25, MAX_START = 30, MIN_PER_LANG = 3;
 const MAX_TITLE = 80, MAX_SUMMARY = 300, MAX_NOTE = 220, MAX_AUTHOR = 60;
@@ -28,7 +30,10 @@ function check(d) {
   const E = [], W = [], st = { game: null, stops: 0, km: 0 };
   if (!d || typeof d !== "object" || Array.isArray(d)) { E.push("The file must contain one JSON object."); return { E, W, st }; }
   if (d.format !== FORMAT) E.push(`«format» must be "${FORMAT}".`);
-  const allowed = ["format", "slug", "game", "author", "license", "i18n", "start", "stops"];
+  const allowed = ["format", "slug", "game", "author", "license", "themes", "era", "i18n", "start", "stops"];
+  if (!Array.isArray(d.themes) || d.themes.length < 1 || d.themes.length > 2 || d.themes.some(t => !THEMES.includes(t)) || new Set(d.themes).size !== d.themes.length)
+    E.push(`«themes» must be a list of 1 or 2 of: ${THEMES.join(", ")}.`);
+  if ("era" in d && !ERAS.includes(d.era)) E.push(`«era» must be one of: ${ERAS.join(", ")} (or be left out).`);
   const extra = Object.keys(d).filter(k => !allowed.includes(k));
   if (extra.length) E.push(`Unknown keys at the top: ${extra.join(", ")}.`);
   if (typeof d.slug !== "string" || !SLUG_RX.test(d.slug)) E.push("«slug» must be 2–40 characters: a–z, 0–9 and «_».");
@@ -59,11 +64,18 @@ function check(d) {
     if (!s || typeof s !== "object") { E.push(`${w}: must be an object.`); return; }
     let key;
     if (d.game === "flight") {
-      key = s.qid;
-      if (typeof key !== "string" || !QID_RX.test(key)) E.push(`${w}: «qid» must be a Wikidata id like "Q205367".`);
+      if ("qid" in s) {
+        key = s.qid;
+        if (typeof key !== "string" || !QID_RX.test(key)) E.push(`${w}: «qid» must be a Wikidata id like "Q205367".`);
+        if ("title" in s || "lang" in s) E.push(`${w}: use «qid» or «title» + «lang», not both.`);
+      } else {
+        key = `${s.lang}:${txt(s.title)}`;
+        if (!txt(s.title) || txt(s.title).length > 250 || BAD.test(s.title) || s.title.includes("#") || !LANGS.includes(s.lang))
+          E.push(`${w}: needs «qid» (a Wikidata id) or «title» (a Wikipedia article) + «lang».`);
+      }
       if (!num(s.lat) || !num(s.lon)) E.push(`${w}: «lat» and «lon» are required.`); else pts.push([s.lat, s.lon]);
       if ("type" in s && !TYPES.includes(s.type)) E.push(`${w}: «type» must be one of: ${TYPES.join(", ")}.`);
-      const ex = Object.keys(s).filter(k => !["qid", "lat", "lon", "type", "note"].includes(k));
+      const ex = Object.keys(s).filter(k => !["qid", "title", "lang", "lat", "lon", "type", "note"].includes(k));
       if (ex.length) E.push(`${w}: unknown keys: ${ex.join(", ")}.`);
     } else {
       key = s.model;
@@ -96,6 +108,21 @@ function legs(pts, game, E, W, start) {
 async function online(d, E, W) {
   const rows = [];
   if (d.game === "flight") {
+    // Stops given by their Wikipedia article: find their Wikidata id first (as the bot does)
+    for (const lang of [...new Set(d.stops.filter(s => !s.qid).map(s => s.lang))]) {
+      const part = d.stops.filter(s => !s.qid && s.lang === lang);
+      for (let i = 0; i < part.length; i += 50) {
+        const q = new URLSearchParams({ action: "wbgetentities", sites: lang + "wiki", titles: part.slice(i, i + 50).map(s => txt(s.title)).join("|"),
+          props: "sitelinks", sitefilter: lang + "wiki", format: "json", origin: "*" });
+        const found = {};
+        Object.values((await (await fetch("https://www.wikidata.org/w/api.php?" + q)).json()).entities || {}).forEach(e => {
+          const t = ((e.sitelinks || {})[lang + "wiki"] || {}).title; if (t && /^Q/.test(e.id || "")) found[t.toLowerCase()] = e.id;
+        });
+        part.slice(i, i + 50).forEach(s => { s.qid = found[txt(s.title).replace(/_/g, " ").toLowerCase()] || null; });
+      }
+    }
+    d.stops.forEach((s, i) => { if (s.qid === null) E.push(`stop ${i + 1}: there is no article «${s.title}» in the ${LANG_NAMES[s.lang]} Wikipedia.`); });
+    if (E.length) return rows;
     const ids = d.stops.map(s => s.qid), ents = {};
     for (let i = 0; i < ids.length; i += 50) {
       const q = new URLSearchParams({ action: "wbgetentities", ids: ids.slice(i, i + 50).join("|"), props: "sitelinks|claims",
