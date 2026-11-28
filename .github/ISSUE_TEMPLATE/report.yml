@@ -1,0 +1,19 @@
+name: "⚠️ Problem with a tour / Problema con un tour"
+description: "A stop in the wrong place, a wrong text, a tour that does not work… / Una parada mal situada, un texto erróneo, un tour que no funciona…"
+title: "[Problem] "
+labels: ["problem"]
+body:
+  - type: input
+    id: tour
+    attributes:
+      label: "Tour"
+      description: "Its name or id (t.user.slug). · Su nombre o su id (t.usuario.slug)."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong / Qué está mal"
+      description: "Which stop, which language, what you expected. · Qué parada, qué idioma, qué esperabas."
+    validations:
+      required: true

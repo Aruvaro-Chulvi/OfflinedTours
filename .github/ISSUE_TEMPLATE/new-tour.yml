@@ -1,0 +1,73 @@
+name: "🧭 New guided tour / Nuevo tour guiado"
+description: "Send a tour for Wiki Flight or Wiki Submarine. It is reviewed by hand before it can appear in Offlined. / Envía un tour para Wiki Flight o Wiki Submarino. Se revisa a mano antes de que pueda aparecer en Offlined."
+title: "[New tour] "
+labels: ["new tour"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Sending a tour does not publish it.** A bot checks the file and replies here; then the maintainer reviews it by hand.
+        It may take a while, you may be asked for changes, and it may not be accepted. It only appears in Offlined if it is approved.
+
+        **Enviar un tour no lo publica.** Un bot comprueba el archivo y te contesta aquí; después el responsable lo revisa a mano.
+        Puede tardar, te pueden pedir cambios y puede no aceptarse. Solo aparece en Offlined si se aprueba.
+
+        Before sending: read [CONTRIBUTING.md](https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md) ·
+        [CONTRIBUTING.es.md](https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.es.md) and check your file with the
+        [web checker · comprobador web](https://aruvaro-chulvi.github.io/OfflinedTours/kit/check.html).
+  - type: textarea
+    id: file
+    attributes:
+      label: "Tour file / Archivo del tour"
+      description: |
+        Drag your `.json` file into this box (it becomes a link). Only one tour per issue. Offlined creates it for you with «Send to the community».
+        Arrastra tu archivo `.json` a esta caja (se convierte en un enlace). Un solo tour por issue. Offlined te lo crea con «Enviar a la comunidad».
+      placeholder: "[my_tour.json](https://github.com/user-attachments/files/…)"
+    validations:
+      required: true
+  - type: textarea
+    id: cover
+    attributes:
+      label: "Cover image (optional) / Portada (opcional)"
+      description: |
+        A PNG you made (or a free photo you may use), 64–2048 px (2:1 looks best, e.g. 1024×512), up to 600 KB.
+        Un PNG hecho por ti (o una foto libre que puedas usar), de 64–2048 px (queda mejor en 2:1, p. ej. 1024×512), hasta 600 KB.
+    validations:
+      required: false
+  - type: textarea
+    id: about
+    attributes:
+      label: "About the tour / Sobre el tour"
+      description: |
+        What it shows, how you made it (in Offlined, with an AI assistant…) and anything the reviewer should know.
+        Qué enseña, cómo lo hiciste (en Offlined, con un asistente de IA…) y lo que deba saber quien lo revise.
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: "Licence / Licencia"
+      description: |
+        Both let anyone (Offlined and everyone else) use, share and adapt your tour, also commercially.
+        Las dos permiten a cualquiera (Offlined y todo el mundo) usar, compartir y adaptar tu tour, también comercialmente.
+      options:
+        - "CC BY 4.0 — credit me by name / citando mi nombre"
+        - "CC0 1.0 — public domain, no conditions / dominio público, sin condiciones"
+      default: 0
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: "Confirmation / Confirmación"
+      options:
+        - label: |
+            I made this tour (myself or with an AI assistant, and I reviewed the result), its texts are mine and I publish it, and its cover, under the licence chosen above.
+            He hecho este tour (yo o con un asistente de IA, y he revisado el resultado), sus textos son míos y lo publico, con su portada, con la licencia elegida arriba.
+          required: true
+        - label: |
+            It is suitable for everyone, also children. · Es apto para todos, también para niños.
+          required: true
+        - label: |
+            I understand that sending it does not publish it: it will be reviewed and may be changed or not accepted. · Entiendo que enviarlo no lo publica: se revisará y puede cambiarse o no aceptarse.
+          required: true

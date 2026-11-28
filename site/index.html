@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offlined Guided Tours</title>
+<meta name="description" content="Guided tours for Wiki Flight and Wiki Submarine, made by the Offlined community.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root { --bg: #fafafa; --fg: #1d1d1d; --muted: #666; --line: #ddd; --card: #fff; --soft: #eee; --flight: #c46a00; --sub: #0a6c8f; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151515; --fg: #eee; --muted: #aaa; --line: #333; --card: #1f1f1f; --soft: #2a2a2a; --flight: #ffb35c; --sub: #6ccff2; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
+header { max-width: 1200px; margin: 0 auto; padding: 24px 16px 8px; display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
+h1 { font-size: 26px; margin: 0; }
+header p { margin: 4px 0 0; color: var(--muted); max-width: 640px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.bar select, .bar a, .chip { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; text-decoration: none; }
+.chip { cursor: pointer; } .chip.on { background: var(--soft); border-color: var(--fg); }
+main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 60px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; }
+@media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+#list { display: grid; gap: 10px; align-content: start; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer; display: grid; grid-template-columns: 120px 1fr; }
+.card.on { border-color: var(--fg); }
+.card .cv { background: var(--soft) center/cover no-repeat; display: grid; place-items: center; font-size: 34px; min-height: 90px; }
+.card .tx { padding: 10px 12px; min-width: 0; }
+.card h3 { margin: 0 0 2px; font-size: 16px; }
+.card .meta { color: var(--muted); font-size: 13px; }
+.tag { font-size: 12px; font-weight: 600; } .tag.flight { color: var(--flight); } .tag.sub { color: var(--sub); }
+#side { position: sticky; top: 12px; align-self: start; }
+#map { height: 420px; border-radius: 10px; border: 1px solid var(--line); }
+#detail { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-top: 12px; }
+#detail ol { padding-left: 22px; margin: 8px 0 0; } #detail li { margin-bottom: 6px; }
+#detail .note { color: var(--muted); font-size: 13px; display: block; }
+.empty { color: var(--muted); padding: 20px; text-align: center; }
+a { color: inherit; }
+footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="h1">Guided Tours</h1>
+    <p id="intro"></p>
+  </div>
+  <div class="bar">
+    <span class="chip on" data-g="">All</span><span class="chip" data-g="flight">✈️ Wiki Flight</span><span class="chip" data-g="sub">🤿 Wiki Submarine</span>
+    <select id="lang" aria-label="Language"></select>
+    <a id="add" href="https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md">+</a>
+  </div>
+</header>
+<main>
+  <section id="list"><p class="empty">…</p></section>
+  <aside id="side"><div id="map"></div><div id="detail"></div></aside>
+</main>
+<footer id="foot"></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
