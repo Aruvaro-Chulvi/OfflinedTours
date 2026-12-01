@@ -2,10 +2,10 @@
 
 **English** · [Español](README.es.md)
 
-Guided tours for **Wiki Flight** (a route of rings over real places, with the Wikipedia article of each one) and **Wiki Submarine** (a chain of dives to wrecks with their own 3D model), made by the [Offlined](https://www.offlined.org) community.
+Guided tours for **Wiki Flight** (a route of rings over real places, with the Wikipedia article of each one), made by the [Offlined](https://www.offlined.org) community.
 
 - 🌍 **See the tours:** https://aruvaro-chulvi.github.io/OfflinedTours/
-- ✈️ **Play them:** in Offlined, Wiki Flight or Mares y Océanos → «Guided Tours» → «Community».
+- ✈️ **Play them:** in Offlined, Wiki Flight → «Guided Tours» → «Community».
 - 🧭 **Make one:** in Offlined (Guided Tours → My tours → Export to share, then you upload it here), or by hand / with an AI assistant: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 > **Sending a tour does not publish it.** Every tour is checked by a bot and then **reviewed by hand** by the maintainer. It may take a while, you may be asked for changes, and it may not be accepted. Only approved tours appear in Offlined.
@@ -14,7 +14,7 @@ Guided tours for **Wiki Flight** (a route of rings over real places, with the Wi
 
 1. You make a tour file ([format](kit/FORMAT.md)) and check it with the [web checker](https://aruvaro-chulvi.github.io/OfflinedTours/kit/check.html).
 2. You send it with the **«New guided tour»** issue form.
-3. A bot checks it (also every stop against Wikidata and the 3D models), replies in the issue and, if it passes, opens a pull request.
+3. A bot checks it (also every stop against Wikidata), replies in the issue and, if it passes, opens a pull request.
 4. The maintainer reviews it. **Merging the pull request = approving it.**
 5. The website and Offlined's «Community» tab update by themselves.
 

@@ -7,8 +7,7 @@
 ## 1. Make the tour
 
 **In Offlined (easiest):**
-- *Wiki Flight:* «Guided Tours» → «My tours» → «New tour». Pick the stops on the map, write the title, the summary and, if you want, a note for some stops, in your language. Fly it to try it.
-- *Wiki Submarine:* in Mares y Océanos, «Guided Tours» → «My tours» → «New tour», and add wrecks that have their own 3D model.
+- In Wiki Flight, «Guided Tours» → «My tours» → «New tour». Pick the stops on the map, write the title, the summary and, if you want, a note for some stops, in your language. Fly it to try it.
 - Then «Export to share»: Offlined translates your texts to the other 9 languages with its local AI model, lets you review them and saves the `.json` file in your `Exports\Community` folder. All offline: Offlined never connects to GitHub nor sends anything. If you want to share it, you upload it yourself from your computer with the form (step 3).
 
 **By hand or with an AI assistant:** follow [kit/FORMAT.md](kit/FORMAT.md) or use [kit/PROMPT.md](kit/PROMPT.md).
@@ -27,11 +26,11 @@ The bot replies in a minute or two:
 
 ## 4. The review
 
-The maintainer looks at the route, the stops, the texts in the languages they can read and the notes, and may fly or dive the tour in Offlined. They may ask for changes in the issue. **When the pull request is merged, the tour is approved** and appears in Offlined within minutes.
+The maintainer looks at the route, the stops, the texts in the languages they can read and the notes, and may fly the tour in Offlined. They may ask for changes in the issue. **When the pull request is merged, the tour is approved** and appears in Offlined within minutes.
 
 ## What makes a good tour
 
-- A clear theme («Castles of the Loire», «Lighthouses of the Costa da Morte», «Wrecks of Truk Lagoon»).
+- A clear theme («Castles of the Loire», «Lighthouses of the Costa da Morte», «Roman Hispania»).
 - Stops that are worth it and close enough to keep the flight short and fun (5–12 stops is a good size).
 - Notes that tell something true and surprising, in one sentence.
 - Texts suitable for everyone, also children. No advertising, no links, no politics.

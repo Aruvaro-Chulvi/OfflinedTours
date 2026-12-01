@@ -27,18 +27,18 @@ A tour is one UTF-8 JSON file (up to 256 KB). Offlined creates it for you withou
 |---|---|---|
 | `format` | yes | Always `"offlined-tour/1"`. |
 | `slug` | yes | 2–40 characters: `a–z`, `0–9`, `_`. The id of the tour is `t.<github-user>.<slug>`. |
-| `game` | yes | `"flight"` (Wiki Flight) or `"sub"` (Wiki Submarine). |
+| `game` | yes | Always `"flight"` (Wiki Flight). |
 | `author` | yes | The name we credit (up to 60 characters). |
 | `license` | no | `CC-BY-4.0` or `CC0-1.0`. Chosen in the form; the form wins. |
 | `themes` | yes | 1 or 2 of: `history`, `art` (art and architecture), `nature` (nature and landscape), `science` (science and engineering), `religion` (religion and pilgrimage), `coast` (coast and sea), `cities`, `culture` (literature, film and legends). Used to filter tours in Offlined and on the website ([names in the 10 languages](themes.json)). |
 | `era` | no | The period the tour is about: `prehistory`, `ancient`, `medieval`, `early_modern` (1500–1800), `c19`, `c20` (20th–21st centuries). |
 | `i18n` | yes | `title` (3–80) and `summary` (10–300) in **all 10 languages**: `en es fr pt it de ru zh hi ar`. |
-| `start` | no | Flight only: where the plane appears (`lat`, `lon`, optional `alt` 50–6000 m and `heading` 0–359). Up to 30 km from the first stop. Without it, the plane starts 6 km before the first stop. |
+| `start` | no | Where the plane appears (`lat`, `lon`, optional `alt` 50–6000 m and `heading` 0–359). Up to 30 km from the first stop. Without it, the plane starts 6 km before the first stop. |
 | `stops` | yes | 3–25 stops, in the order they are visited. |
 
 Texts are plain text: no links, no `< > { } [ ] |`.
 
-## Stops in Wiki Flight (`"game": "flight"`)
+## Stops
 
 | Key | Required | What it is |
 |---|---|---|
@@ -50,15 +50,6 @@ Texts are plain text: no links, no `< > { } [ ] |`.
 
 - Up to **80 km between two stops in a row** (a note above 40 km) and up to 600 km in total.
 - A stop without an article in a language is skipped in that language. With fewer than 3 stops in a language, the tour is not offered in it.
-
-## Stops in Wiki Submarine (`"game": "sub"`)
-
-| Key | Required | What it is |
-|---|---|---|
-| `model` | yes | The id of a wreck or site **with its own 3D model published** in [Offlined Sea 3D Models](https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels) (`Q…` or `L…`). The position and depth come from there. |
-| `note` | no | As in flight: one sentence in the 10 languages. |
-
-Each stop is a dive; between two stops the player surfaces and dives again at the next wreck. Up to 400 km between two stops in a row.
 
 ## The 10 languages
 

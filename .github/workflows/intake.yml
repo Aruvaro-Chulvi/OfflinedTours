@@ -1,5 +1,5 @@
 # A tour sent with the «New guided tour» issue form: download it, check it (every stop
-# against Wikidata and the published 3D models),
+# against Wikidata),
 # answer in the issue and, if it passes, open a pull request with it. Nothing from the issue is
 # executed: the tour is JSON, the cover is checked
 # as PNG, and the issue text reaches the script only through environment variables.
@@ -78,7 +78,7 @@ jobs:
             echo
             echo "- Folder: \`tours/$FOLDER/\`"
             echo "- Licence chosen by the contributor: $(jq -r .license "tours/$FOLDER/submission.json"); every confirmation box ticked in the issue."
-            echo "- The bot checked the format and every stop against Wikidata / the 3D models (report in the issue)."
+            echo "- The bot checked the format and every stop against Wikidata (report in the issue)."
             echo
             echo "**Review by hand before merging:** route, stops, texts and notes in the 10 languages, suitability for everyone. Try it in Offlined if needed. Merging publishes it."
             echo

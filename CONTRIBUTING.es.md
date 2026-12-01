@@ -7,8 +7,7 @@
 ## 1. Haz el tour
 
 **En Offlined (lo más fácil):**
-- *Wiki Flight:* «Tours Guiados» → «Mis tours» → «Nuevo tour». Elige las paradas en el mapa y escribe el título, el resumen y, si quieres, una nota en algunas paradas, en tu idioma. Vuélalo para probarlo.
-- *Wiki Submarino:* en Mares y Océanos, «Tours Guiados» → «Mis tours» → «Nuevo tour», y añade pecios que tengan modelo 3D propio.
+- En Wiki Flight, «Tours Guiados» → «Mis tours» → «Nuevo tour». Elige las paradas en el mapa y escribe el título, el resumen y, si quieres, una nota en algunas paradas, en tu idioma. Vuélalo para probarlo.
 - Después, «Exportar para compartir»: Offlined traduce tus textos a los otros 9 idiomas con su modelo de IA local, te deja revisarlos y guarda el archivo `.json` en tu carpeta `Exports\Community`. Todo sin conexión: Offlined no se conecta a GitHub ni envía nada. Si quieres compartirlo, lo subes tú desde tu ordenador con el formulario (paso 3).
 
 **A mano o con un asistente de IA:** sigue [kit/FORMAT.md](kit/FORMAT.md) o usa [kit/PROMPT.md](kit/PROMPT.md).
@@ -31,7 +30,7 @@ El responsable mira la ruta, las paradas, los textos en los idiomas que entiende
 
 ## Qué hace bueno a un tour
 
-- Un tema claro («Castillos del Loira», «Faros de la Costa da Morte», «Pecios de la laguna de Truk»).
+- Un tema claro («Castillos del Loira», «Faros de la Costa da Morte», «Hispania romana»).
 - Paradas que merezcan la pena y bastante cerca para que el vuelo sea corto y divertido (de 5 a 12 paradas es un buen tamaño).
 - Notas que cuenten algo cierto y sorprendente, en una frase.
 - Textos aptos para todos, también para niños. Sin publicidad, sin enlaces, sin política.

@@ -2,8 +2,8 @@
 
 Run by .github/workflows/intake.yml when such an issue is opened or edited. It reads the
 issue (from environment variables, never from the command line), downloads the attached
-tour (and cover), checks it with kit/tours_check.py (also every stop against Wikidata and
-the published 3D models), writes a report and, if everything is right, puts the tour in
+tour (and cover), checks it with kit/tours_check.py (also every stop against Wikidata),
+writes a report and, if everything is right, puts the tour in
 tours/<user>.<slug>/ so the workflow can open a pull request with it.
 
     python .github/scripts/intake.py --out=work

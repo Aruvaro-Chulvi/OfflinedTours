@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Offlined Tours — guided tours for Wiki Flight and Wiki Submarine: check a tour file
+"""Offlined Tours — guided tours for Wiki Flight: check a tour file
 and build what gets published.
 
 Only the Python standard library is needed (Python 3.9 or newer).
 
     python tours_check.py check my_tour.json            checks the format and the rules
     python tours_check.py check my_tour.json --online   also checks every stop against Wikidata
-                                                        (and, for dives, the published 3D models)
     python tours_check.py site --out=_site              (maintainers) builds the web site with the
                                                         approved tours
 
@@ -33,7 +32,7 @@ FORMAT = "offlined-tour/1"
 LANGS = ["en", "es", "fr", "pt", "it", "de", "ru", "zh", "hi", "ar"]
 LANG_NAMES = {"en": "English", "es": "Español", "fr": "Français", "pt": "Português", "it": "Italiano",
               "de": "Deutsch", "ru": "Русский", "zh": "中文", "hi": "हिन्दी", "ar": "العربية"}
-GAMES = {"flight": "Wiki Flight", "sub": "Wiki Submarine"}
+GAMES = {"flight": "Wiki Flight"}   # «game» is required and must be "flight"
 # Ring categories of Wiki Flight (the colour of the ring)
 TYPES = ["landmark", "city", "mountain", "river", "waterbody", "isle", "edu", "railwaystation", "forest", "glacier", "event"]
 LICENSES = {"CC-BY-4.0": ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
@@ -41,10 +40,10 @@ LICENSES = {"CC-BY-4.0": ("CC BY 4.0", "https://creativecommons.org/licenses/by/
 
 MAX_FILE_BYTES = 256 * 1024
 MIN_STOPS, MAX_STOPS = 3, 25
-MAX_LEG_KM = {"flight": 80.0, "sub": 400.0}      # between two stops in a row
-WARN_LEG_KM = {"flight": 40.0, "sub": 100.0}
-MAX_START_KM = 30.0                               # flight: from the start to the first stop
-MAX_TOTAL_KM = {"flight": 600.0, "sub": 3000.0}
+MAX_LEG_KM = 80.0                                 # between two stops in a row
+WARN_LEG_KM = 40.0
+MAX_START_KM = 30.0                               # from the start to the first stop
+MAX_TOTAL_KM = 600.0
 MIN_STOPS_PER_LANG = 3                            # fewer stops with an article → hidden in that language
 MAX_TITLE, MAX_SUMMARY, MAX_NOTE, MAX_AUTHOR = 80, 300, 220, 60
 # Themes (1 or 2 per tour) and era (optional): fixed lists, translated in Offlined and on the website
@@ -53,16 +52,13 @@ ERAS = ["prehistory", "ancient", "medieval", "early_modern", "c19", "c20"]
 SLUG_RX = re.compile(r"^[a-z0-9_]{2,40}$")
 LOGIN_RX = re.compile(r"^[a-z0-9_]{1,39}$")
 QID_RX = re.compile(r"^Q[1-9][0-9]{0,11}$")
-MODEL_RX = re.compile(r"^(Q[1-9][0-9]{0,11}|L[1-9][0-9]{0,5})$")
 BAD_CHARS = re.compile(r"[<>{}\[\]|\u0000-\u001f\u007f‎‏‪-‮⁦-⁩]")
 URL_RX = re.compile(r"(https?://|www\.)", re.I)
 UA = "OfflinedTours-check/1.0 (https://github.com/Aruvaro-Chulvi/OfflinedTours)"
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
-SEA3D_MANIFEST = "https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels/releases/latest/download/manifest.json"
-SEA3D_CATALOG = "https://aruvaro-chulvi.github.io/OfflinedSea3DModels/catalog.json"
 # Average speeds for the estimated duration (km/h) and minutes spent at each stop
-SPEED_KMH = {"flight": 220.0}
-STOP_MIN = {"flight": 1.0, "sub": 5.0}
+SPEED_KMH = 220.0
+STOP_MIN = 1.0
 
 
 class Report:
@@ -173,7 +169,7 @@ def check(data, rep: Report) -> dict:
         rep.err("«slug» must be 2–40 characters: lowercase letters a–z, digits and «_» (e.g. «loire_castles»).")
     game = data.get("game")
     if game not in GAMES:
-        rep.err("«game» must be \"flight\" (Wiki Flight) or \"sub\" (Wiki Submarine).")
+        rep.err("«game» must be \"flight\" (Wiki Flight).")
         return stats
     stats["game"] = game
     author = clean_text(data.get("author"))
@@ -190,9 +186,7 @@ def check(data, rep: Report) -> dict:
 
     start = data.get("start")
     if start is not None:
-        if game != "flight":
-            rep.err("«start» is only for Wiki Flight tours (dives start at the first wreck).")
-        elif not isinstance(start, dict) or set(start) - {"lat", "lon", "alt", "heading"} \
+        if not isinstance(start, dict) or set(start) - {"lat", "lon", "alt", "heading"} \
                 or not _num(start.get("lat")) or not _num(start.get("lon")) \
                 or not -85 <= start["lat"] <= 85 or not -180 <= start["lon"] <= 180:
             rep.err("«start» must be {\"lat\", \"lon\"} (and optionally «alt» in metres, «heading» in degrees).")
@@ -213,31 +207,25 @@ def check(data, rep: Report) -> dict:
         if not isinstance(s, dict):
             rep.err(f"{where}: must be an object.")
             continue
-        if game == "flight":
-            extra = set(s) - {"qid", "title", "lang", "lat", "lon", "type", "note"}
-            key = s.get("qid")
-            if "qid" in s:
-                if not isinstance(key, str) or not QID_RX.match(key):
-                    rep.err(f"{where}: «qid» must be a Wikidata id like \"Q207281\".")
-                if "title" in s or "lang" in s:
-                    rep.err(f"{where}: use «qid» or «title» + «lang», not both.")
-            else:
-                # Offlined exports the stop by its Wikipedia article (no internet); the bot finds the qid
-                t = clean_text(s.get("title"))
-                key = f"{s.get('lang')}:{t}"
-                if not t or len(t) > 250 or BAD_CHARS.search(t) or "#" in t or s.get("lang") not in LANGS:
-                    rep.err(f"{where}: needs «qid» (a Wikidata id) or «title» (a Wikipedia article) + «lang» (one of the 10 languages).")
-            if not _num(s.get("lat")) or not _num(s.get("lon")) or not -85 <= s["lat"] <= 85 or not -180 <= s["lon"] <= 180:
-                rep.err(f"{where}: «lat» and «lon» (decimal degrees) are required.")
-            else:
-                pts.append((s["lat"], s["lon"]))
-            if "type" in s and s["type"] not in TYPES:
-                rep.err(f"{where}: «type» must be one of: {', '.join(TYPES)}.")
+        extra = set(s) - {"qid", "title", "lang", "lat", "lon", "type", "note"}
+        key = s.get("qid")
+        if "qid" in s:
+            if not isinstance(key, str) or not QID_RX.match(key):
+                rep.err(f"{where}: «qid» must be a Wikidata id like \"Q207281\".")
+            if "title" in s or "lang" in s:
+                rep.err(f"{where}: use «qid» or «title» + «lang», not both.")
         else:
-            extra = set(s) - {"model", "note"}
-            key = s.get("model")
-            if not isinstance(key, str) or not MODEL_RX.match(key):
-                rep.err(f"{where}: «model» must be the id of a published 3D model (a Wikidata id like \"Q481485\", or \"L1\").")
+            # Offlined exports the stop by its Wikipedia article (no internet); the bot finds the qid
+            t = clean_text(s.get("title"))
+            key = f"{s.get('lang')}:{t}"
+            if not t or len(t) > 250 or BAD_CHARS.search(t) or "#" in t or s.get("lang") not in LANGS:
+                rep.err(f"{where}: needs «qid» (a Wikidata id) or «title» (a Wikipedia article) + «lang» (one of the 10 languages).")
+        if not _num(s.get("lat")) or not _num(s.get("lon")) or not -85 <= s["lat"] <= 85 or not -180 <= s["lon"] <= 180:
+            rep.err(f"{where}: «lat» and «lon» (decimal degrees) are required.")
+        else:
+            pts.append((s["lat"], s["lon"]))
+        if "type" in s and s["type"] not in TYPES:
+            rep.err(f"{where}: «type» must be one of: {', '.join(TYPES)}.")
         if extra:
             rep.err(f"{where}: unknown keys: {', '.join(sorted(extra))}.")
         if isinstance(key, str):
@@ -246,15 +234,13 @@ def check(data, rep: Report) -> dict:
             seen.add(key)
         check_note(s.get("note"), rep, where)
 
-    if game == "flight" and len(pts) == len(stops):
-        stats["km"] = legs_check(pts, game, rep, start if isinstance(start, dict) and _num(start.get("lat")) else None)
-        stats["minutes"] = minutes(game, stats["km"], len(stops))
-    elif game == "sub":
-        stats["minutes"] = minutes(game, 0, len(stops))
+    if len(pts) == len(stops):
+        stats["km"] = legs_check(pts, rep, start if isinstance(start, dict) and _num(start.get("lat")) else None)
+        stats["minutes"] = minutes(stats["km"], len(stops))
     return stats
 
 
-def legs_check(pts: list, game: str, rep: Report, start=None) -> float:
+def legs_check(pts: list, rep: Report, start=None) -> float:
     total = 0.0
     if start is not None:
         d = km((start["lat"], start["lon"]), pts[0])
@@ -264,25 +250,22 @@ def legs_check(pts: list, game: str, rep: Report, start=None) -> float:
     for i in range(1, len(pts)):
         d = km(pts[i - 1], pts[i])
         total += d
-        if d > MAX_LEG_KM[game]:
-            rep.err(f"From stop {i} to stop {i + 1} there are {d:.0f} km (at most {MAX_LEG_KM[game]:.0f} km between two stops).")
-        elif d > WARN_LEG_KM[game]:
+        if d > MAX_LEG_KM:
+            rep.err(f"From stop {i} to stop {i + 1} there are {d:.0f} km (at most {MAX_LEG_KM:.0f} km between two stops).")
+        elif d > WARN_LEG_KM:
             rep.warn(f"From stop {i} to stop {i + 1} there are {d:.0f} km: a long leg.")
-        elif d < 0.3 and game == "flight":
+        elif d < 0.3:
             rep.warn(f"Stops {i} and {i + 1} are only {d * 1000:.0f} m apart: the rings may overlap.")
-    if total > MAX_TOTAL_KM[game]:
-        rep.err(f"The tour is {total:.0f} km long (at most {MAX_TOTAL_KM[game]:.0f} km).")
+    if total > MAX_TOTAL_KM:
+        rep.err(f"The tour is {total:.0f} km long (at most {MAX_TOTAL_KM:.0f} km).")
     return round(total, 1)
 
 
-def minutes(game: str, dist: float, n: int) -> int:
-    t = n * STOP_MIN[game]
-    if game in SPEED_KMH:
-        t += dist / SPEED_KMH[game] * 60
-    return max(1, int(round(t)))
+def minutes(dist: float, n: int) -> int:
+    return max(1, int(round(n * STOP_MIN + dist / SPEED_KMH * 60)))
 
 
-# ── 2. Against Wikidata and the published 3D models (internet) ────────────
+# ── 2. Against Wikidata (internet) ──────────────────────────────────
 
 def _get_json(url: str, timeout: int = 60):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
@@ -368,99 +351,66 @@ def country_codes(qids: set) -> dict:
     return out
 
 
-_SEA3D = {}
-
-
-def sea3d() -> dict:
-    """{model id: {"lat", "lon", "depth", "name", "titles"}} for the models with a published own 3D model."""
-    if not _SEA3D:
-        man = _get_json(SEA3D_MANIFEST)
-        cat = {x["q"]: x for x in (_get_json(SEA3D_CATALOG).get("items") or []) if isinstance(x, dict) and x.get("q")}
-        for m in man.get("models") or []:
-            c = cat.get(m.get("id"))
-            if c and _num(c.get("lat")) and _num(c.get("lon")):
-                _SEA3D[m["id"]] = {"lat": c["lat"], "lon": c["lon"], "depth": m.get("depth") or c.get("depth"),
-                                   "name": m.get("name") or c.get("name") or m["id"],
-                                   "titles": {l: t for l, t in (c.get("titles") or {}).items() if l in LANGS}}
-    return _SEA3D
-
-
 def resolve(data: dict, rep: Report) -> list[dict] | None:
     """Every stop with its position and its Wikipedia titles in the 10 languages. Adds errors/notes to rep."""
-    game, stops = data["game"], data["stops"]
+    stops = data["stops"]
     out = []
     try:
-        if game == "flight":
-            # Stops given by their Wikipedia article (as Offlined exports them): find the Wikidata id.
-            # The stop in `data` is rewritten with its qid, so the bot commits it that way.
-            by_title = [(s["lang"], clean_text(s["title"])) for s in stops if "qid" not in s]
-            if by_title:
-                found = titles_to_qids(by_title)
-                for i, s in enumerate(stops, 1):
-                    if "qid" in s:
-                        continue
-                    q = found.get((s["lang"], clean_text(s["title"])))
-                    if not q:
-                        rep.err(f"stop {i}: there is no article «{s['title']}» in the {LANG_NAMES[s['lang']]} Wikipedia "
-                                "(or it has no Wikidata item).")
-                        continue
-                    s["qid"] = q
-                    s.pop("title", None)
-                    s.pop("lang", None)
-                if not rep.ok:
-                    return None
-                dup = [q for q in {s["qid"] for s in stops} if sum(1 for s in stops if s["qid"] == q) > 1]
-                if dup:
-                    rep.err(f"Some stops are the same place: {', '.join(dup)}.")
-                    return None
-            wd = wikidata([s["qid"] for s in stops])
+        # Stops given by their Wikipedia article (as Offlined exports them): find the Wikidata id.
+        # The stop in `data` is rewritten with its qid, so the bot commits it that way.
+        by_title = [(s["lang"], clean_text(s["title"])) for s in stops if "qid" not in s]
+        if by_title:
+            found = titles_to_qids(by_title)
             for i, s in enumerate(stops, 1):
-                w = wd.get(s["qid"]) or {"missing": True}
-                if w["missing"]:
-                    rep.err(f"stop {i}: {s['qid']} does not exist in Wikidata.")
+                if "qid" in s:
                     continue
-                if w["redirect"]:
-                    rep.err(f"stop {i}: {s['qid']} was merged into {w['redirect']}: use {w['redirect']}.")
-                if not w["titles"]:
-                    rep.err(f"stop {i}: {s['qid']} has no article in any of the 10 Wikipedias of Offlined.")
-                if w["coord"]:
-                    d = km(w["coord"], (s["lat"], s["lon"]))
-                    if d > 25:
-                        rep.err(f"stop {i}: the position is {d:.0f} km from the one in Wikidata ({w['coord'][0]:.4f}, {w['coord'][1]:.4f}).")
-                    elif d > 2:
-                        rep.warn(f"stop {i}: the position is {d:.1f} km from the one in Wikidata (fine for big places).")
-                else:
-                    rep.warn(f"stop {i}: {s['qid']} has no coordinates in Wikidata; the reviewer will check the position by hand.")
-                out.append({"qid": s["qid"], "lat": round(s["lat"], 6), "lon": round(s["lon"], 6),
-                            "type": s.get("type") or "landmark", "titles": w["titles"], "_country": w.get("country")}
-                           | ({"note": {l: clean_text(s["note"][l]) for l in LANGS}} if s.get("note") else {}))
-        else:
-            models = sea3d()
-            pts = []
-            for i, s in enumerate(stops, 1):
-                m = models.get(s["model"])
-                if not m:
-                    rep.err(f"stop {i}: «{s['model']}» has no published 3D model in Offlined Sea 3D Models "
-                            "(only wrecks with their own model can be in a dive tour).")
+                q = found.get((s["lang"], clean_text(s["title"])))
+                if not q:
+                    rep.err(f"stop {i}: there is no article «{s['title']}» in the {LANG_NAMES[s['lang']]} Wikipedia "
+                            "(or it has no Wikidata item).")
                     continue
-                pts.append((m["lat"], m["lon"]))
-                out.append({"model": s["model"], "lat": m["lat"], "lon": m["lon"], "depth": m["depth"],
-                            "name": m["name"], "titles": m["titles"]}
-                           | ({"note": {l: clean_text(s["note"][l]) for l in LANGS}} if s.get("note") else {}))
-            if len(pts) == len(stops):
-                legs_check(pts, "sub", rep)
+                s["qid"] = q
+                s.pop("title", None)
+                s.pop("lang", None)
+            if not rep.ok:
+                return None
+            dup = [q for q in {s["qid"] for s in stops} if sum(1 for s in stops if s["qid"] == q) > 1]
+            if dup:
+                rep.err(f"Some stops are the same place: {', '.join(dup)}.")
+                return None
+        wd = wikidata([s["qid"] for s in stops])
+        for i, s in enumerate(stops, 1):
+            w = wd.get(s["qid"]) or {"missing": True}
+            if w["missing"]:
+                rep.err(f"stop {i}: {s['qid']} does not exist in Wikidata.")
+                continue
+            if w["redirect"]:
+                rep.err(f"stop {i}: {s['qid']} was merged into {w['redirect']}: use {w['redirect']}.")
+            if not w["titles"]:
+                rep.err(f"stop {i}: {s['qid']} has no article in any of the 10 Wikipedias of Offlined.")
+            if w["coord"]:
+                d = km(w["coord"], (s["lat"], s["lon"]))
+                if d > 25:
+                    rep.err(f"stop {i}: the position is {d:.0f} km from the one in Wikidata ({w['coord'][0]:.4f}, {w['coord'][1]:.4f}).")
+                elif d > 2:
+                    rep.warn(f"stop {i}: the position is {d:.1f} km from the one in Wikidata (fine for big places).")
+            else:
+                rep.warn(f"stop {i}: {s['qid']} has no coordinates in Wikidata; the reviewer will check the position by hand.")
+            out.append({"qid": s["qid"], "lat": round(s["lat"], 6), "lon": round(s["lon"], 6),
+                        "type": s.get("type") or "landmark", "titles": w["titles"], "_country": w.get("country")}
+                       | ({"note": {l: clean_text(s["note"][l]) for l in LANGS}} if s.get("note") else {}))
     except Exception as e:
-        rep.err(f"Could not check against Wikidata / the 3D models ({e}). Try again later.")
+        rep.err(f"Could not check against Wikidata ({e}). Try again later.")
         return None
     if not rep.ok:
         return None
     per = {l: sum(1 for s in out if l in s["titles"]) for l in LANGS}
-    if game == "flight" and max(per.values()) < MIN_STOPS_PER_LANG:
+    if max(per.values()) < MIN_STOPS_PER_LANG:
         rep.err(f"No language has {MIN_STOPS_PER_LANG} stops with an article.")
     for l in LANGS:
-        if game == "flight" and per[l] < MIN_STOPS_PER_LANG:
+        if per[l] < MIN_STOPS_PER_LANG:
             rep.warn(f"{LANG_NAMES[l]}: only {per[l]} stop(s) with an article; the tour will not be offered in this language.")
-        elif game == "flight" and per[l] < len(out):
+        elif per[l] < len(out):
             rep.warn(f"{LANG_NAMES[l]}: {len(out) - per[l]} stop(s) without an article; they are skipped in this language.")
     return out
 
@@ -482,9 +432,7 @@ def countries_of(resolved: list[dict]) -> list[str]:
     return sorted(count, key=lambda c: -count[c])
 
 
-def langs_of(resolved: list[dict], game: str) -> dict:
-    if game == "sub":
-        return {l: len(resolved) for l in LANGS}
+def langs_of(resolved: list[dict]) -> dict:
     return {l: sum(1 for s in resolved if l in s["titles"]) for l in LANGS}
 
 
@@ -541,9 +489,9 @@ def site(repo: Path, out: Path) -> int:
         game = data["game"]
         i18n = {l: {"title": clean_text(data["i18n"][l]["title"]), "summary": clean_text(data["i18n"][l]["summary"])} for l in LANGS}
         start = data.get("start")
-        if game == "flight" and not start:
+        if not start:
             start = default_start(resolved)
-        countries = countries_of(resolved) if game == "flight" else []
+        countries = countries_of(resolved)
         tour = {"format": FORMAT, "id": tid, "game": game, "author": clean_text(data["author"]),
                 "github": sub.get("github") or m.group(1), "license": LICENSES[data["license"]][0],
                 "themes": data["themes"], "era": data.get("era"), "countries": countries,
@@ -552,13 +500,11 @@ def site(repo: Path, out: Path) -> int:
         dst.write_text(json.dumps(tour, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         entry = {"id": tid, "game": game, "author": tour["author"], "github": tour["github"], "i18n": i18n,
                  "themes": tour["themes"], "era": tour["era"], "countries": countries,
-                 "stops": len(resolved), "langs": langs_of(resolved, game), "km": stats["km"], "minutes": stats["minutes"],
+                 "stops": len(resolved), "langs": langs_of(resolved), "km": stats["km"], "minutes": stats["minutes"],
                  "center": [round(sum(s["lat"] for s in resolved) / len(resolved), 4), round(sum(s["lon"] for s in resolved) / len(resolved), 4)],
                  "date": sub.get("date") or "", "issue": sub.get("issue"), "license": tour["license"],
                  "licenseUrl": LICENSES[data["license"]][1],
                  "file": {"path": f"data/tours/{tid}.json", "size": dst.stat().st_size, "sha256": file_sha(dst)}}
-        if game == "sub":
-            entry["models"] = [s["model"] for s in resolved]
         entry["version"] = entry["file"]["sha256"][:12]
         cov = folder / "cover.png"
         if cov.is_file() and cover_ok(cov):

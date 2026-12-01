@@ -1,5 +1,5 @@
 name: "🧭 New guided tour / Nuevo tour guiado"
-description: "Send a tour for Wiki Flight or Wiki Submarine. It is reviewed by hand before it can appear in Offlined. / Envía un tour para Wiki Flight o Wiki Submarino. Se revisa a mano antes de que pueda aparecer en Offlined."
+description: "Send a guided tour for Wiki Flight. It is reviewed by hand before it can appear in Offlined. / Envía un tour guiado para Wiki Flight. Se revisa a mano antes de que pueda aparecer en Offlined."
 title: "[New tour] "
 labels: ["new tour"]
 body:

@@ -1,23 +1,21 @@
 # Make a tour with an AI assistant · Haz un tour con un asistente de IA
 
-The easiest way is inside Offlined (Wiki Flight → Guided Tours → My tours → Export to share). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, fill in the first two lines and paste it.
+The easiest way is inside Offlined (Wiki Flight → Guided Tours → My tours → Export to share). If you prefer an AI assistant (Claude, ChatGPT…), copy this prompt, fill in the first line and paste it.
 
-La forma más fácil es dentro de Offlined (Wiki Flight → Tours Guiados → Mis tours → Exportar para compartir). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, rellena las dos primeras líneas y pégalo.
+La forma más fácil es dentro de Offlined (Wiki Flight → Tours Guiados → Mis tours → Exportar para compartir). Si prefieres un asistente de IA (Claude, ChatGPT…), copia este texto, rellena la primera línea y pégalo.
 
 ---
 
 ```
 Topic of the tour: <e.g. "lighthouses of the Galician coast">
-Game: <flight (Wiki Flight) | sub (Wiki Submarine)>
 
-Make a guided tour for Offlined in the JSON format "offlined-tour/1" described at
+Make a guided tour for Wiki Flight in Offlined ("game": "flight") in the JSON format "offlined-tour/1" described at
 https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/kit/FORMAT.md
 
 Rules:
-- 3 to 25 stops, in a sensible visiting order. For flight: at most 80 km between two stops
-  in a row and 600 km in total. For sub: only wrecks with their own 3D model, listed at
-  https://aruvaro-chulvi.github.io/OfflinedSea3DModels/models/index.json
-- For flight, each stop has the real Wikidata id ("qid") of the place and its coordinates
+- 3 to 25 stops, in a sensible visiting order: at most 80 km between two stops in a row
+  and 600 km in total.
+- Each stop has the real Wikidata id ("qid") of the place and its coordinates
   (lat, lon) in decimal degrees. Use only Wikidata ids you are sure of; never invent one.
 - "slug": a short id in lowercase a-z, 0-9 and _.
 - "i18n": title (3-80 characters) and summary (10-300) in all 10 languages:

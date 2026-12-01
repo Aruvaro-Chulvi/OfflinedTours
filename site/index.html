@@ -4,19 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Offlined Guided Tours</title>
-<meta name="description" content="Guided tours for Wiki Flight and Wiki Submarine, made by the Offlined community.">
+<meta name="description" content="Guided tours for Wiki Flight, made by the Offlined community.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
-:root { --bg: #fafafa; --fg: #1d1d1d; --muted: #666; --line: #ddd; --card: #fff; --soft: #eee; --flight: #c46a00; --sub: #0a6c8f; }
-@media (prefers-color-scheme: dark) { :root { --bg: #151515; --fg: #eee; --muted: #aaa; --line: #333; --card: #1f1f1f; --soft: #2a2a2a; --flight: #ffb35c; --sub: #6ccff2; } }
+:root { --bg: #fafafa; --fg: #1d1d1d; --muted: #666; --line: #ddd; --card: #fff; --soft: #eee; --flight: #c46a00; }
+@media (prefers-color-scheme: dark) { :root { --bg: #151515; --fg: #eee; --muted: #aaa; --line: #333; --card: #1f1f1f; --soft: #2a2a2a; --flight: #ffb35c; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, sans-serif; }
 header { max-width: 1200px; margin: 0 auto; padding: 24px 16px 8px; display: flex; flex-wrap: wrap; gap: 12px; align-items: end; justify-content: space-between; }
 h1 { font-size: 26px; margin: 0; }
 header p { margin: 4px 0 0; color: var(--muted); max-width: 640px; }
 .bar { display: flex; flex-wrap: wrap; gap: 8px; }
-.bar select, .bar a, .chip { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; text-decoration: none; }
-.chip { cursor: pointer; } .chip.on { background: var(--soft); border-color: var(--fg); }
+.bar select, .bar a { background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font: inherit; text-decoration: none; }
 main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 60px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; }
 @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
 #list { display: grid; gap: 10px; align-content: start; }
@@ -26,7 +25,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 60px; display: grid;
 .card .tx { padding: 10px 12px; min-width: 0; }
 .card h3 { margin: 0 0 2px; font-size: 16px; }
 .card .meta { color: var(--muted); font-size: 13px; }
-.tag { font-size: 12px; font-weight: 600; } .tag.flight { color: var(--flight); } .tag.sub { color: var(--sub); }
+.tag { font-size: 12px; font-weight: 600; } .tag.flight { color: var(--flight); }
 .th { display: inline-block; font-size: 11px; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; margin: 3px 4px 0 0; color: var(--muted); }
 #side { position: sticky; top: 12px; align-self: start; }
 #map { height: 420px; border-radius: 10px; border: 1px solid var(--line); }
@@ -45,7 +44,6 @@ footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--m
     <p id="intro"></p>
   </div>
   <div class="bar">
-    <span class="chip on" data-g="">All</span><span class="chip" data-g="flight">✈️ Wiki Flight</span><span class="chip" data-g="sub">🤿 Wiki Submarine</span>
     <select id="theme" aria-label="Theme"></select>
     <select id="era" aria-label="Era"></select>
     <select id="lang" aria-label="Language"></select>
