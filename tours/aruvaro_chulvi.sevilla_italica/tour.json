@@ -1,0 +1,169 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "sevilla_italica",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "i18n": {
+  "en": {
+   "title": "Seville and Italica",
+   "summary": "From the Roman amphitheatre of Italica to the heart of Seville: the Plaza de España of 1929, the Almohad Torre del Oro on the Guadalquivir, the Archive of the Indies, the cathedral with the Giralda and the Royal Alcázar."
+  },
+  "es": {
+   "title": "Sevilla e Itálica",
+   "summary": "Del anfiteatro romano de Itálica al corazón de Sevilla: la Plaza de España de 1929, la Torre del Oro almohade junto al Guadalquivir, el Archivo de Indias, la catedral con la Giralda y el Real Alcázar."
+  },
+  "fr": {
+   "title": "Séville et Italica",
+   "summary": "De l’amphithéâtre romain d’Italica au cœur de Séville : la Plaza de España de 1929, la Torre del Oro almohade sur le Guadalquivir, les Archives des Indes, la cathédrale et sa Giralda, et l’Alcazar royal."
+  },
+  "pt": {
+   "title": "Sevilha e Itálica",
+   "summary": "Do anfiteatro romano de Itálica ao coração de Sevilha: a Plaza de España de 1929, a Torre del Oro almóada junto ao Guadalquivir, o Arquivo das Índias, a catedral com a Giralda e o Real Alcázar."
+  },
+  "it": {
+   "title": "Siviglia e Italica",
+   "summary": "Dall’anfiteatro romano di Italica al cuore di Siviglia: la Plaza de España del 1929, la Torre del Oro almohade sul Guadalquivir, l’Archivio delle Indie, la cattedrale con la Giralda e il Real Alcázar."
+  },
+  "de": {
+   "title": "Sevilla und Italica",
+   "summary": "Vom römischen Amphitheater von Italica ins Herz Sevillas: die Plaza de España von 1929, die almohadische Torre del Oro am Guadalquivir, das Indienarchiv, die Kathedrale mit der Giralda und der Königliche Alcázar."
+  },
+  "ru": {
+   "title": "Севилья и Италика",
+   "summary": "От римского амфитеатра Италики к сердцу Севильи: площадь Испании 1929 года, альмохадская Золотая башня на Гвадалквивире, Архив Индий, собор с Хиральдой и Королевский Алькасар."
+  },
+  "zh": {
+   "title": "塞维利亚与意大利卡",
+   "summary": "从意大利卡的古罗马圆形剧场飞到塞维利亚的中心：1929年的西班牙广场、瓜达尔基维尔河畔的阿尔摩哈德黄金塔、西印度群岛档案馆、带吉拉尔达塔的大教堂和塞维利亚王宫。"
+  },
+  "hi": {
+   "title": "सेविया और इतालिका",
+   "summary": "इतालिका के रोमन अखाड़े से सेविया के दिल तक: 1929 का प्लासा दे एस्पान्या, ग्वादालकिविर किनारे अलमोहद काल की सोने की मीनार, इंडीज़ अभिलेखागार, गिराल्दा वाला कैथेड्रल और शाही अलकाज़ार।"
+  },
+  "ar": {
+   "title": "إشبيلية وإيطاليكا",
+   "summary": "من المدرّج الروماني في إيطاليكا إلى قلب إشبيلية: ساحة إسبانيا التي بُنيت عام 1929، وبرج الذهب الموحّدي على نهر الوادي الكبير، وأرشيف الهند، والكاتدرائية مع الخيرالدا، وقصر إشبيلية الملكي."
+  }
+ },
+ "start": {
+  "lat": 37.4806,
+  "lon": -6.0797,
+  "alt": 500,
+  "heading": 144
+ },
+ "stops": [
+  {
+   "qid": "Q648075",
+   "lat": 37.44385,
+   "lon": -6.04674,
+   "type": "landmark",
+   "note": {
+    "en": "Italica, founded in 206 BC, was the first Roman city in Hispania and the birthplace of Emperor Trajan; its amphitheatre, from Hadrian's time, held 25,000 spectators.",
+    "es": "Itálica, fundada en el 206 a. C., fue la primera ciudad romana de Hispania y la cuna del emperador Trajano; su anfiteatro, de tiempos de Adriano, tenía sitio para 25 000 espectadores.",
+    "fr": "Italica, fondée en 206 av. J.-C., fut la première ville romaine d’Hispanie et la patrie de l’empereur Trajan ; son amphithéâtre, du temps d’Hadrien, accueillait 25 000 spectateurs.",
+    "pt": "Itálica, fundada em 206 a. C., foi a primeira cidade romana da Hispânia e o berço do imperador Trajano; o seu anfiteatro, do tempo de Adriano, tinha lugar para 25 000 espectadores.",
+    "it": "Italica, fondata nel 206 a.C., fu la prima città romana in Hispania e la patria dell’imperatore Traiano; il suo anfiteatro, dell’epoca di Adriano, ospitava 25 000 spettatori.",
+    "de": "Italica, 206 v. Chr. gegründet, war die erste römische Stadt in Hispanien und die Heimat Kaiser Trajans; ihr Amphitheater aus der Zeit Hadrians fasste 25 000 Zuschauer.",
+    "ru": "Италика, основанная в 206 году до н. э., была первым римским городом в Испании и родиной императора Траяна; её амфитеатр времён Адриана вмещал 25 000 зрителей.",
+    "zh": "意大利卡建于公元前206年，是西班牙第一座罗马城市，也是图拉真皇帝的故乡；它的圆形剧场建于哈德良时代，可容纳25000名观众。",
+    "hi": "206 ईसा पूर्व में बसा इतालिका हिस्पानिया का पहला रोमन नगर और सम्राट त्राजान की जन्मभूमि था; हाद्रियान के समय के इसके अखाड़े में 25,000 दर्शक बैठ सकते थे।",
+    "ar": "كانت إيطاليكا، التي أُسست عام 206 قبل الميلاد، أول مدينة رومانية في هسبانيا ومسقط رأس الإمبراطور تراجان؛ وكان مدرّجها، من عهد هادريان، يتسع لـ25 ألف متفرج."
+   }
+  },
+  {
+   "qid": "Q956018",
+   "lat": 37.37708,
+   "lon": -5.9869,
+   "type": "landmark",
+   "note": {
+    "en": "Aníbal González built it from 1914 to 1929 for the Ibero-American Exposition; four bridges cross its canal, and its 48 tiled benches are dedicated to the provinces of Spain.",
+    "es": "Aníbal González la levantó entre 1914 y 1929 para la Exposición Iberoamericana; cuatro puentes cruzan su ría y sus 48 bancos de azulejos están dedicados a las provincias de España.",
+    "fr": "Aníbal González l’éleva de 1914 à 1929 pour l’Exposition ibéro-américaine ; quatre ponts franchissent son canal et ses 48 bancs de céramique sont dédiés aux provinces d’Espagne.",
+    "pt": "Aníbal González ergueu-a entre 1914 e 1929 para a Exposição Ibero-Americana; quatro pontes cruzam o seu canal e os seus 48 bancos de azulejos são dedicados às províncias de Espanha.",
+    "it": "Aníbal González la costruì tra il 1914 e il 1929 per l’Esposizione iberoamericana; quattro ponti attraversano il suo canale e le sue 48 panchine di maiolica sono dedicate alle province di Spagna.",
+    "de": "Aníbal González baute sie von 1914 bis 1929 für die Iberoamerikanische Ausstellung; vier Brücken überqueren ihren Kanal, und ihre 48 Fliesenbänke sind den Provinzen Spaniens gewidmet.",
+    "ru": "Анибаль Гонсалес строил её с 1914 по 1929 год для Ибероамериканской выставки; её канал пересекают четыре моста, а 48 скамеек из изразцов посвящены провинциям Испании.",
+    "zh": "阿尼瓦尔·冈萨雷斯于1914至1929年为伊比利亚美洲博览会建造了这座广场；四座桥横跨它的运河，48条瓷砖长椅分别献给西班牙的各个省份。",
+    "hi": "आनीबाल गोन्सालेस ने इसे 1914 से 1929 के बीच इबेरो-अमेरिकी प्रदर्शनी के लिए बनाया; इसकी नहर पर चार पुल हैं और टाइलों से सजी इसकी 48 बेंचें स्पेन के प्रांतों को समर्पित हैं।",
+    "ar": "شيّدها أنيبال غونثاليث بين 1914 و1929 للمعرض الإيبيري الأمريكي؛ تعبر قناتها أربعة جسور، ومقاعدها الثمانية والأربعون المزيّنة بالزليج مهداة إلى مقاطعات إسبانيا."
+   }
+  },
+  {
+   "qid": "Q943873",
+   "lat": 37.3824,
+   "lon": -5.99632,
+   "type": "landmark",
+   "note": {
+    "en": "The Almohads raised it in 1220–1221 beside the Guadalquivir; a chain stretched from here could close the river to ships, and since 1944 it has housed a naval museum.",
+    "es": "Los almohades la levantaron en 1220–1221 junto al Guadalquivir; desde aquí se tendía una cadena que cerraba el río a los barcos, y desde 1944 guarda un museo naval.",
+    "fr": "Les Almohades l’élevèrent en 1220–1221 au bord du Guadalquivir ; une chaîne tendue d’ici pouvait fermer le fleuve aux navires, et elle abrite un musée naval depuis 1944.",
+    "pt": "Os almóadas ergueram-na em 1220–1221 junto ao Guadalquivir; daqui estendia-se uma corrente que fechava o rio aos barcos, e desde 1944 alberga um museu naval.",
+    "it": "Gli Almohadi la eressero nel 1220–1221 sul Guadalquivir; da qui si tendeva una catena che chiudeva il fiume alle navi, e dal 1944 ospita un museo navale.",
+    "de": "Die Almohaden errichteten ihn 1220–1221 am Guadalquivir; von hier aus konnte eine Kette den Fluss für Schiffe sperren, und seit 1944 beherbergt er ein Marinemuseum.",
+    "ru": "Альмохады возвели её в 1220–1221 годах на берегу Гвадалквивира; отсюда натягивали цепь, перекрывавшую реку кораблям, а с 1944 года здесь военно-морской музей.",
+    "zh": "阿尔摩哈德人于1220至1221年在瓜达尔基维尔河畔建起这座塔；当年可以从这里拉起一条铁链封锁河道、拦住船只；1944年起塔内设有海军博物馆。",
+    "hi": "अलमोहदों ने इसे 1220–1221 में ग्वादालकिविर के किनारे बनाया; यहाँ से एक ज़ंजीर तानकर नदी को जहाज़ों के लिए बंद किया जा सकता था, और 1944 से इसमें नौसेना संग्रहालय है।",
+    "ar": "شيّده الموحّدون في 1220–1221 على ضفة الوادي الكبير؛ وكانت تُمدّ منه سلسلة تغلق النهر أمام السفن، ويضم منذ 1944 متحفًا بحريًا."
+   }
+  },
+  {
+   "qid": "Q477051",
+   "lat": 37.38471,
+   "lon": -5.99304,
+   "type": "landmark",
+   "note": {
+    "en": "It was built as the exchange of the merchants who traded with America; since 1785 it has kept the archive of the Spanish empire overseas: some 43,000 bundles of papers and 8,000 maps and drawings.",
+    "es": "Se construyó como lonja de los mercaderes que comerciaban con América; desde 1785 guarda el archivo del imperio español de ultramar: unos 43 000 legajos y 8000 mapas y dibujos.",
+    "fr": "Construit comme bourse des marchands qui commerçaient avec l’Amérique, il garde depuis 1785 les archives de l’empire espagnol d’outre-mer : quelque 43 000 liasses et 8 000 cartes et dessins.",
+    "pt": "Foi construído como bolsa dos mercadores que comerciavam com a América; desde 1785 guarda o arquivo do império espanhol do ultramar: uns 43 000 maços e 8000 mapas e desenhos.",
+    "it": "Fu costruito come loggia dei mercanti che commerciavano con l’America; dal 1785 custodisce l’archivio dell’impero spagnolo d’oltremare: circa 43 000 fasci di documenti e 8000 mappe e disegni.",
+    "de": "Erbaut als Börse der Kaufleute, die mit Amerika handelten, bewahrt es seit 1785 das Archiv des spanischen Überseereichs: rund 43 000 Aktenbündel und 8000 Karten und Zeichnungen.",
+    "ru": "Здание построили как биржу купцов, торговавших с Америкой; с 1785 года здесь хранится архив заморской Испанской империи: около 43 000 связок документов и 8000 карт и рисунков.",
+    "zh": "这里原是与美洲通商的商人交易所；自1785年起保存着西班牙海外帝国的档案：约43000捆文件和8000幅地图与图纸。",
+    "hi": "यह अमेरिका से व्यापार करने वाले सौदागरों के बाज़ार के रूप में बना था; 1785 से इसमें स्पेनी साम्राज्य के समुद्र पार के अभिलेख हैं: लगभग 43,000 दस्तावेज़-गट्ठर और 8,000 नक़्शे और चित्र।",
+    "ar": "بُني بورصةً للتجار الذين تعاملوا مع أمريكا، ويحفظ منذ 1785 أرشيف الإمبراطورية الإسبانية فيما وراء البحار: نحو 43 ألف ملف و8 آلاف خريطة ورسم."
+   }
+  },
+  {
+   "qid": "Q231606",
+   "lat": 37.38579,
+   "lon": -5.99307,
+   "type": "landmark",
+   "note": {
+    "en": "One of the largest cathedrals in the world, built where the great mosque stood; it kept the Court of the Orange Trees and the minaret, the Giralda, and holds the tomb of Christopher Columbus.",
+    "es": "Una de las mayores catedrales del mundo, levantada donde estaba la mezquita mayor; conservó el patio de los Naranjos y el alminar, la Giralda, y guarda el sepulcro de Cristóbal Colón.",
+    "fr": "L’une des plus grandes cathédrales du monde, bâtie à la place de la grande mosquée ; elle a gardé le patio des Orangers et le minaret, la Giralda, et abrite le tombeau de Christophe Colomb.",
+    "pt": "Uma das maiores catedrais do mundo, erguida onde estava a mesquita maior; conservou o pátio das Laranjeiras e o minarete, a Giralda, e guarda o túmulo de Cristóvão Colombo.",
+    "it": "Una delle cattedrali più grandi del mondo, costruita dove sorgeva la grande moschea; ne ha conservato il cortile degli Aranci e il minareto, la Giralda, e custodisce la tomba di Cristoforo Colombo.",
+    "de": "Eine der größten Kathedralen der Welt, errichtet an der Stelle der Hauptmoschee; sie bewahrte den Orangenhof und das Minarett, die Giralda, und birgt das Grabmal von Christoph Kolumbus.",
+    "ru": "Один из крупнейших соборов мира, построенный на месте главной мечети; от неё остались Апельсиновый дворик и минарет Хиральда, а внутри находится гробница Христофора Колумба.",
+    "zh": "这是世界上最大的大教堂之一，建在原先的大清真寺旧址上；它保留了橘树庭院和宣礼塔吉拉尔达塔，教堂里还有哥伦布的陵墓。",
+    "hi": "दुनिया के सबसे बड़े कैथेड्रलों में से एक, जो बड़ी मस्जिद की जगह बना; इसने संतरों वाला आँगन और मीनार गिराल्दा को बचाए रखा, और इसमें क्रिस्टोफ़र कोलंबस की क़ब्र है।",
+    "ar": "من أكبر كاتدرائيات العالم، بُنيت مكان المسجد الجامع؛ واحتفظت بصحن البرتقال وبالمئذنة الخيرالدا، وفيها ضريح كريستوفر كولومبوس."
+   }
+  },
+  {
+   "qid": "Q498261",
+   "lat": 37.38353,
+   "lon": -5.99129,
+   "type": "landmark",
+   "note": {
+    "en": "Spain's royal family still stays here when visiting Seville, which makes it the oldest royal palace in use in Europe; the Mudéjar palace of King Pedro I dates from 1364.",
+    "es": "Los reyes de España aún se alojan aquí cuando visitan Sevilla, lo que lo convierte en el palacio real en uso más antiguo de Europa; el palacio mudéjar de Pedro I es de 1364.",
+    "fr": "La famille royale espagnole y loge encore quand elle visite Séville, ce qui en fait le plus ancien palais royal en usage d’Europe ; le palais mudéjar du roi Pierre Ier date de 1364.",
+    "pt": "A família real espanhola ainda se aloja aqui quando visita Sevilha, o que o torna o palácio real em uso mais antigo da Europa; o palácio mudéjar de Pedro I é de 1364.",
+    "it": "La famiglia reale spagnola vi alloggia ancora quando visita Siviglia, il che lo rende il palazzo reale in uso più antico d’Europa; il palazzo mudéjar di Pietro I risale al 1364.",
+    "de": "Die spanische Königsfamilie wohnt hier noch heute bei Besuchen in Sevilla, was ihn zum ältesten genutzten Königspalast Europas macht; der Mudéjar-Palast Peters I. stammt von 1364.",
+    "ru": "Королевская семья Испании до сих пор останавливается здесь в Севилье, поэтому это старейший действующий королевский дворец Европы; мудехарский дворец Педро I построен в 1364 году.",
+    "zh": "西班牙王室成员访问塞维利亚时至今仍住在这里，因此它是欧洲仍在使用的最古老王宫；佩德罗一世的穆德哈尔式宫殿建于1364年。",
+    "hi": "स्पेन का शाही परिवार सेविया आने पर आज भी यहीं ठहरता है, इसलिए यह यूरोप का सबसे पुराना उपयोग में शाही महल है; राजा पेद्रो प्रथम का मुदेख़ार महल 1364 का है।",
+    "ar": "ما زالت الأسرة المالكة الإسبانية تنزل فيه حين تزور إشبيلية، ما يجعله أقدم قصر ملكي مستخدم في أوروبا؛ ويعود القصر المدجّن للملك بيدرو الأول إلى عام 1364."
+   }
+  }
+ ]
+}
