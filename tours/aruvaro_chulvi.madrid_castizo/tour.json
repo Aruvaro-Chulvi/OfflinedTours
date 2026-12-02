@@ -1,0 +1,170 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "madrid_castizo",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "cities"
+ ],
+ "era": "early_modern",
+ "i18n": {
+  "en": {
+   "title": "Old Madrid: from the Toledo Gate to the Puerta del Sol",
+   "summary": "Through the heart of old Madrid: the last monumental gate of the city, a church with one of the largest domes in Christendom, the Almudena cathedral, the opera house, the Plaza Mayor and the clock of the New Year's Eve chimes."
+  },
+  "es": {
+   "title": "Madrid castizo: de la Puerta de Toledo a Sol",
+   "summary": "Por el corazón del Madrid antiguo: la última puerta monumental de la villa, una basílica con una de las mayores cúpulas de la cristiandad, la catedral de la Almudena, el Teatro Real, la Plaza Mayor y el reloj de las campanadas."
+  },
+  "fr": {
+   "title": "Le vieux Madrid : de la Porte de Tolède à la Puerta del Sol",
+   "summary": "Au cœur du vieux Madrid : la dernière porte monumentale de la ville, une basilique à l’une des plus grandes coupoles de la chrétienté, la cathédrale de l’Almudena, l’opéra, la Plaza Mayor et l’horloge des douze coups du Nouvel An."
+  },
+  "pt": {
+   "title": "Madrid castiça: da Porta de Toledo à Puerta del Sol",
+   "summary": "Pelo coração da velha Madrid: a última porta monumental da cidade, uma basílica com uma das maiores cúpulas da cristandade, a catedral da Almudena, o Teatro Real, a Plaza Mayor e o relógio das badaladas da passagem de ano."
+  },
+  "it": {
+   "title": "La vecchia Madrid: dalla Porta di Toledo alla Puerta del Sol",
+   "summary": "Nel cuore della vecchia Madrid: l’ultima porta monumentale della città, una basilica con una delle cupole più grandi della cristianità, la cattedrale dell’Almudena, il Teatro Real, la Plaza Mayor e l’orologio dei rintocchi di Capodanno."
+  },
+  "de": {
+   "title": "Alt-Madrid: vom Toledo-Tor zur Puerta del Sol",
+   "summary": "Durch das Herz des alten Madrid: das letzte Prunktor der Stadt, eine Basilika mit einer der größten Kuppeln der Christenheit, die Almudena-Kathedrale, das Opernhaus, die Plaza Mayor und die Uhr der Silvesterglocken."
+  },
+  "ru": {
+   "title": "Старый Мадрид: от Толедских ворот до Пуэрта-дель-Соль",
+   "summary": "По сердцу старого Мадрида: последние парадные ворота города, базилика с одним из крупнейших куполов христианского мира, собор Альмудена, оперный театр, Пласа-Майор и часы новогодних курантов."
+  },
+  "zh": {
+   "title": "老马德里：从托莱多门到太阳门",
+   "summary": "飞越老马德里的中心：城市最后一座纪念性城门、拥有基督教世界最大穹顶之一的大教堂、阿穆德纳圣母主教座堂、皇家歌剧院、马约尔广场，以及新年夜敲钟的那座大钟。"
+  },
+  "hi": {
+   "title": "पुराना मैड्रिड: तोलेदो द्वार से पुएर्ता देल सोल तक",
+   "summary": "पुराने मैड्रिड के दिल से होकर: शहर का आख़िरी भव्य द्वार, ईसाई जगत के सबसे बड़े गुंबदों में से एक वाला गिरजाघर, अल्मुदेना कैथेड्रल, ओपेरा भवन, प्लासा मेयर और नए साल की घंटियों वाली घड़ी।"
+  },
+  "ar": {
+   "title": "مدريد القديمة: من بوابة طليطلة إلى بويرتا ديل سول",
+   "summary": "في قلب مدريد القديمة: آخر بوابة تذكارية في المدينة، وكنيسة بإحدى أكبر القباب في العالم المسيحي، وكاتدرائية ألمودينا، ودار الأوبرا، والساحة الكبرى، والساعة التي تدق أجراس ليلة رأس السنة."
+  }
+ },
+ "start": {
+  "lat": 40.3682,
+  "lon": -3.6808,
+  "alt": 500,
+  "heading": 328
+ },
+ "stops": [
+  {
+   "qid": "Q2657591",
+   "lat": 40.40674,
+   "lon": -3.71162,
+   "type": "landmark",
+   "note": {
+    "en": "Raised between 1813 and 1827 as a triumphal arch after the war against Napoleon, it was the last monumental gate of old Madrid; the royal road to Andalusia left from here.",
+    "es": "Levantada entre 1813 y 1827 como arco de triunfo tras la guerra de la Independencia, fue la última puerta monumental del viejo Madrid; por aquí salía el camino real de Andalucía.",
+    "fr": "Élevée entre 1813 et 1827 comme arc de triomphe après la guerre contre Napoléon, ce fut la dernière porte monumentale du vieux Madrid ; la route royale d’Andalousie partait d’ici.",
+    "pt": "Erguida entre 1813 e 1827 como arco de triunfo depois da guerra contra Napoleão, foi a última porta monumental da velha Madrid; daqui partia a estrada real da Andaluzia.",
+    "it": "Innalzata tra il 1813 e il 1827 come arco di trionfo dopo la guerra contro Napoleone, fu l’ultima porta monumentale della vecchia Madrid; da qui partiva la strada reale per l’Andalusia.",
+    "de": "Zwischen 1813 und 1827 als Triumphbogen nach dem Krieg gegen Napoleon errichtet, war es das letzte Prunktor des alten Madrid; hier begann die Königsstraße nach Andalusien.",
+    "ru": "Возведённые в 1813–1827 годах как триумфальная арка после войны с Наполеоном, это последние парадные ворота старого Мадрида; отсюда начиналась королевская дорога в Андалусию.",
+    "zh": "这座城门建于1813至1827年，是抗击拿破仑战争后修建的凯旋门，也是老马德里最后一座纪念性城门；通往安达卢西亚的皇家大道就从这里出城。",
+    "hi": "नेपोलियन के विरुद्ध युद्ध के बाद 1813 से 1827 के बीच विजय तोरण के रूप में बना यह पुराने मैड्रिड का आख़िरी भव्य द्वार था; आंदालूसिया की शाही सड़क यहीं से निकलती थी।",
+    "ar": "شُيّدت بين 1813 و1827 قوسَ نصر بعد الحرب على نابليون، وكانت آخر بوابة تذكارية في مدريد القديمة؛ ومن هنا كان يبدأ الطريق الملكي إلى الأندلس."
+   }
+  },
+  {
+   "qid": "Q2473884",
+   "lat": 40.4104,
+   "lon": -3.71455,
+   "type": "landmark",
+   "note": {
+    "en": "Its dome is the third largest round dome in Christendom, and inside it keeps paintings by Zurbarán and Goya; tradition says Saint Francis of Assisi himself founded the convent.",
+    "es": "Su cúpula es la tercera de planta circular más grande de la cristiandad, y dentro guarda cuadros de Zurbarán y de Goya; según la tradición, el convento lo fundó el propio san Francisco de Asís.",
+    "fr": "Sa coupole est la troisième plus grande coupole circulaire de la chrétienté, et elle abrite des tableaux de Zurbarán et de Goya ; selon la tradition, saint François d’Assise fonda lui-même le couvent.",
+    "pt": "A sua cúpula é a terceira maior cúpula circular da cristandade, e lá dentro guarda quadros de Zurbarán e de Goya; segundo a tradição, o convento foi fundado pelo próprio São Francisco de Assis.",
+    "it": "La sua cupola è la terza cupola circolare più grande della cristianità, e all’interno custodisce quadri di Zurbarán e di Goya; secondo la tradizione, il convento lo fondò lo stesso san Francesco d’Assisi.",
+    "de": "Ihre Kuppel ist die drittgrößte Rundkuppel der Christenheit, innen hängen Bilder von Zurbarán und Goya; der Überlieferung nach gründete der heilige Franz von Assisi selbst das Kloster.",
+    "ru": "Её купол — третий по величине круглый купол христианского мира, внутри хранятся картины Сурбарана и Гойи; по преданию, монастырь основал сам святой Франциск Ассизский.",
+    "zh": "它的穹顶是基督教世界第三大的圆形穹顶，教堂里收藏着苏巴朗和戈雅的画作；相传这座修道院是阿西西的圣方济各亲自创立的。",
+    "hi": "इसका गुंबद ईसाई जगत का तीसरा सबसे बड़ा गोल गुंबद है, और भीतर ज़ुर्बारान और गोया के चित्र हैं; परंपरा कहती है कि इस मठ की स्थापना स्वयं असीसी के संत फ़्रांसिस ने की थी।",
+    "ar": "قبّتها ثالث أكبر قبة دائرية في العالم المسيحي، وفي داخلها لوحات لثورباران وغويا؛ وتقول الرواية إن القديس فرنسيس الأسيزي نفسه أسس الدير."
+   }
+  },
+  {
+   "qid": "Q849711",
+   "lat": 40.41576,
+   "lon": -3.71443,
+   "type": "landmark",
+   "note": {
+    "en": "Unlike most churches it runs north to south, to face the Royal Palace; begun in 1883, it was only consecrated in 1993, by Pope John Paul II.",
+    "es": "A diferencia de casi todas las iglesias, va de norte a sur, para mirar al Palacio Real; se empezó en 1883 y no se consagró hasta 1993, por el papa Juan Pablo II.",
+    "fr": "Contrairement à la plupart des églises, elle est orientée nord-sud, face au Palais royal ; commencée en 1883, elle ne fut consacrée qu’en 1993, par le pape Jean-Paul II.",
+    "pt": "Ao contrário de quase todas as igrejas, está orientada de norte para sul, virada para o Palácio Real; começada em 1883, só foi consagrada em 1993, pelo papa João Paulo II.",
+    "it": "A differenza di quasi tutte le chiese è orientata da nord a sud, verso il Palazzo Reale; iniziata nel 1883, fu consacrata solo nel 1993, da papa Giovanni Paolo II.",
+    "de": "Anders als fast alle Kirchen ist sie von Nord nach Süd ausgerichtet, zum Königspalast hin; 1883 begonnen, wurde sie erst 1993 von Papst Johannes Paul II. geweiht.",
+    "ru": "В отличие от большинства церквей, он вытянут с севера на юг, лицом к Королевскому дворцу; его начали в 1883 году, а освятил его лишь в 1993 году папа Иоанн Павел II.",
+    "zh": "与大多数教堂不同，它是南北朝向，正对王宫；教堂1883年动工，直到1993年才由教宗若望保禄二世祝圣。",
+    "hi": "ज़्यादातर गिरजाघरों के विपरीत यह उत्तर से दक्षिण की ओर बना है, ताकि शाही महल के सामने रहे; 1883 में शुरू हुआ और 1993 में जाकर पोप जॉन पॉल द्वितीय ने इसका अभिषेक किया।",
+    "ar": "على خلاف معظم الكنائس، تمتد من الشمال إلى الجنوب لتواجه القصر الملكي؛ بدأ بناؤها عام 1883 ولم تُكرَّس إلا عام 1993 على يد البابا يوحنا بولس الثاني."
+   }
+  },
+  {
+   "qid": "Q211250",
+   "lat": 40.41823,
+   "lon": -3.71054,
+   "type": "landmark",
+   "note": {
+    "en": "Its first stone was laid in 1818, but the opera only opened in 1850; it closed in 1925 because of damage and did not become an opera house again until 1997.",
+    "es": "Su primera piedra se puso en 1818, pero no se inauguró hasta 1850; cerró en 1925 por daños en el edificio y no volvió a ser teatro de ópera hasta 1997.",
+    "fr": "Sa première pierre fut posée en 1818, mais l’opéra n’ouvrit qu’en 1850 ; fermé en 1925 à cause de dégâts, il ne redevint un opéra qu’en 1997.",
+    "pt": "A primeira pedra foi lançada em 1818, mas só foi inaugurado em 1850; fechou em 1925 por danos no edifício e só voltou a ser teatro de ópera em 1997.",
+    "it": "La prima pietra fu posata nel 1818, ma fu inaugurato solo nel 1850; chiuse nel 1925 per danni all’edificio e tornò a essere un teatro d’opera solo nel 1997.",
+    "de": "Der Grundstein wurde 1818 gelegt, eröffnet wurde die Oper aber erst 1850; 1925 schloss sie wegen Bauschäden und wurde erst 1997 wieder ein Opernhaus.",
+    "ru": "Первый камень заложили в 1818 году, но открылся театр лишь в 1850-м; в 1925 году его закрыли из-за повреждений здания, и оперным театром он снова стал только в 1997 году.",
+    "zh": "剧院于1818年奠基，却直到1850年才落成；1925年因建筑受损关闭，到1997年才重新成为歌剧院。",
+    "hi": "इसकी नींव 1818 में रखी गई, पर यह 1850 में जाकर खुला; इमारत को नुक़सान के कारण 1925 में बंद हुआ और 1997 में ही फिर से ओपेरा भवन बना।",
+    "ar": "وُضع حجر أساسه عام 1818، لكنه لم يُفتتح إلا عام 1850؛ وأُغلق عام 1925 بسبب أضرار في المبنى، ولم يعد دارًا للأوبرا إلا عام 1997."
+   }
+  },
+  {
+   "qid": "Q1123493",
+   "lat": 40.4154,
+   "lon": -3.70738,
+   "type": "landmark",
+   "note": {
+    "en": "Juan Gómez de Mora finished it in 1619; it has survived three great fires and has seen markets, bullfights, autos-da-fé and the proclamation of kings.",
+    "es": "Juan Gómez de Mora la terminó en 1619; ha sobrevivido a tres grandes incendios y ha visto mercados, corridas de toros, autos de fe y proclamaciones de reyes.",
+    "fr": "Juan Gómez de Mora l’acheva en 1619 ; elle a survécu à trois grands incendies et a vu des marchés, des corridas, des autodafés et des proclamations de rois.",
+    "pt": "Juan Gómez de Mora terminou-a em 1619; sobreviveu a três grandes incêndios e viu mercados, touradas, autos de fé e proclamações de reis.",
+    "it": "Juan Gómez de Mora la terminò nel 1619; è sopravvissuta a tre grandi incendi e ha visto mercati, corride, autodafé e proclamazioni di re.",
+    "de": "Juan Gómez de Mora vollendete ihn 1619; er überstand drei große Brände und sah Märkte, Stierkämpfe, Autodafés und die Ausrufung von Königen.",
+    "ru": "Хуан Гомес де Мора закончил её в 1619 году; площадь пережила три больших пожара и видела рынки, корриды, аутодафе и провозглашения королей.",
+    "zh": "胡安·戈麦斯·德莫拉于1619年建成了这座广场；它熬过了三场大火，见证过集市、斗牛、宗教审判的公开判决和国王的登基宣告。",
+    "hi": "ख़ुआन गोमेस दे मोरा ने इसे 1619 में पूरा किया; यह तीन बड़ी आग झेल चुका है और इसने बाज़ार, बुलफ़ाइट, धार्मिक न्यायालय के सार्वजनिक दंड और राजाओं की घोषणाएँ देखी हैं।",
+    "ar": "أتمّها خوان غوميث دي مورا عام 1619؛ ونجت من ثلاثة حرائق كبرى، وشهدت الأسواق ومصارعة الثيران ومحاكم التفتيش العلنية وتنصيب الملوك."
+   }
+  },
+  {
+   "qid": "Q9067027",
+   "lat": 40.41634,
+   "lon": -3.70377,
+   "type": "landmark",
+   "note": {
+    "en": "The oldest building on the Puerta del Sol: its clock rings in the New Year for all of Spain with the twelve grapes, and kilometre zero of the Spanish roads is on the pavement in front.",
+    "es": "Es el edificio más antiguo de la Puerta del Sol: su reloj da las campanadas de las doce uvas en Nochevieja, y delante está la placa del kilómetro cero de las carreteras de España.",
+    "fr": "C’est le plus ancien bâtiment de la Puerta del Sol : son horloge sonne les douze coups des douze raisins du Nouvel An, et le kilomètre zéro des routes d’Espagne est sur le trottoir devant.",
+    "pt": "É o edifício mais antigo da Puerta del Sol: o seu relógio dá as badaladas das doze uvas na passagem de ano, e à frente está a placa do quilómetro zero das estradas de Espanha.",
+    "it": "È l’edificio più antico della Puerta del Sol: il suo orologio batte i rintocchi dei dodici acini d’uva a Capodanno, e davanti c’è la targa del chilometro zero delle strade di Spagna.",
+    "de": "Das älteste Gebäude an der Puerta del Sol: Seine Uhr schlägt zu Silvester die zwölf Glockenschläge der zwölf Trauben, und davor liegt der Kilometer null der spanischen Straßen.",
+    "ru": "Это самое старое здание на Пуэрта-дель-Соль: его часы отбивают новогодние удары, под которые съедают двенадцать виноградин, а перед входом — табличка нулевого километра дорог Испании.",
+    "zh": "这是太阳门广场上最古老的建筑：除夕夜它的大钟敲响十二下，全西班牙跟着吃下十二颗葡萄；门前地上就是西班牙公路的零公里标志。",
+    "hi": "यह पुएर्ता देल सोल की सबसे पुरानी इमारत है: नए साल की रात इसकी घड़ी की बारह घंटियों पर पूरा स्पेन बारह अंगूर खाता है, और सामने फ़ुटपाथ पर स्पेन की सड़कों का शून्य किलोमीटर है।",
+    "ar": "إنه أقدم مبنى في بويرتا ديل سول: تدق ساعته ليلة رأس السنة الدقات الاثنتي عشرة التي يأكل معها الإسبان اثنتي عشرة حبة عنب، وأمامه على الرصيف لوحة الكيلومتر صفر لطرق إسبانيا."
+   }
+  }
+ ]
+}
