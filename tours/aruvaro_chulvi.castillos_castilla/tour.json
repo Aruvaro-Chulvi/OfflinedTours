@@ -1,0 +1,188 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "castillos_castilla",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "Castles of Castile",
+   "summary": "From the foot of the Guadarrama to the plains of the Duero: the Mendoza castle at Manzanares, the Carthusian monastery of El Paular, the Alcázar of Segovia, and the castles of Pedraza, Cuéllar, Coca and La Mota."
+  },
+  "es": {
+   "title": "Castillos de Castilla",
+   "summary": "Del pie del Guadarrama a las llanuras del Duero: el castillo de los Mendoza en Manzanares, la cartuja de El Paular, el Alcázar de Segovia y los castillos de Pedraza, Cuéllar, Coca y La Mota."
+  },
+  "fr": {
+   "title": "Châteaux de Castille",
+   "summary": "Du pied du Guadarrama aux plaines du Douro : le château des Mendoza à Manzanares, la chartreuse d’El Paular, l’Alcazar de Ségovie et les châteaux de Pedraza, Cuéllar, Coca et La Mota."
+  },
+  "pt": {
+   "title": "Castelos de Castela",
+   "summary": "Do sopé do Guadarrama às planícies do Douro: o castelo dos Mendoza em Manzanares, a cartuxa de El Paular, o Alcácer de Segóvia e os castelos de Pedraza, Cuéllar, Coca e La Mota."
+  },
+  "it": {
+   "title": "Castelli di Castiglia",
+   "summary": "Dai piedi del Guadarrama alle pianure del Duero: il castello dei Mendoza a Manzanares, la certosa di El Paular, l’Alcázar di Segovia e i castelli di Pedraza, Cuéllar, Coca e La Mota."
+  },
+  "de": {
+   "title": "Burgen Kastiliens",
+   "summary": "Vom Fuß des Guadarrama in die Ebenen des Duero: die Burg der Mendoza in Manzanares, die Kartause El Paular, der Alcázar von Segovia und die Burgen von Pedraza, Cuéllar, Coca und La Mota."
+  },
+  "ru": {
+   "title": "Замки Кастилии",
+   "summary": "От подножия Гуадаррамы до равнин Дуэро: замок Мендоса в Мансанаресе, картезианский монастырь Эль-Паулар, Алькасар Сеговии и замки Педрасы, Куэльяра, Коки и Ла-Моты."
+  },
+  "zh": {
+   "title": "卡斯蒂利亚的城堡",
+   "summary": "从瓜达拉马山脚飞到杜罗河平原：曼萨纳雷斯的门多萨家族城堡、埃尔帕乌拉尔加尔都西会修道院、塞哥维亚城堡，以及佩德拉萨、奎利亚尔、科卡和拉莫塔的城堡。"
+  },
+  "hi": {
+   "title": "कास्तीया के क़िले",
+   "summary": "ग्वादार्रामा पहाड़ों की तलहटी से दुएरो के मैदानों तक: मान्सानारेस में मेंदोसा परिवार का क़िला, एल पाउलार का मठ, सेगोविया का अलकाज़ार, और पेद्रासा, कुएयार, कोका और ला मोता के क़िले।"
+  },
+  "ar": {
+   "title": "قلاع قشتالة",
+   "summary": "من سفوح جبال غوادارّاما إلى سهول نهر دويرو: قلعة آل مندوثا في مانثاناريس، ودير إل باولار الكارثوسي، وقصر شقوبية، وقلاع بدراثا وكوييار وكوكا ولا موتا."
+  }
+ },
+ "start": {
+  "lat": 40.6823,
+  "lon": -3.8548,
+  "alt": 500,
+  "heading": 353
+ },
+ "stops": [
+  {
+   "qid": "Q1013093",
+   "lat": 40.72716,
+   "lon": -3.86203,
+   "type": "landmark",
+   "note": {
+    "en": "Built in the 15th century as a palace-fortress for the powerful Mendoza family, with work by Juan Guas; an older Romanesque-Mudéjar church was swallowed up inside it.",
+    "es": "Se levantó en el siglo XV como palacio-fortaleza de los poderosos Mendoza, con trazas de Juan Guas; una iglesia románico-mudéjar anterior quedó encerrada dentro de sus muros.",
+    "fr": "Élevé au XVe siècle comme palais-forteresse de la puissante famille Mendoza, sur des plans de Juan Guas ; une église roman-mudéjar plus ancienne fut englobée dans ses murs.",
+    "pt": "Ergueu-se no século XV como palácio-fortaleza da poderosa família Mendoza, com traços de Juan Guas; uma igreja românico-mudéjar anterior ficou encerrada dentro das suas muralhas.",
+    "it": "Fu costruito nel XV secolo come palazzo-fortezza della potente famiglia Mendoza, con disegni di Juan Guas; una chiesa romanico-mudéjar più antica rimase inglobata nelle sue mura.",
+    "de": "Im 15. Jahrhundert als Palastburg der mächtigen Familie Mendoza errichtet, mit Entwürfen von Juan Guas; eine ältere romanisch-mudéjare Kirche wurde in seine Mauern eingeschlossen.",
+    "ru": "Построен в XV веке как дворец-крепость могущественного рода Мендоса по замыслу Хуана Гуаса; более старая романско-мудехарская церковь оказалась внутри его стен.",
+    "zh": "这座城堡建于15世纪，是显赫的门多萨家族的宫殿式要塞，由胡安·瓜斯参与设计；一座更古老的罗马式穆德哈尔风格教堂被包进了城墙之内。",
+    "hi": "15वीं सदी में शक्तिशाली मेंदोसा परिवार के महल-क़िले के रूप में ख़ुआन ग्वास की रूपरेखा पर बना; एक पुराना रोमनस्क-मुदेख़ार गिरजाघर इसकी दीवारों के भीतर समा गया।",
+    "ar": "شُيّد في القرن الخامس عشر قصرًا حصينًا لأسرة مندوثا القوية بتصاميم خوان غواس؛ وانطوت داخل أسواره كنيسة رومانسكية مدجّنة أقدم منه."
+   }
+  },
+  {
+   "qid": "Q1752772",
+   "lat": 40.88863,
+   "lon": -3.88791,
+   "type": "landmark",
+   "note": {
+    "en": "Begun in 1390 on the orders of Enrique II, it was the first Carthusian monastery in Castile; Benedictine monks have lived here since 1954.",
+    "es": "Se empezó en 1390 por orden de Enrique II y fue la primera cartuja de Castilla; desde 1954 viven aquí monjes benedictinos.",
+    "fr": "Commencé en 1390 sur ordre d’Henri II, ce fut la première chartreuse de Castille ; des moines bénédictins y vivent depuis 1954.",
+    "pt": "Começado em 1390 por ordem de Henrique II, foi a primeira cartuxa de Castela; desde 1954 vivem aqui monges beneditinos.",
+    "it": "Iniziato nel 1390 per ordine di Enrico II, fu la prima certosa di Castiglia; dal 1954 vi vivono monaci benedettini.",
+    "de": "1390 auf Befehl Heinrichs II. begonnen, war es die erste Kartause Kastiliens; seit 1954 leben hier Benediktinermönche.",
+    "ru": "Начатый в 1390 году по приказу Энрике II, это был первый картезианский монастырь в Кастилии; с 1954 года здесь живут монахи-бенедиктинцы.",
+    "zh": "修道院于1390年奉恩里克二世之命动工，是卡斯蒂利亚第一座加尔都西会修道院；1954年起由本笃会修士居住。",
+    "hi": "1390 में एनरीके द्वितीय के आदेश से शुरू हुआ यह कास्तीया का पहला कार्थूसियन मठ था; 1954 से यहाँ बेनेडिक्टाइन भिक्षु रहते हैं।",
+    "ar": "بدأ بناؤه عام 1390 بأمر من إنريكي الثاني، وكان أول دير كارثوسي في قشتالة؛ ويقيم فيه رهبان بندكتيون منذ 1954."
+   }
+  },
+  {
+   "qid": "Q557337",
+   "lat": 40.95251,
+   "lon": -4.13253,
+   "type": "landmark",
+   "note": {
+    "en": "On its rock over the Eresma valley it has been a Roman fort, a royal palace, a treasury, a state prison and an artillery college; 31 kings have walked its rooms.",
+    "es": "Sobre su roca, encima del valle del Eresma, ha sido castro romano, palacio real, custodio del tesoro, prisión de Estado y colegio de artillería; 31 reyes han pisado sus salas.",
+    "fr": "Sur son rocher au-dessus de la vallée de l’Eresma, il a été fort romain, palais royal, trésor, prison d’État et école d’artillerie ; 31 rois ont parcouru ses salles.",
+    "pt": "Sobre a sua rocha, acima do vale do Eresma, foi forte romano, palácio real, tesouro, prisão de Estado e colégio de artilharia; 31 reis percorreram as suas salas.",
+    "it": "Sulla sua rupe sopra la valle dell’Eresma è stato forte romano, palazzo reale, tesoreria, prigione di Stato e collegio di artiglieria; 31 re ne hanno percorso le sale.",
+    "de": "Auf seinem Felsen über dem Eresma-Tal war er römisches Kastell, Königspalast, Schatzkammer, Staatsgefängnis und Artillerieschule; 31 Könige gingen durch seine Säle.",
+    "ru": "На своей скале над долиной Эресмы он был римским укреплением, королевским дворцом, казной, государственной тюрьмой и артиллерийским училищем; по его залам ходил 31 король.",
+    "zh": "它矗立在埃雷斯马河谷上方的岩石上，先后当过罗马要塞、王宫、王室金库、国家监狱和炮兵学院；共有31位国王曾在这里居住或来访。",
+    "hi": "एरेस्मा घाटी के ऊपर अपनी चट्टान पर यह रोमन क़िला, शाही महल, ख़ज़ाना, राजकीय जेल और तोपख़ाना विद्यालय रह चुका है; इसके कमरों में 31 राजा रह चुके या आ चुके हैं।",
+    "ar": "على صخرته فوق وادي إريسما كان حصنًا رومانيًا وقصرًا ملكيًا وخزانةً وسجنًا للدولة وكلية للمدفعية؛ وقد مشى في قاعاته 31 ملكًا."
+   }
+  },
+  {
+   "qid": "Q1013497",
+   "lat": 41.1327,
+   "lon": -3.81437,
+   "type": "landmark",
+   "note": {
+    "en": "Pedraza castle stands at the end of the walled village; the two young sons of the French king Francis I were held hostage in it from 1528 to 1530.",
+    "es": "El castillo de Pedraza cierra el extremo de la villa amurallada; en él estuvieron retenidos como rehenes de 1528 a 1530 los dos hijos pequeños del rey Francisco I de Francia.",
+    "fr": "Le château de Pedraza ferme l’extrémité du village fortifié ; les deux jeunes fils du roi François Ier y furent retenus en otages de 1528 à 1530.",
+    "pt": "O castelo de Pedraza fecha o extremo da vila amuralhada; nele estiveram retidos como reféns, de 1528 a 1530, os dois filhos pequenos do rei Francisco I de França.",
+    "it": "Il castello di Pedraza chiude l’estremità del borgo murato; vi furono tenuti in ostaggio dal 1528 al 1530 i due figli piccoli del re Francesco I di Francia.",
+    "de": "Die Burg von Pedraza schließt das ummauerte Dorf ab; die beiden kleinen Söhne des französischen Königs Franz I. wurden hier von 1528 bis 1530 als Geiseln festgehalten.",
+    "ru": "Замок Педрасы замыкает конец обнесённой стеной деревни; с 1528 по 1530 год здесь держали в заложниках двух маленьких сыновей французского короля Франциска I.",
+    "zh": "佩德拉萨城堡位于这座城墙小镇的尽头；1528至1530年，法国国王弗朗索瓦一世的两个年幼的儿子曾作为人质被关在这里。",
+    "hi": "पेद्रासा का क़िला चारदीवारी वाले इस गाँव के छोर पर खड़ा है; 1528 से 1530 तक फ़्रांस के राजा फ़्रांस्वा प्रथम के दो छोटे बेटे यहाँ बंधक बनाकर रखे गए थे।",
+    "ar": "تقف قلعة بدراثا في طرف القرية المسوّرة؛ وفيها احتُجز رهينتين من 1528 إلى 1530 ابنا ملك فرنسا فرانسوا الأول الصغيران."
+   }
+  },
+  {
+   "qid": "Q927265",
+   "lat": 41.40084,
+   "lon": -4.3201,
+   "type": "landmark",
+   "note": {
+    "en": "A castle turned into a palace by the Dukes of Alburquerque, built from the 13th to the 18th century; Queen Leonor died here, and Wellington quartered his troops in it.",
+    "es": "Castillo convertido en palacio por los duques de Alburquerque, con obras del siglo XIII al XVIII; aquí murió la reina Leonor y en él acuarteló sus tropas el duque de Wellington.",
+    "fr": "Château transformé en palais par les ducs d’Alburquerque, bâti du XIIIe au XVIIIe siècle ; la reine Éléonore y mourut, et Wellington y cantonna ses troupes.",
+    "pt": "Castelo transformado em palácio pelos duques de Alburquerque, com obras do século XIII ao XVIII; aqui morreu a rainha Leonor e nele aquartelou as suas tropas o duque de Wellington.",
+    "it": "Castello trasformato in palazzo dai duchi di Alburquerque, con lavori dal XIII al XVIII secolo; qui morì la regina Eleonora e vi acquartierò le sue truppe il duca di Wellington.",
+    "de": "Eine von den Herzögen von Alburquerque zum Palast umgebaute Burg, errichtet vom 13. bis zum 18. Jahrhundert; Königin Leonor starb hier, und Wellington quartierte seine Truppen darin ein.",
+    "ru": "Замок, превращённый герцогами Альбуркерке во дворец, строился с XIII по XVIII век; здесь умерла королева Леонор, а герцог Веллингтон расквартировал в нём свои войска.",
+    "zh": "这座城堡由阿尔武凯尔克公爵改建为宫殿，从13世纪一直建到18世纪；莱昂诺尔王后在这里去世，威灵顿公爵也曾在此驻扎军队。",
+    "hi": "आल्बुर्केर्के के ड्यूकों ने इस क़िले को महल बना दिया, जिसका निर्माण 13वीं से 18वीं सदी तक चला; रानी लेओनोर की मृत्यु यहीं हुई और वेलिंगटन ने यहाँ अपनी सेना ठहराई।",
+    "ar": "قلعة حوّلها دوقات ألبوركيركي إلى قصر، وامتد بناؤها من القرن الثالث عشر إلى الثامن عشر؛ وفيها توفيت الملكة ليونور، وأنزل فيها دوق ولينغتون جنوده."
+   }
+  },
+  {
+   "qid": "Q11845",
+   "lat": 41.21514,
+   "lon": -4.52548,
+   "type": "landmark",
+   "note": {
+    "en": "A masterpiece of Gothic-Mudéjar brick from the 15th century: brick is both its stone and its decoration; unlike most castles, it does not sit on a hill but behind a deep moat.",
+    "es": "Obra maestra del gótico-mudéjar del siglo XV, el ladrillo es a la vez su material y su adorno; a diferencia de casi todos los castillos, no está sobre un cerro sino tras un foso profundo.",
+    "fr": "Chef-d’œuvre gothique-mudéjar du XVe siècle, la brique y est à la fois matériau et décor ; contrairement à la plupart des châteaux, il ne domine pas une colline mais s’abrite derrière un fossé profond.",
+    "pt": "Obra-prima do gótico-mudéjar do século XV, o tijolo é ao mesmo tempo o seu material e o seu adorno; ao contrário de quase todos os castelos, não está num cerro mas atrás de um fosso profundo.",
+    "it": "Capolavoro del gotico-mudéjar del XV secolo, il mattone è insieme materiale e decorazione; a differenza di quasi tutti i castelli, non sta su un colle ma dietro un fossato profondo.",
+    "de": "Ein Meisterwerk der gotisch-mudéjaren Backsteinkunst des 15. Jahrhunderts: Der Ziegel ist Baustoff und Schmuck zugleich; anders als die meisten Burgen steht sie nicht auf einem Hügel, sondern hinter einem tiefen Graben.",
+    "ru": "Шедевр готико-мудехарского стиля XV века: кирпич здесь и строительный материал, и украшение; в отличие от большинства замков, он стоит не на холме, а за глубоким рвом.",
+    "zh": "这是15世纪哥特-穆德哈尔风格的杰作，砖既是建材也是装饰；与大多数城堡不同，它不建在山丘上，而是靠一道又宽又深的壕沟防守。",
+    "hi": "15वीं सदी की गॉथिक-मुदेख़ार शैली की यह उत्कृष्ट कृति है, जिसमें ईंट ही निर्माण सामग्री भी है और सजावट भी; ज़्यादातर क़िलों के विपरीत यह पहाड़ी पर नहीं, बल्कि एक गहरी खाई के पीछे खड़ा है।",
+    "ar": "تحفة من الطراز القوطي المدجّن من القرن الخامس عشر، الطوب فيها مادة البناء والزخرفة معًا؛ وخلافًا لمعظم القلاع، لا تقوم على تلّ بل خلف خندق عميق."
+   }
+  },
+  {
+   "qid": "Q2969574",
+   "lat": 41.30901,
+   "lon": -4.90854,
+   "type": "landmark",
+   "note": {
+    "en": "Built of the reddish brick of the region on a mound that rules the town of Medina del Campo; Cesare Borgia was imprisoned here and escaped in 1506.",
+    "es": "Levantado con el ladrillo rojizo de la comarca sobre una mota que domina Medina del Campo; aquí estuvo preso César Borgia, que se escapó en 1506.",
+    "fr": "Bâti de la brique rougeâtre du pays sur une butte qui domine Medina del Campo ; César Borgia y fut emprisonné et s’en évada en 1506.",
+    "pt": "Erguido com o tijolo avermelhado da região sobre um outeiro que domina Medina del Campo; aqui esteve preso César Bórgia, que fugiu em 1506.",
+    "it": "Costruito con il mattone rossiccio della zona su un’altura che domina Medina del Campo; qui fu imprigionato Cesare Borgia, che evase nel 1506.",
+    "de": "Aus dem rötlichen Backstein der Gegend auf einem Hügel erbaut, der Medina del Campo beherrscht; Cesare Borgia saß hier gefangen und floh 1506.",
+    "ru": "Построен из местного красноватого кирпича на холме, господствующем над Медина-дель-Кампо; здесь сидел в заточении Чезаре Борджиа, бежавший в 1506 году.",
+    "zh": "城堡用当地的红砖建在俯瞰梅迪纳德尔坎波的土丘上；切萨雷·波吉亚曾被囚禁于此，并在1506年越狱逃走。",
+    "hi": "इलाक़े की लाल ईंटों से मेदीना देल काम्पो पर नज़र रखने वाले टीले पर बना; चेज़ारे बोर्जिया यहाँ क़ैद था और 1506 में भाग निकला।",
+    "ar": "بُني بالطوب المحمرّ في المنطقة فوق رابية تشرف على مدينة مدينا ديل كامبو؛ وسُجن فيه تشيزري بورجيا، ثم فرّ منه عام 1506."
+   }
+  }
+ ]
+}
