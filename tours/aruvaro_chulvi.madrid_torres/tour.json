@@ -1,0 +1,206 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "madrid_torres",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "cities",
+  "art"
+ ],
+ "era": "c20",
+ "i18n": {
+  "en": {
+   "title": "Madrid goes up: its skyscrapers",
+   "summary": "A century of Madrid skyscrapers: from the Telefónica building of 1929, one of the first in Europe, to the towers of Plaza de España, the slanting Gate of Europe, the Four Towers of the Castellana and Torrespaña, the city's telecom tower."
+  },
+  "es": {
+   "title": "Madrid en vertical: sus rascacielos",
+   "summary": "Un siglo de rascacielos madrileños: del Edificio Telefónica de 1929, uno de los primeros de Europa, a las torres de la plaza de España, las torres inclinadas de la Puerta de Europa, las Cuatro Torres de la Castellana y Torrespaña, el Pirulí."
+  },
+  "fr": {
+   "title": "Madrid à la verticale : ses gratte-ciel",
+   "summary": "Un siècle de gratte-ciel madrilènes : de l’immeuble Telefónica de 1929, l’un des premiers d’Europe, aux tours de la Plaza de España, aux tours penchées de la Porte de l’Europe, aux Quatre Tours de la Castellana et à Torrespaña."
+  },
+  "pt": {
+   "title": "Madrid na vertical: os seus arranha-céus",
+   "summary": "Um século de arranha-céus madrilenos: do Edifício Telefónica de 1929, um dos primeiros da Europa, às torres da Praça de Espanha, às torres inclinadas da Porta da Europa, às Quatro Torres da Castellana e à Torrespaña."
+  },
+  "it": {
+   "title": "Madrid in verticale: i suoi grattacieli",
+   "summary": "Un secolo di grattacieli madrileni: dall’edificio Telefónica del 1929, uno dei primi d’Europa, alle torri di Plaza de España, alle torri inclinate della Porta d’Europa, alle Quattro Torri della Castellana e a Torrespaña."
+  },
+  "de": {
+   "title": "Madrid in der Vertikalen: seine Hochhäuser",
+   "summary": "Ein Jahrhundert Madrider Hochhäuser: vom Telefónica-Gebäude von 1929, einem der ersten Europas, über die Türme an der Plaza de España und die schrägen Türme des Europator bis zu den Cuatro Torres an der Castellana und Torrespaña."
+  },
+  "ru": {
+   "title": "Мадрид ввысь: его небоскрёбы",
+   "summary": "Век мадридских небоскрёбов: от здания Telefónica 1929 года, одного из первых в Европе, к башням площади Испании, наклонным башням Ворот Европы, Четырём башням на Кастельяне и телебашне Торреспанья."
+  },
+  "zh": {
+   "title": "向上的马德里：摩天大楼",
+   "summary": "马德里摩天大楼的一个世纪：从1929年的西班牙电信大楼（欧洲最早的摩天大楼之一），到西班牙广场的高楼、倾斜的欧洲之门双塔、卡斯特利亚纳大街的四塔商务区，以及电视塔托雷斯帕尼亚。"
+  },
+  "hi": {
+   "title": "ऊँचा होता मैड्रिड: उसकी गगनचुंबी इमारतें",
+   "summary": "मैड्रिड की गगनचुंबी इमारतों की एक सदी: 1929 की टेलीफ़ोनिका इमारत से, जो यूरोप की पहली गगनचुंबी इमारतों में थी, प्लासा दे एस्पान्या की मीनारों, यूरोप द्वार की झुकी मीनारों, कास्तेयाना की चार मीनारों और तोरेस्पान्या तक।"
+  },
+  "ar": {
+   "title": "مدريد نحو السماء: ناطحات سحابها",
+   "summary": "قرن من ناطحات السحاب في مدريد: من مبنى تيليفونيكا عام 1929، وهو من أوائل ناطحات السحاب في أوروبا، إلى أبراج ساحة إسبانيا، فبرجي بوابة أوروبا المائلين، فالأبراج الأربعة في شارع كاستيانا، وصولًا إلى برج الاتصالات توريسبانيا."
+  }
+ },
+ "start": {
+  "lat": 40.399,
+  "lon": -3.65,
+  "alt": 500,
+  "heading": 298
+ },
+ "stops": [
+  {
+   "qid": "Q2092717",
+   "lat": 40.4204,
+   "lon": -3.70192,
+   "type": "landmark",
+   "note": {
+    "en": "Finished in 1929, it was one of the first skyscrapers in Europe and the tallest building in Madrid until 1953; besides offices, it housed the city's automatic telephone exchange.",
+    "es": "Terminado en 1929, fue uno de los primeros rascacielos de Europa y el edificio más alto de Madrid hasta 1953; además de oficinas, guardaba la central de teléfonos automáticos de la ciudad.",
+    "fr": "Achevé en 1929, ce fut l’un des premiers gratte-ciel d’Europe et le plus haut bâtiment de Madrid jusqu’en 1953 ; outre des bureaux, il abritait le central téléphonique automatique de la ville.",
+    "pt": "Terminado em 1929, foi um dos primeiros arranha-céus da Europa e o edifício mais alto de Madrid até 1953; além de escritórios, albergava a central telefónica automática da cidade.",
+    "it": "Terminato nel 1929, fu uno dei primi grattacieli d’Europa e l’edificio più alto di Madrid fino al 1953; oltre agli uffici, ospitava la centrale telefonica automatica della città.",
+    "de": "1929 fertiggestellt, war es eines der ersten Hochhäuser Europas und bis 1953 das höchste Gebäude Madrids; neben Büros beherbergte es die automatische Telefonzentrale der Stadt.",
+    "ru": "Достроенное в 1929 году, оно стало одним из первых небоскрёбов Европы и до 1953 года было самым высоким зданием Мадрида; кроме контор, здесь размещалась автоматическая телефонная станция города.",
+    "zh": "这座大楼于1929年建成，是欧洲最早的摩天大楼之一，直到1953年都是马德里最高的建筑；楼里除了办公室，还有全城的自动电话交换中心。",
+    "hi": "1929 में बनकर तैयार यह इमारत यूरोप की पहली गगनचुंबी इमारतों में थी और 1953 तक मैड्रिड की सबसे ऊँची इमारत रही; दफ़्तरों के साथ इसमें शहर का स्वचालित टेलीफ़ोन केंद्र भी था।",
+    "ar": "اكتمل بناؤه عام 1929، فكان من أوائل ناطحات السحاب في أوروبا وأعلى مبنى في مدريد حتى 1953؛ وإلى جانب المكاتب ضمّ مقسم الهاتف الآلي للمدينة."
+   }
+  },
+  {
+   "qid": "Q649426",
+   "lat": 40.42412,
+   "lon": -3.71095,
+   "type": "landmark",
+   "note": {
+    "en": "At 117 metres it was the tallest building in Spain when it opened in 1953; one day in 1955 it held more than 4,500 people, and since 2019 it has been a hotel.",
+    "es": "Con 117 metros fue el edificio más alto de España al inaugurarse en 1953; un día de 1955 llegó a acoger a más de 4500 personas, y desde 2019 es un hotel.",
+    "fr": "Avec ses 117 mètres, c’était le plus haut bâtiment d’Espagne à son inauguration en 1953 ; un jour de 1955, il accueillit plus de 4 500 personnes, et c’est un hôtel depuis 2019.",
+    "pt": "Com 117 metros, era o edifício mais alto de Espanha quando abriu em 1953; num dia de 1955 chegou a receber mais de 4500 pessoas, e desde 2019 é um hotel.",
+    "it": "Con 117 metri era l’edificio più alto di Spagna quando aprì nel 1953; un giorno del 1955 arrivò ad accogliere più di 4500 persone, e dal 2019 è un hotel.",
+    "de": "Mit 117 Metern war es bei seiner Eröffnung 1953 das höchste Gebäude Spaniens; an einem Tag im Jahr 1955 hielten sich über 4500 Menschen darin auf, und seit 2019 ist es ein Hotel.",
+    "ru": "При открытии в 1953 году это 117-метровое здание было самым высоким в Испании; однажды в 1955 году в нём находились больше 4500 человек, а с 2019 года здесь гостиница.",
+    "zh": "这座117米高的大楼在1953年落成时是西班牙最高的建筑；1955年的某一天，楼里曾容纳了4500多人，自2019年起它成了一家酒店。",
+    "hi": "117 मीटर ऊँची यह इमारत 1953 में खुलने पर स्पेन की सबसे ऊँची इमारत थी; 1955 के एक दिन इसमें 4,500 से ज़्यादा लोग थे, और 2019 से यह एक होटल है।",
+    "ar": "كان بارتفاعه البالغ 117 مترًا أعلى مبنى في إسبانيا عند افتتاحه عام 1953؛ وفي أحد أيام 1955 استقبل أكثر من 4500 شخص، وهو فندق منذ 2019."
+   }
+  },
+  {
+   "qid": "Q1063195",
+   "lat": 40.42447,
+   "lon": -3.71238,
+   "type": "landmark",
+   "note": {
+    "en": "Finished in 1957, for a few years it was the tallest concrete building in the world, and it stayed the tallest structure in Spain until Torrespaña rose in 1982.",
+    "es": "Terminada en 1957, fue durante unos años el edificio de hormigón más alto del mundo, y siguió siendo la construcción más alta de España hasta que se levantó Torrespaña en 1982.",
+    "fr": "Achevée en 1957, elle fut pendant quelques années le plus haut bâtiment en béton du monde, et resta la construction la plus haute d’Espagne jusqu’à l’érection de Torrespaña en 1982.",
+    "pt": "Terminada em 1957, foi durante alguns anos o edifício de betão mais alto do mundo, e continuou a ser a construção mais alta de Espanha até se erguer a Torrespaña, em 1982.",
+    "it": "Terminata nel 1957, fu per alcuni anni l’edificio in cemento armato più alto del mondo, e rimase la costruzione più alta di Spagna fino all’arrivo di Torrespaña nel 1982.",
+    "de": "1957 fertiggestellt, war sie einige Jahre lang das höchste Betongebäude der Welt und blieb das höchste Bauwerk Spaniens, bis 1982 Torrespaña entstand.",
+    "ru": "Достроенная в 1957 году, она несколько лет была самым высоким бетонным зданием в мире и оставалась самым высоким сооружением Испании, пока в 1982 году не выросла Торреспанья.",
+    "zh": "这座大楼于1957年完工，曾在几年间是世界上最高的混凝土建筑，并一直是西班牙最高的建筑物，直到1982年托雷斯帕尼亚电视塔建成。",
+    "hi": "1957 में पूरी हुई यह मीनार कुछ वर्षों तक दुनिया की सबसे ऊँची कंक्रीट इमारत रही, और 1982 में तोरेस्पान्या बनने तक स्पेन की सबसे ऊँची संरचना बनी रही।",
+    "ar": "اكتمل البرج عام 1957، فكان لبضع سنوات أعلى مبنى خرساني في العالم، وظل أعلى منشأة في إسبانيا حتى ارتفع برج توريسبانيا عام 1982."
+   }
+  },
+  {
+   "qid": "Q2919969",
+   "lat": 40.4258,
+   "lon": -3.69116,
+   "type": "landmark",
+   "note": {
+    "en": "They were built from the top down: first two great pillars and the platform on top, and then the floors of each tower were hung from it on steel cables.",
+    "es": "Se construyeron de arriba abajo: primero dos grandes pilares y la plataforma de arriba, y después se colgaron de ella con cables de acero las plantas de cada torre.",
+    "fr": "Elles furent construites de haut en bas : d’abord deux grands piliers et la plateforme du sommet, puis les étages de chaque tour y furent suspendus par des câbles d’acier.",
+    "pt": "Foram construídas de cima para baixo: primeiro dois grandes pilares e a plataforma do topo, e depois os andares de cada torre foram pendurados nela com cabos de aço.",
+    "it": "Furono costruite dall’alto verso il basso: prima due grandi pilastri e la piattaforma in cima, poi i piani di ogni torre vi furono appesi con cavi d’acciaio.",
+    "de": "Sie wurden von oben nach unten gebaut: zuerst zwei große Pfeiler und die Plattform obenauf, dann hängte man die Geschosse jedes Turms an Stahlseilen darunter.",
+    "ru": "Их строили сверху вниз: сначала две огромные опоры и платформу наверху, а затем к ней на стальных тросах подвесили этажи каждой башни.",
+    "zh": "这两座塔是从上往下建的：先建两根巨大的立柱和顶部平台，再用钢缆把每座塔的楼层一层层吊挂在平台下面。",
+    "hi": "ये मीनारें ऊपर से नीचे की ओर बनीं: पहले दो विशाल खंभे और सबसे ऊपर का मंच, फिर हर मीनार की मंज़िलें इस्पात के तारों से उसी मंच से लटकाई गईं।",
+    "ar": "بُنيت من الأعلى إلى الأسفل: أولًا عمودان ضخمان والمنصة في القمة، ثم عُلّقت منها طوابق كل برج بكابلات فولاذية."
+   }
+  },
+  {
+   "qid": "Q1364394",
+   "lat": 40.45029,
+   "lon": -3.69302,
+   "type": "landmark",
+   "note": {
+    "en": "It was designed by Minoru Yamasaki, the architect of New York's Twin Towers, hence the likeness; at 157 metres it was the tallest building in Spain from 1989.",
+    "es": "La proyectó Minoru Yamasaki, el arquitecto de las Torres Gemelas de Nueva York, y por eso se parecen; con 157 metros fue el edificio más alto de España desde 1989.",
+    "fr": "Elle fut conçue par Minoru Yamasaki, l’architecte des tours jumelles de New York, d’où la ressemblance ; avec 157 mètres, ce fut le plus haut bâtiment d’Espagne à partir de 1989.",
+    "pt": "Foi projetada por Minoru Yamasaki, o arquiteto das Torres Gémeas de Nova Iorque, daí a semelhança; com 157 metros, foi o edifício mais alto de Espanha a partir de 1989.",
+    "it": "La progettò Minoru Yamasaki, l’architetto delle Torri Gemelle di New York, da cui la somiglianza; con 157 metri fu l’edificio più alto di Spagna dal 1989.",
+    "de": "Entworfen hat ihn Minoru Yamasaki, der Architekt der Twin Towers in New York, daher die Ähnlichkeit; mit 157 Metern war er ab 1989 das höchste Gebäude Spaniens.",
+    "ru": "Её спроектировал Минору Ямасаки, архитектор нью-йоркских башен-близнецов, отсюда и сходство; со своими 157 метрами с 1989 года она была самым высоким зданием Испании.",
+    "zh": "它由纽约世贸双子塔的建筑师山崎实设计，所以两者很像；这座157米高的大楼自1989年起成为西班牙最高的建筑。",
+    "hi": "इसे न्यूयॉर्क के जुड़वाँ टावरों के वास्तुकार मिनोरू यामासाकी ने बनाया था, इसीलिए दोनों मिलते-जुलते हैं; 157 मीटर के साथ यह 1989 से स्पेन की सबसे ऊँची इमारत रही।",
+    "ar": "صمّمه مينورو ياماساكي، مهندس البرجين التوأمين في نيويورك، ولذلك يشبههما؛ وبارتفاع 157 مترًا كان أعلى مبنى في إسبانيا ابتداءً من 1989."
+   }
+  },
+  {
+   "qid": "Q1141262",
+   "lat": 40.46686,
+   "lon": -3.68911,
+   "type": "landmark",
+   "note": {
+    "en": "The two towers of the Gate of Europe lean 14.3 degrees towards each other over the Castellana: they were the first slanting skyscrapers in the world.",
+    "es": "Las dos torres de la Puerta de Europa se inclinan 14,3 grados la una hacia la otra sobre la Castellana: fueron los primeros rascacielos inclinados del mundo.",
+    "fr": "Les deux tours de la Porte de l’Europe penchent de 14,3 degrés l’une vers l’autre au-dessus de la Castellana : ce furent les premiers gratte-ciel inclinés du monde.",
+    "pt": "As duas torres da Porta da Europa inclinam-se 14,3 graus uma para a outra sobre a Castellana: foram os primeiros arranha-céus inclinados do mundo.",
+    "it": "Le due torri della Porta d’Europa si inclinano di 14,3 gradi l’una verso l’altra sopra la Castellana: furono i primi grattacieli inclinati del mondo.",
+    "de": "Die beiden Türme des Europators neigen sich über der Castellana um 14,3 Grad einander zu: Sie waren die ersten schrägen Hochhäuser der Welt.",
+    "ru": "Две башни Ворот Европы наклонены друг к другу на 14,3 градуса над проспектом Кастельяна: это были первые в мире наклонные небоскрёбы.",
+    "zh": "欧洲之门的两座塔楼在卡斯特利亚纳大街上方相向倾斜14.3度，是世界上最早的倾斜摩天大楼。",
+    "hi": "यूरोप द्वार की दोनों मीनारें कास्तेयाना के ऊपर एक-दूसरे की ओर 14.3 डिग्री झुकी हैं: ये दुनिया की पहली झुकी हुई गगनचुंबी इमारतें थीं।",
+    "ar": "يميل برجا بوابة أوروبا أحدهما نحو الآخر بزاوية 14.3 درجة فوق شارع كاستيانا: وكانا أول ناطحتي سحاب مائلتين في العالم."
+   }
+  },
+  {
+   "qid": "Q953610",
+   "lat": 40.47821,
+   "lon": -3.68751,
+   "type": "landmark",
+   "note": {
+    "en": "At 249 metres the Crystal Tower is the tallest building in Spain; at the top its glass walls change angle like a cut crystal, and the other towers of the business district stand beside it.",
+    "es": "Con 249 metros, la Torre de Cristal es el edificio más alto de España; arriba sus paredes de vidrio cambian de plano como un cristal tallado, y a su lado se alzan las demás torres del distrito.",
+    "fr": "Avec 249 mètres, la Tour de Cristal est le plus haut bâtiment d’Espagne ; au sommet, ses parois de verre changent d’angle comme un cristal taillé, et les autres tours du quartier d’affaires se dressent à côté.",
+    "pt": "Com 249 metros, a Torre de Cristal é o edifício mais alto de Espanha; no topo, as suas paredes de vidro mudam de plano como um cristal lapidado, e ao lado erguem-se as outras torres do bairro de negócios.",
+    "it": "Con 249 metri la Torre de Cristal è l’edificio più alto di Spagna; in cima le sue pareti di vetro cambiano inclinazione come un cristallo tagliato, e accanto si alzano le altre torri del quartiere degli affari.",
+    "de": "Mit 249 Metern ist der Torre de Cristal das höchste Gebäude Spaniens; oben knicken seine Glaswände wie bei einem geschliffenen Kristall, und daneben stehen die übrigen Türme des Geschäftsviertels.",
+    "ru": "249-метровая Хрустальная башня — самое высокое здание Испании; наверху её стеклянные стены меняют наклон, как грани огранённого кристалла, а рядом стоят другие башни делового квартала.",
+    "zh": "249米高的水晶塔是西班牙最高的建筑；塔顶的玻璃幕墙像切割过的水晶一样转折，商务区的其他高楼就矗立在它旁边。",
+    "hi": "249 मीटर ऊँचा क्रिस्टल टावर स्पेन की सबसे ऊँची इमारत है; ऊपर इसकी काँच की दीवारें तराशे हुए क्रिस्टल की तरह कोण बदलती हैं, और पास ही व्यापारिक क्षेत्र की बाक़ी मीनारें खड़ी हैं।",
+    "ar": "برج الكريستال بارتفاع 249 مترًا هو أعلى مبنى في إسبانيا؛ في أعلاه تتبدّل زوايا جدرانه الزجاجية كبلّورة مصقولة، وإلى جانبه تقف بقية أبراج حي الأعمال."
+   }
+  },
+  {
+   "qid": "Q989733",
+   "lat": 40.42052,
+   "lon": -3.6642,
+   "type": "landmark",
+   "note": {
+    "en": "Madrid calls it El Pirulí, the lollipop; it was raised in just thirteen months for the 1982 Football World Cup, is 220 metres tall and its stairs have 1,208 steps.",
+    "es": "Los madrileños la llaman el Pirulí; se levantó en solo trece meses para el Mundial de fútbol de 1982, mide 220 metros y su escalera tiene 1208 peldaños.",
+    "fr": "Les Madrilènes l’appellent el Pirulí, la sucette ; elle fut élevée en treize mois seulement pour la Coupe du monde de football de 1982, mesure 220 mètres et son escalier compte 1 208 marches.",
+    "pt": "Os madrilenos chamam-lhe el Pirulí, o chupa-chupa; foi erguida em apenas treze meses para o Mundial de futebol de 1982, mede 220 metros e a sua escada tem 1208 degraus.",
+    "it": "I madrileni la chiamano el Pirulí, il lecca-lecca; fu innalzata in soli tredici mesi per i Mondiali di calcio del 1982, è alta 220 metri e la sua scala ha 1208 gradini.",
+    "de": "Die Madrilenen nennen ihn el Pirulí, den Lutscher; er wurde in nur dreizehn Monaten für die Fußball-WM 1982 errichtet, ist 220 Meter hoch, und seine Treppe hat 1208 Stufen.",
+    "ru": "Мадридцы зовут её «Пирули» — леденец на палочке; её возвели всего за тринадцать месяцев к чемпионату мира по футболу 1982 года, высота башни 220 метров, а на её лестнице 1208 ступеней.",
+    "zh": "马德里人管它叫「棒棒糖」；这座塔只用十三个月就为1982年世界杯足球赛建成，高220米，塔内楼梯有1208级台阶。",
+    "hi": "मैड्रिड के लोग इसे 'पिरूली' यानी लॉलीपॉप कहते हैं; 1982 के फ़ुटबॉल विश्व कप के लिए यह सिर्फ़ तेरह महीनों में बनी, 220 मीटर ऊँची है और इसकी सीढ़ियों में 1,208 पायदान हैं।",
+    "ar": "يسمّيها أهل مدريد «البيرولي» أي المصّاصة؛ شُيّدت في ثلاثة عشر شهرًا فقط لكأس العالم لكرة القدم 1982، ويبلغ ارتفاعها 220 مترًا، وفي درجها 1208 درجات."
+   }
+  }
+ ]
+}

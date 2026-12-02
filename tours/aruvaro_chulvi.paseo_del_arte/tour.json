@@ -1,0 +1,206 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "paseo_del_arte",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "art",
+  "cities"
+ ],
+ "era": "c19",
+ "i18n": {
+  "en": {
+   "title": "Madrid's Paseo del Arte and Recoletos",
+   "summary": "Along the great boulevard of Madrid, from the iron and glass station of Atocha to the Prado, a pavilion in the Retiro, the Parliament, the Bank of Spain, the Cibeles fountain, the Alcalá Gate and the National Library."
+  },
+  "es": {
+   "title": "Paseo del Arte y Recoletos",
+   "summary": "Por el gran salón de Madrid, de la estación de hierro y cristal de Atocha al Museo del Prado, un palacio del Retiro, el Congreso, el Banco de España, la Cibeles, la Puerta de Alcalá y la Biblioteca Nacional."
+  },
+  "fr": {
+   "title": "Le Paseo del Arte et Recoletos à Madrid",
+   "summary": "Le long du grand boulevard de Madrid, de la gare de fer et de verre d’Atocha au Prado, à un palais du Retiro, au Congrès des députés, à la Banque d’Espagne, à la fontaine de Cibeles, à la Porte d’Alcalá et à la Bibliothèque nationale."
+  },
+  "pt": {
+   "title": "Paseo del Arte e Recoletos, em Madrid",
+   "summary": "Pela grande avenida de Madrid, da estação de ferro e vidro de Atocha ao Museu do Prado, um palácio do Retiro, o Congresso, o Banco de Espanha, a fonte de Cibeles, a Porta de Alcalá e a Biblioteca Nacional."
+  },
+  "it": {
+   "title": "Il Paseo del Arte e Recoletos a Madrid",
+   "summary": "Lungo il grande viale di Madrid, dalla stazione in ferro e vetro di Atocha al Museo del Prado, un palazzo del Retiro, il Congresso, il Banco de España, la fontana di Cibeles, la Porta di Alcalá e la Biblioteca Nazionale."
+  },
+  "de": {
+   "title": "Madrids Paseo del Arte und Recoletos",
+   "summary": "Den großen Boulevard Madrids entlang, vom Eisen- und Glasbahnhof Atocha zum Prado, einem Palast im Retiro, dem Parlament, der Bank von Spanien, dem Cibeles-Brunnen, dem Alcalá-Tor und der Nationalbibliothek."
+  },
+  "ru": {
+   "title": "Мадрид: Аллея искусств и Реколетос",
+   "summary": "По главному бульвару Мадрида: от вокзала Аточа из железа и стекла к музею Прадо, дворцу в парке Ретиро, Конгрессу, Банку Испании, фонтану Сибелес, воротам Алькала и Национальной библиотеке."
+  },
+  "zh": {
+   "title": "马德里艺术大道与雷科莱托斯",
+   "summary": "沿着马德里的林荫大道飞行：从钢铁与玻璃建成的阿托查车站，到普拉多博物馆、丽池公园里的宫殿、众议院、西班牙银行、西贝莱斯喷泉、阿尔卡拉门和国家图书馆。"
+  },
+  "hi": {
+   "title": "मैड्रिड का कला मार्ग और रेकोलेतोस",
+   "summary": "मैड्रिड के बड़े बुलेवार्ड के साथ-साथ: लोहे और काँच के आतोचा स्टेशन से प्रादो संग्रहालय, रेतीरो पार्क के एक महल, संसद, बैंक ऑफ़ स्पेन, सिबेलेस फव्वारे, अल्काला द्वार और राष्ट्रीय पुस्तकालय तक।"
+  },
+  "ar": {
+   "title": "ممشى الفن وريكوليتوس في مدريد",
+   "summary": "على امتداد الجادة الكبرى في مدريد: من محطة أتوتشا المبنية من الحديد والزجاج إلى متحف برادو، وقصر في حديقة ريتيرو، ومجلس النواب، وبنك إسبانيا، ونافورة سيبيليس، وبوابة ألكالا، والمكتبة الوطنية."
+  }
+ },
+ "start": {
+  "lat": 40.362,
+  "lon": -3.6859,
+  "alt": 500,
+  "heading": 355
+ },
+ "stops": [
+  {
+   "qid": "Q23093",
+   "lat": 40.40706,
+   "lon": -3.69139,
+   "type": "landmark",
+   "note": {
+    "en": "It began in 1851 as a simple halt; its great iron and glass hall of 1892 now covers the heart of the busiest railway hub in Spain.",
+    "es": "Nació en 1851 como un simple apeadero; su gran nave de hierro y cristal de 1892 cubre hoy el corazón del nudo ferroviario con más viajeros de España.",
+    "fr": "Ce n’était en 1851 qu’un simple arrêt ; sa grande halle de fer et de verre de 1892 abrite aujourd’hui le cœur du nœud ferroviaire le plus fréquenté d’Espagne.",
+    "pt": "Nasceu em 1851 como um simples apeadeiro; a sua grande nave de ferro e vidro de 1892 cobre hoje o coração do nó ferroviário com mais passageiros de Espanha.",
+    "it": "Nacque nel 1851 come una semplice fermata; la sua grande aula in ferro e vetro del 1892 copre oggi il cuore del nodo ferroviario più trafficato di Spagna.",
+    "de": "1851 war sie nur ein einfacher Haltepunkt; ihre große Halle aus Eisen und Glas von 1892 überdacht heute das Herz des verkehrsreichsten Bahnknotens Spaniens.",
+    "ru": "В 1851 году здесь был простой полустанок; большой зал из железа и стекла 1892 года сегодня накрывает сердце самого загруженного железнодорожного узла Испании.",
+    "zh": "它在1851年只是一个简易小站；1892年建成的钢铁玻璃大厅，如今是西班牙客流量最大的铁路枢纽的中心。",
+    "hi": "1851 में यह एक साधारण पड़ाव भर था; 1892 का इसका लोहे और काँच का विशाल हॉल आज स्पेन के सबसे व्यस्त रेल केंद्र के दिल को ढकता है।",
+    "ar": "بدأت عام 1851 محطة توقف بسيطة؛ وقاعتها الكبرى من الحديد والزجاج التي شُيّدت عام 1892 تغطي اليوم قلب أكثر عقد السكك الحديدية ازدحامًا في إسبانيا."
+   }
+  },
+  {
+   "qid": "Q160112",
+   "lat": 40.41381,
+   "lon": -3.69222,
+   "type": "landmark",
+   "note": {
+    "en": "Carlos III had it built as a natural history museum; it opened as a picture gallery in 1819 and now holds the world's finest collections of Velázquez, Goya and Bosch.",
+    "es": "Carlos III lo mandó construir como Museo de Ciencias Naturales; abrió como museo de pinturas en 1819 y hoy guarda las mejores colecciones del mundo de Velázquez, Goya y el Bosco.",
+    "fr": "Charles III le fit bâtir comme musée d’histoire naturelle ; il ouvrit comme musée de peinture en 1819 et abrite aujourd’hui les plus belles collections au monde de Velázquez, Goya et Bosch.",
+    "pt": "Carlos III mandou construí-lo como Museu de Ciências Naturais; abriu como museu de pintura em 1819 e guarda hoje as melhores coleções do mundo de Velázquez, Goya e Bosch.",
+    "it": "Carlo III lo fece costruire come museo di scienze naturali; aprì come pinacoteca nel 1819 e oggi custodisce le migliori collezioni al mondo di Velázquez, Goya e Bosch.",
+    "de": "Karl III. ließ es als Naturkundemuseum bauen; 1819 öffnete es als Gemäldegalerie und besitzt heute die besten Sammlungen der Welt von Velázquez, Goya und Bosch.",
+    "ru": "Карл III строил его как музей естественной истории; в 1819 году здесь открылась картинная галерея, и сегодня в ней лучшие в мире собрания Веласкеса, Гойи и Босха.",
+    "zh": "卡洛斯三世原本把它建成自然科学博物馆；1819年它作为绘画博物馆开放，如今收藏着世界上最好的委拉斯开兹、戈雅和博斯作品。",
+    "hi": "कार्लोस तृतीय ने इसे प्राकृतिक विज्ञान संग्रहालय के रूप में बनवाया था; 1819 में यह चित्र संग्रहालय बनकर खुला और आज इसमें वेलाज़केज़, गोया और बॉश के दुनिया के सबसे अच्छे संग्रह हैं।",
+    "ar": "أمر كارلوس الثالث ببنائه متحفًا للعلوم الطبيعية؛ وافتُتح متحفًا للوحات عام 1819، ويضم اليوم أفضل مجموعات العالم من أعمال فيلاثكيث وغويا وبوش."
+   }
+  },
+  {
+   "qid": "Q3891623",
+   "lat": 40.41518,
+   "lon": -3.68199,
+   "type": "landmark",
+   "note": {
+    "en": "Built in the Retiro park for the Mining Exhibition of 1883, it has iron and glass vaults that light the halls and walls of two-coloured brick; today it shows modern art.",
+    "es": "Se levantó en el Retiro para la Exposición de Minería de 1883, con bóvedas de hierro y cristal que iluminan las salas y muros de ladrillo de dos colores; hoy acoge arte moderno.",
+    "fr": "Élevé dans le parc du Retiro pour l’Exposition minière de 1883, il a des voûtes de fer et de verre qui éclairent les salles et des murs de brique de deux couleurs ; il accueille aujourd’hui l’art moderne.",
+    "pt": "Ergueu-se no Retiro para a Exposição de Mineração de 1883, com abóbadas de ferro e vidro que iluminam as salas e paredes de tijolo de duas cores; hoje acolhe arte moderna.",
+    "it": "Fu costruito nel Retiro per l’Esposizione mineraria del 1883, con volte in ferro e vetro che illuminano le sale e muri di mattoni di due colori; oggi ospita arte moderna.",
+    "de": "Für die Bergbauausstellung von 1883 im Retiro-Park errichtet, hat er Gewölbe aus Eisen und Glas, die die Säle erhellen, und Mauern aus zweifarbigem Ziegel; heute zeigt er moderne Kunst.",
+    "ru": "Его построили в парке Ретиро для Горной выставки 1883 года: своды из железа и стекла освещают залы, стены сложены из двухцветного кирпича; сегодня здесь выставляют современное искусство.",
+    "zh": "它是为1883年矿业博览会建在丽池公园里的，铁与玻璃的拱顶让展厅充满自然光，墙壁用双色砖砌成；如今这里展出现代艺术。",
+    "hi": "1883 की खनन प्रदर्शनी के लिए रेतीरो पार्क में बने इस महल की लोहे-काँच की छतें हॉलों में रोशनी लाती हैं और दीवारें दो रंगों की ईंटों की हैं; आज यहाँ आधुनिक कला दिखाई जाती है।",
+    "ar": "شُيّد في حديقة ريتيرو لمعرض التعدين عام 1883، بقباب من الحديد والزجاج تضيء قاعاته وجدران من الطوب بلونين؛ ويستضيف اليوم الفن الحديث."
+   }
+  },
+  {
+   "qid": "Q9054619",
+   "lat": 40.41641,
+   "lon": -3.69658,
+   "type": "landmark",
+   "note": {
+    "en": "Spain's Parliament opened here in 1850, on the site of a burnt convent; the two bronze lions at its door were cast from cannons taken in the war of 1859–1860 in Morocco.",
+    "es": "El Congreso se inauguró aquí en 1850, en el solar de un convento quemado; los dos leones de bronce de su puerta se fundieron con cañones tomados en la guerra de África de 1859–1860.",
+    "fr": "Le Congrès fut inauguré ici en 1850, à la place d’un couvent incendié ; les deux lions de bronze de sa porte furent fondus avec des canons pris lors de la guerre d’Afrique de 1859–1860.",
+    "pt": "O Congresso foi inaugurado aqui em 1850, no lugar de um convento incendiado; os dois leões de bronze da porta foram fundidos com canhões tomados na guerra de África de 1859–1860.",
+    "it": "Il Congresso fu inaugurato qui nel 1850, sul luogo di un convento bruciato; i due leoni di bronzo della porta furono fusi con cannoni presi nella guerra d’Africa del 1859–1860.",
+    "de": "Das Parlament wurde hier 1850 eröffnet, an der Stelle eines abgebrannten Klosters; die zwei Bronzelöwen am Eingang wurden aus Kanonen gegossen, die im Afrikakrieg 1859–1860 erbeutet wurden.",
+    "ru": "Здание Конгресса открылось в 1850 году на месте сгоревшего монастыря; два бронзовых льва у входа отлиты из пушек, захваченных в Марокканской войне 1859–1860 годов.",
+    "zh": "西班牙众议院于1850年在一座被烧毁的修道院旧址上启用；门前的两头铜狮是用1859至1860年摩洛哥战争中缴获的大炮铸成的。",
+    "hi": "स्पेन की संसद 1850 में यहाँ एक जले हुए मठ की जगह खुली; इसके द्वार के दो काँसे के शेर 1859–1860 के मोरक्को युद्ध में छीनी गई तोपों से ढाले गए थे।",
+    "ar": "افتُتح مجلس النواب هنا عام 1850 في موضع دير محترق؛ وصُبّ الأسدان البرونزيان عند بابه من مدافع غُنمت في حرب المغرب عام 1859–1860."
+   }
+  },
+  {
+   "qid": "Q4889526",
+   "lat": 40.41826,
+   "lon": -3.6948,
+   "type": "landmark",
+   "note": {
+    "en": "King Alfonso XII laid its first stone in 1884 and it opened in 1891 on the site of a ducal palace; deep below it lies the vault where Spain kept its gold.",
+    "es": "Alfonso XII puso su primera piedra en 1884 y se inauguró en 1891 en el solar de un palacio ducal; muy por debajo está la cámara acorazada donde se guardaba el oro de España.",
+    "fr": "Alphonse XII en posa la première pierre en 1884 et elle fut inaugurée en 1891 à la place d’un palais ducal ; tout en dessous se trouve la chambre forte où l’Espagne gardait son or.",
+    "pt": "Afonso XII lançou a primeira pedra em 1884 e foi inaugurado em 1891 no lugar de um palácio ducal; muito abaixo fica a casa-forte onde se guardava o ouro de Espanha.",
+    "it": "Alfonso XII ne pose la prima pietra nel 1884 e fu inaugurato nel 1891 al posto di un palazzo ducale; molto più in basso c’è il caveau dove si custodiva l’oro della Spagna.",
+    "de": "Alfons XII. legte 1884 den Grundstein, eröffnet wurde sie 1891 an der Stelle eines herzoglichen Palastes; tief darunter liegt der Tresor, in dem Spanien sein Gold aufbewahrte.",
+    "ru": "Альфонс XII заложил первый камень в 1884 году, а открылось здание в 1891-м на месте герцогского дворца; глубоко под ним находится хранилище, где Испания держала своё золото.",
+    "zh": "国王阿方索十二世于1884年为它奠基，1891年在一座公爵府邸的旧址上落成；在大楼深处的地下，是西班牙曾经存放黄金的金库。",
+    "hi": "राजा अल्फ़ोंसो बारहवें ने 1884 में इसकी नींव रखी और 1891 में यह एक ड्यूक के महल की जगह खुला; इसके बहुत नीचे वह तिजोरी है जहाँ स्पेन अपना सोना रखता था।",
+    "ar": "وضع الملك ألفونسو الثاني عشر حجر أساسه عام 1884، وافتُتح عام 1891 في موضع قصر دوقي؛ وفي أعماقه تقع الخزنة التي احتفظت فيها إسبانيا بذهبها."
+   }
+  },
+  {
+   "qid": "Q2736564",
+   "lat": 40.41933,
+   "lon": -3.69309,
+   "type": "landmark",
+   "note": {
+    "en": "The goddess Cybele rides a chariot pulled by two lions, Atalanta and Hippomenes; Real Madrid fans celebrate their titles here, and the white palace behind is now City Hall.",
+    "es": "La diosa Cibeles va en un carro tirado por los leones Atalanta e Hipómenes; aquí celebra el Real Madrid sus títulos, y el gran palacio blanco de detrás es hoy el Ayuntamiento.",
+    "fr": "La déesse Cybèle conduit un char tiré par deux lions, Atalante et Hippomène ; le Real Madrid fête ses titres ici, et le grand palais blanc derrière est aujourd’hui l’hôtel de ville.",
+    "pt": "A deusa Cibele vai num carro puxado pelos leões Atalanta e Hipómenes; aqui o Real Madrid festeja os seus títulos, e o grande palácio branco atrás é hoje a Câmara Municipal.",
+    "it": "La dea Cibele guida un carro trainato dai leoni Atalanta e Ippomene; qui il Real Madrid festeggia i suoi titoli, e il grande palazzo bianco alle spalle è oggi il municipio.",
+    "de": "Die Göttin Kybele fährt in einem Wagen, den die Löwen Atalante und Hippomenes ziehen; hier feiert Real Madrid seine Titel, und der weiße Palast dahinter ist heute das Rathaus.",
+    "ru": "Богиня Кибела едет в колеснице, запряжённой львами Аталантой и Гиппоменом; здесь «Реал Мадрид» празднует свои титулы, а большой белый дворец позади сегодня служит мэрией.",
+    "zh": "女神西贝莱斯乘坐由两头狮子阿塔兰忒和希波墨涅斯拉的车；皇家马德里在这里庆祝夺冠，后面那座白色大宫殿如今是市政厅。",
+    "hi": "देवी सिबेले दो शेरों, अतलांता और हिप्पोमेनेस, के खींचे रथ पर सवार हैं; रियल मैड्रिड अपनी जीत का जश्न यहीं मनाता है, और पीछे का बड़ा सफ़ेद महल आज नगर भवन है।",
+    "ar": "تركب الإلهة سيبيليس عربة يجرّها أسدان هما أتالانتا وهيبومينيس؛ هنا يحتفل ريال مدريد بألقابه، والقصر الأبيض الكبير خلفها هو اليوم مقر البلدية."
+   }
+  },
+  {
+   "qid": "Q1140634",
+   "lat": 40.41999,
+   "lon": -3.68872,
+   "type": "landmark",
+   "note": {
+    "en": "Sabatini built it for Carlos III in 1778 as the entrance for travellers from Alcalá, Aragon and France; its two faces are not the same.",
+    "es": "Sabatini la levantó para Carlos III en 1778 como entrada de los viajeros que venían de Alcalá, Aragón y Francia; sus dos fachadas no son iguales.",
+    "fr": "Sabatini l’éleva pour Charles III en 1778 comme entrée des voyageurs venus d’Alcalá, d’Aragon et de France ; ses deux façades ne sont pas identiques.",
+    "pt": "Sabatini ergueu-a para Carlos III em 1778 como entrada dos viajantes que vinham de Alcalá, Aragão e França; as suas duas fachadas não são iguais.",
+    "it": "Sabatini la costruì per Carlo III nel 1778 come ingresso per i viaggiatori che arrivavano da Alcalá, dall’Aragona e dalla Francia; le sue due facciate non sono uguali.",
+    "de": "Sabatini errichtete es 1778 für Karl III. als Eingang für Reisende aus Alcalá, Aragonien und Frankreich; seine beiden Seiten sind nicht gleich.",
+    "ru": "Сабатини возвёл их для Карла III в 1778 году как въезд для путников из Алькалы, Арагона и Франции; две стороны ворот не одинаковы.",
+    "zh": "萨巴蒂尼于1778年为卡洛斯三世建造了这座城门，供从阿尔卡拉、阿拉贡和法国来的旅人进城；它的两面并不一样。",
+    "hi": "साबातीनी ने इसे 1778 में कार्लोस तृतीय के लिए अल्काला, आरागोन और फ़्रांस से आने वाले यात्रियों के प्रवेश द्वार के रूप में बनाया; इसके दोनों मुख एक जैसे नहीं हैं।",
+    "ar": "شيّدها ساباتيني لكارلوس الثالث عام 1778 مدخلًا للمسافرين القادمين من ألكالا وأراغون وفرنسا؛ وواجهتاها غير متماثلتين."
+   }
+  },
+  {
+   "qid": "Q6057871",
+   "lat": 40.42355,
+   "lon": -3.68942,
+   "type": "landmark",
+   "note": {
+    "en": "Queen Isabel II laid its first stone in 1866 and work went on until 1892; the National Library and the National Archaeological Museum share it, around four great courtyards.",
+    "es": "Isabel II puso su primera piedra en 1866 y las obras duraron hasta 1892; la Biblioteca Nacional y el Museo Arqueológico Nacional comparten el edificio, con cuatro grandes patios.",
+    "fr": "La reine Isabelle II en posa la première pierre en 1866 et les travaux durèrent jusqu’en 1892 ; la Bibliothèque nationale et le Musée archéologique national s’y partagent quatre grandes cours.",
+    "pt": "Isabel II lançou a primeira pedra em 1866 e as obras duraram até 1892; a Biblioteca Nacional e o Museu Arqueológico Nacional partilham o edifício, com quatro grandes pátios.",
+    "it": "Isabella II ne pose la prima pietra nel 1866 e i lavori durarono fino al 1892; la Biblioteca Nazionale e il Museo Archeologico Nazionale condividono l’edificio, con quattro grandi cortili.",
+    "de": "Königin Isabella II. legte 1866 den Grundstein, gebaut wurde bis 1892; Nationalbibliothek und Archäologisches Nationalmuseum teilen sich das Gebäude mit vier großen Innenhöfen.",
+    "ru": "Королева Изабелла II заложила первый камень в 1866 году, а строили до 1892-го; Национальная библиотека и Национальный археологический музей делят здание с четырьмя большими дворами.",
+    "zh": "伊莎贝拉二世女王于1866年为它奠基，工程一直持续到1892年；国家图书馆和国家考古博物馆共用这座建筑，楼内有四个大庭院。",
+    "hi": "रानी इसाबेल द्वितीय ने 1866 में इसकी नींव रखी और काम 1892 तक चला; राष्ट्रीय पुस्तकालय और राष्ट्रीय पुरातत्व संग्रहालय चार बड़े आँगनों वाली इस इमारत को साझा करते हैं।",
+    "ar": "وضعت الملكة إيزابيل الثانية حجر أساسه عام 1866 واستمر البناء حتى 1892؛ وتتقاسمه المكتبة الوطنية والمتحف الأثري الوطني حول أربعة أفنية كبيرة."
+   }
+  }
+ ]
+}
