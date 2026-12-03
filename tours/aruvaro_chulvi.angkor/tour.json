@@ -1,0 +1,170 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "angkor",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "religion"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "The temples of Angkor",
+   "summary": "Over the forest of the Khmer capital: Angkor Wat, the hilltop temple of Phnom Bakheng, the gate of Angkor Thom with its stone faces, the smiling towers of the Bayon, the trees of Ta Prohm and the pink temple of Banteay Srei."
+  },
+  "es": {
+   "title": "Los templos de Angkor",
+   "summary": "Sobre la selva de la capital jemer: Angkor Wat, el templo-montaña de Phnom Bakheng, la puerta de Angkor Thom con sus rostros de piedra, las torres sonrientes del Bayón, los árboles de Ta Prohm y el templo rosado de Banteay Srei."
+  },
+  "fr": {
+   "title": "Les temples d’Angkor",
+   "summary": "Au-dessus de la forêt de la capitale khmère : Angkor Vat, le temple-montagne du Phnom Bakheng, la porte d’Angkor Thom et ses visages de pierre, les tours souriantes du Bayon, les arbres de Ta Prohm et le temple rose de Banteay Srei."
+  },
+  "pt": {
+   "title": "Os templos de Angkor",
+   "summary": "Sobre a selva da capital khmer: Angkor Wat, o templo-montanha de Phnom Bakheng, a porta de Angkor Thom com os seus rostos de pedra, as torres sorridentes do Bayon, as árvores de Ta Prohm e o templo rosado de Banteay Srei."
+  },
+  "it": {
+   "title": "I templi di Angkor",
+   "summary": "Sopra la foresta della capitale khmer: Angkor Wat, il tempio-montagna di Phnom Bakheng, la porta di Angkor Thom con i volti di pietra, le torri sorridenti del Bayon, gli alberi di Ta Prohm e il tempio rosa di Banteay Srei."
+  },
+  "de": {
+   "title": "Die Tempel von Angkor",
+   "summary": "Über dem Wald der Khmer-Hauptstadt: Angkor Wat, der Tempelberg Phnom Bakheng, das Tor von Angkor Thom mit seinen Steingesichtern, die lächelnden Türme des Bayon, die Bäume von Ta Prohm und der rosa Tempel Banteay Srei."
+  },
+  "ru": {
+   "title": "Храмы Ангкора",
+   "summary": "Над лесом кхмерской столицы: Ангкор-Ват, храм-гора Пном-Бакхенг, ворота Ангкор-Тхома с каменными ликами, улыбающиеся башни Байона, деревья Та-Прома и розовый храм Бантеай-Срей."
+  },
+  "zh": {
+   "title": "吴哥的寺庙",
+   "summary": "飞越高棉古都的森林：吴哥窟、巴肯山上的山顶寺庙、刻着石面像的吴哥城城门、巴戎寺的微笑佛塔、塔普伦寺的巨树，以及粉色的女王宫。"
+  },
+  "hi": {
+   "title": "अंकोर के मंदिर",
+   "summary": "ख़मेर राजधानी के जंगल के ऊपर: अंकोर वाट, नोम बाखेंग का पहाड़ी मंदिर, पत्थर के चेहरों वाला अंकोर थॉम का द्वार, बायोन की मुस्कुराती मीनारें, ता प्रोम के पेड़ और बांतेय स्रेई का गुलाबी मंदिर।"
+  },
+  "ar": {
+   "title": "معابد أنغكور",
+   "summary": "فوق غابة العاصمة الخميرية: أنغكور وات، ومعبد فنوم باخينغ على التلّ، وبوابة أنغكور توم بوجوهها الحجرية، وأبراج بايون المبتسمة، وأشجار تا بروم، ومعبد بانتياي سري الوردي."
+  }
+ },
+ "start": {
+  "lat": 13.3795,
+  "lon": 103.8985,
+  "alt": 500,
+  "heading": 317
+ },
+ "stops": [
+  {
+   "qid": "Q43473",
+   "lat": 13.41245,
+   "lon": 103.86693,
+   "type": "landmark",
+   "note": {
+    "en": "Built in the early 12th century by King Suryavarman II for the god Vishnu, it is the largest religious monument in the world and appears on the flag of Cambodia.",
+    "es": "Lo construyó a principios del siglo XII el rey Suryavarman II para el dios Visnú; es el mayor monumento religioso del mundo y aparece en la bandera de Camboya.",
+    "fr": "Bâti au début du XIIe siècle par le roi Suryavarman II pour le dieu Vishnou, c’est le plus grand monument religieux du monde, et il figure sur le drapeau du Cambodge.",
+    "pt": "Construído no início do século XII pelo rei Suryavarman II para o deus Vixnu, é o maior monumento religioso do mundo e aparece na bandeira do Camboja.",
+    "it": "Costruito all’inizio del XII secolo dal re Suryavarman II per il dio Visnù, è il più grande monumento religioso del mondo e compare sulla bandiera della Cambogia.",
+    "de": "Anfang des 12. Jahrhunderts von König Suryavarman II. für den Gott Vishnu erbaut, ist es das größte religiöse Bauwerk der Welt und ist auf der Flagge Kambodschas abgebildet.",
+    "ru": "Построенный в начале XII века царём Сурьяварманом II для бога Вишну, это крупнейший религиозный памятник мира, он изображён на флаге Камбоджи.",
+    "zh": "吴哥窟由苏利耶跋摩二世国王于12世纪初为毗湿奴神而建，是世界上最大的宗教建筑，也出现在柬埔寨国旗上。",
+    "hi": "12वीं सदी की शुरुआत में राजा सूर्यवर्मन द्वितीय ने इसे भगवान विष्णु के लिए बनवाया; यह दुनिया का सबसे बड़ा धार्मिक स्मारक है और कंबोडिया के झंडे पर अंकित है।",
+    "ar": "بناه الملك سورياورمان الثاني مطلع القرن الثاني عشر للإله فيشنو، وهو أكبر معلم ديني في العالم ويظهر على علم كمبوديا."
+   }
+  },
+  {
+   "qid": "Q578075",
+   "lat": 13.42377,
+   "lon": 103.85607,
+   "type": "landmark",
+   "note": {
+    "en": "Built around the year 900 on a natural hill, it was the central temple of the first city at Angkor; 108 small towers once stood around its stepped pyramid.",
+    "es": "Construido hacia el año 900 sobre una colina natural, fue el templo central de la primera ciudad de Angkor; 108 torrecillas rodeaban su pirámide escalonada.",
+    "fr": "Bâti vers l’an 900 sur une colline naturelle, ce fut le temple central de la première ville d’Angkor ; 108 petites tours entouraient sa pyramide à degrés.",
+    "pt": "Construído por volta do ano 900 numa colina natural, foi o templo central da primeira cidade de Angkor; 108 pequenas torres rodeavam a sua pirâmide escalonada.",
+    "it": "Costruito verso l’anno 900 su una collina naturale, fu il tempio centrale della prima città di Angkor; 108 torrette circondavano la sua piramide a gradoni.",
+    "de": "Um das Jahr 900 auf einem natürlichen Hügel erbaut, war er der Haupttempel der ersten Stadt von Angkor; 108 kleine Türme umgaben seine Stufenpyramide.",
+    "ru": "Построенный около 900 года на природном холме, он был главным храмом первого города Ангкора; ступенчатую пирамиду окружали 108 маленьких башен.",
+    "zh": "巴肯寺约于公元900年建在一座天然山丘上，是吴哥第一座都城的中心寺庙；它的阶梯金字塔周围曾环绕着108座小塔。",
+    "hi": "लगभग 900 ईस्वी में एक प्राकृतिक पहाड़ी पर बना यह अंकोर के पहले नगर का मुख्य मंदिर था; इसके सीढ़ीदार पिरामिड के चारों ओर कभी 108 छोटी मीनारें थीं।",
+    "ar": "بُني نحو عام 900 على تلّ طبيعي، وكان المعبد المركزي لأول مدينة في أنغكور؛ وكانت 108 أبراج صغيرة تحيط بهرمه المدرّج."
+   }
+  },
+  {
+   "qid": "Q223665",
+   "lat": 13.42756,
+   "lon": 103.85951,
+   "type": "landmark",
+   "note": {
+    "en": "The walled city of King Jayavarman VII, 3 km on each side; on the causeway to its south gate, 54 gods and 54 demons hold a giant stone serpent.",
+    "es": "La ciudad amurallada del rey Jayavarman VII, de 3 km de lado; en la calzada de su puerta sur, 54 dioses y 54 demonios sujetan una enorme serpiente de piedra.",
+    "fr": "La ville fortifiée du roi Jayavarman VII, 3 km de côté ; sur la chaussée de sa porte sud, 54 dieux et 54 démons tiennent un immense serpent de pierre.",
+    "pt": "A cidade amuralhada do rei Jayavarman VII, com 3 km de lado; na calçada da sua porta sul, 54 deuses e 54 demónios seguram uma enorme serpente de pedra.",
+    "it": "La città murata del re Jayavarman VII, 3 km per lato; sulla strada rialzata della porta sud, 54 dei e 54 demoni reggono un enorme serpente di pietra.",
+    "de": "Die ummauerte Stadt König Jayavarmans VII., 3 km Seitenlänge; auf dem Damm zum Südtor halten 54 Götter und 54 Dämonen eine riesige steinerne Schlange.",
+    "ru": "Обнесённый стенами город царя Джаявармана VII со стороной 3 км; на дамбе к южным воротам 54 бога и 54 демона держат огромного каменного змея.",
+    "zh": "这是阇耶跋摩七世国王的城墙都城，每边长3公里；通往南门的堤道上，54尊天神和54尊阿修罗抱着一条巨大的石蛇。",
+    "hi": "राजा जयवर्मन सप्तम का चारदीवारी वाला नगर, हर ओर 3 किमी; इसके दक्षिणी द्वार की ओर जाने वाले मार्ग पर 54 देवता और 54 असुर एक विशाल पत्थर के नाग को थामे हैं।",
+    "ar": "مدينة الملك جاياورمان السابع المسوّرة، طول كل ضلع منها 3 كيلومترات؛ وعلى الجسر المؤدي إلى بوابتها الجنوبية يمسك 54 إلهًا و54 شيطانًا بثعبان حجري هائل."
+   }
+  },
+  {
+   "qid": "Q654024",
+   "lat": 13.44121,
+   "lon": 103.85885,
+   "type": "landmark",
+   "note": {
+    "en": "The state temple of Jayavarman VII stands in the very centre of Angkor Thom; more than two hundred calm, smiling stone faces look out from its towers.",
+    "es": "El templo de Estado de Jayavarman VII está en el centro mismo de Angkor Thom; más de doscientos rostros de piedra, serenos y sonrientes, miran desde sus torres.",
+    "fr": "Le temple d’État de Jayavarman VII se dresse au centre même d’Angkor Thom ; plus de deux cents visages de pierre, calmes et souriants, regardent du haut de ses tours.",
+    "pt": "O templo de Estado de Jayavarman VII fica no centro de Angkor Thom; mais de duzentos rostos de pedra, serenos e sorridentes, olham das suas torres.",
+    "it": "Il tempio di Stato di Jayavarman VII sorge al centro esatto di Angkor Thom; più di duecento volti di pietra, sereni e sorridenti, guardano dalle sue torri.",
+    "de": "Der Staatstempel Jayavarmans VII. steht genau im Zentrum von Angkor Thom; über zweihundert ruhige, lächelnde Steingesichter blicken von seinen Türmen.",
+    "ru": "Государственный храм Джаявармана VII стоит в самом центре Ангкор-Тхома; с его башен смотрят больше двухсот спокойных улыбающихся каменных ликов.",
+    "zh": "巴戎寺是阇耶跋摩七世的国寺，位于吴哥城正中央；两百多张安详微笑的石雕面孔从塔上俯视四方。",
+    "hi": "जयवर्मन सप्तम का राजकीय मंदिर ठीक अंकोर थॉम के बीच में है; इसकी मीनारों से दो सौ से ज़्यादा शांत, मुस्कुराते पत्थर के चेहरे झाँकते हैं।",
+    "ar": "يقع معبد الدولة لجاياورمان السابع في قلب أنغكور توم تمامًا؛ وتطل من أبراجه أكثر من مئتي وجه حجري هادئ مبتسم."
+   }
+  },
+  {
+   "qid": "Q592846",
+   "lat": 13.43484,
+   "lon": 103.88932,
+   "type": "landmark",
+   "note": {
+    "en": "Founded in 1186 as a monastery, it was left much as it was found: giant silk-cotton and fig trees grip its walls with their roots.",
+    "es": "Fundado en 1186 como monasterio, se dejó casi como se encontró: ceibas y higueras gigantes abrazan sus muros con las raíces.",
+    "fr": "Fondé en 1186 comme monastère, il a été laissé presque tel qu’on l’a trouvé : des fromagers et des figuiers géants enserrent ses murs de leurs racines.",
+    "pt": "Fundado em 1186 como mosteiro, foi deixado quase como foi encontrado: paineiras e figueiras gigantes abraçam as suas paredes com as raízes.",
+    "it": "Fondato nel 1186 come monastero, è stato lasciato quasi come fu trovato: alberi del cotone e fichi giganti stringono i muri con le radici.",
+    "de": "1186 als Kloster gegründet, wurde er fast so belassen, wie man ihn fand: riesige Kapokbäume und Würgefeigen umklammern seine Mauern mit ihren Wurzeln.",
+    "ru": "Основанный в 1186 году как монастырь, он оставлен почти таким, каким его нашли: гигантские хлопковые деревья и фикусы обвивают его стены корнями.",
+    "zh": "塔普伦寺建于1186年，原是一座寺院，如今基本保持被发现时的样子：巨大的木棉树和榕树用树根紧紧抱住墙垣。",
+    "hi": "1186 में एक मठ के रूप में स्थापित इस मंदिर को लगभग वैसा ही छोड़ा गया जैसा यह मिला था: विशाल सेमल और अंजीर के पेड़ अपनी जड़ों से इसकी दीवारें जकड़े हैं।",
+    "ar": "أُسس عام 1186 ديرًا، وتُرك تقريبًا كما وُجد: أشجار قطن حريري وتين عملاقة تطوّق جدرانه بجذورها."
+   }
+  },
+  {
+   "qid": "Q790099",
+   "lat": 13.59885,
+   "lon": 103.96296,
+   "type": "landmark",
+   "note": {
+    "en": "Consecrated in 967 to Shiva, this small temple of pink sandstone was built by courtiers, not by a king; it has some of the finest carvings in Khmer art.",
+    "es": "Consagrado a Shiva en 967, este pequeño templo de arenisca rosada lo construyeron cortesanos, no un rey; tiene algunas de las tallas más finas del arte jemer.",
+    "fr": "Consacré à Shiva en 967, ce petit temple de grès rose fut bâti par des courtisans et non par un roi ; il porte parmi les plus fines sculptures de l’art khmer.",
+    "pt": "Consagrado a Xiva em 967, este pequeno templo de arenito rosado foi construído por cortesãos, não por um rei; tem alguns dos entalhes mais finos da arte khmer.",
+    "it": "Consacrato a Shiva nel 967, questo piccolo tempio di arenaria rosa fu costruito da cortigiani, non da un re; ha alcuni degli intagli più fini dell’arte khmer.",
+    "de": "Dieser kleine Tempel aus rosa Sandstein wurde 967 Shiva geweiht und von Höflingen, nicht von einem König gebaut; er trägt einige der feinsten Reliefs der Khmer-Kunst.",
+    "ru": "Этот небольшой храм из розового песчаника, посвящённый Шиве в 967 году, построили придворные, а не царь; в нём одни из самых тонких резных работ кхмерского искусства.",
+    "zh": "这座粉色砂岩小庙于967年献给湿婆神，是由朝臣而不是国王建造的；它有高棉艺术中最精美的一些雕刻。",
+    "hi": "967 में शिव को समर्पित गुलाबी बलुआ पत्थर का यह छोटा मंदिर किसी राजा ने नहीं, दरबारियों ने बनवाया था; इसमें ख़मेर कला की कुछ सबसे बारीक नक़्क़ाशी है।",
+    "ar": "كُرّس هذا المعبد الصغير من الحجر الرملي الوردي لشيفا عام 967، وبناه رجال البلاط لا الملك؛ وفيه بعض أدق المنحوتات في الفن الخميري."
+   }
+  }
+ ]
+}
