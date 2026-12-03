@@ -1,0 +1,188 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "piramides_egipto",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "science"
+ ],
+ "era": "ancient",
+ "i18n": {
+  "en": {
+   "title": "The pyramids of Egypt: from Cairo to Meidum",
+   "summary": "From the Citadel of Cairo down the Nile valley: the Sphinx and the Great Pyramid of Giza, Djoser's step pyramid at Saqqara, the Red and Bent pyramids of Dahshur and the collapsed pyramid of Meidum: how the Egyptians learned to build pyramids."
+  },
+  "es": {
+   "title": "Las pirámides de Egipto: de El Cairo a Meidum",
+   "summary": "De la Ciudadela de El Cairo valle del Nilo abajo: la Esfinge y la Gran Pirámide de Guiza, la pirámide escalonada de Zoser en Saqqara, las pirámides Roja y Acodada de Dahshur y la pirámide derrumbada de Meidum: cómo aprendieron los egipcios a hacer pirámides."
+  },
+  "fr": {
+   "title": "Les pyramides d’Égypte : du Caire à Meïdoum",
+   "summary": "De la Citadelle du Caire en descendant la vallée du Nil : le Sphinx et la grande pyramide de Gizeh, la pyramide à degrés de Djéser à Saqqarah, les pyramides rouge et rhomboïdale de Dahchour et la pyramide effondrée de Meïdoum : comment les Égyptiens apprirent à bâtir des pyramides."
+  },
+  "pt": {
+   "title": "As pirâmides do Egito: do Cairo a Meidum",
+   "summary": "Da Cidadela do Cairo pelo vale do Nilo abaixo: a Esfinge e a Grande Pirâmide de Gizé, a pirâmide escalonada de Djoser em Saqqara, as pirâmides Vermelha e Curvada de Dahshur e a pirâmide desmoronada de Meidum: como os egípcios aprenderam a fazer pirâmides."
+  },
+  "it": {
+   "title": "Le piramidi d’Egitto: dal Cairo a Meidum",
+   "summary": "Dalla Cittadella del Cairo giù per la valle del Nilo: la Sfinge e la Grande Piramide di Giza, la piramide a gradoni di Djoser a Saqqara, le piramidi Rossa e Romboidale di Dahshur e la piramide crollata di Meidum: come gli Egizi impararono a costruire piramidi."
+  },
+  "de": {
+   "title": "Die Pyramiden Ägyptens: von Kairo nach Meidum",
+   "summary": "Von der Zitadelle Kairos das Niltal hinab: die Sphinx und die Große Pyramide von Gizeh, die Stufenpyramide des Djoser in Sakkara, die Rote und die Knickpyramide von Dahschur und die eingestürzte Pyramide von Meidum: wie die Ägypter Pyramiden bauen lernten."
+  },
+  "ru": {
+   "title": "Пирамиды Египта: от Каира до Медума",
+   "summary": "От каирской Цитадели вниз по долине Нила: Сфинкс и пирамида Хеопса в Гизе, ступенчатая пирамида Джосера в Саккаре, Розовая и Ломаная пирамиды в Дахшуре и обрушившаяся пирамида в Медуме: как египтяне научились строить пирамиды."
+  },
+  "zh": {
+   "title": "埃及金字塔：从开罗到美杜姆",
+   "summary": "从开罗城堡沿尼罗河谷南下：吉萨的狮身人面像和大金字塔、萨卡拉的左塞尔阶梯金字塔、达赫舒尔的红色金字塔和弯曲金字塔，以及坍塌的美杜姆金字塔：看古埃及人如何学会建造金字塔。"
+  },
+  "hi": {
+   "title": "मिस्र के पिरामिड: काहिरा से मैदूम तक",
+   "summary": "काहिरा के क़िले से नील घाटी में नीचे की ओर: गीज़ा का स्फ़िंक्स और महान पिरामिड, सक्कारा में जोसेर का सीढ़ीदार पिरामिड, दहशूर के लाल और मुड़े पिरामिड, और मैदूम का ढहा पिरामिड: मिस्रियों ने पिरामिड बनाना कैसे सीखा।"
+  },
+  "ar": {
+   "title": "أهرامات مصر: من القاهرة إلى ميدوم",
+   "summary": "من قلعة القاهرة جنوبًا في وادي النيل: أبو الهول والهرم الأكبر في الجيزة، وهرم زوسر المدرّج في سقارة، والهرمان الأحمر والمنحني في دهشور، وهرم ميدوم المنهار: كيف تعلّم المصريون بناء الأهرامات."
+  }
+ },
+ "start": {
+  "lat": 30.0492,
+  "lon": 31.3062,
+  "alt": 500,
+  "heading": 243
+ },
+ "stops": [
+  {
+   "qid": "Q652046",
+   "lat": 30.0289,
+   "lon": 31.25983,
+   "type": "landmark",
+   "note": {
+    "en": "Muhammad Ali built this Ottoman-style mosque on the Citadel from 1830 to 1848; its courtyard clock was a gift from the king of France, who received the Luxor obelisk now in Paris.",
+    "es": "Mehmet Alí levantó esta mezquita de estilo otomano en la Ciudadela entre 1830 y 1848; el reloj del patio fue un regalo del rey de Francia, que recibió el obelisco de Luxor que hoy está en París.",
+    "fr": "Méhémet Ali bâtit cette mosquée de style ottoman sur la Citadelle de 1830 à 1848 ; l’horloge de sa cour fut un cadeau du roi des Français, qui reçut l’obélisque de Louxor aujourd’hui à Paris.",
+    "pt": "Mehmet Ali ergueu esta mesquita de estilo otomano na Cidadela entre 1830 e 1848; o relógio do pátio foi uma oferta do rei de França, que recebeu o obelisco de Luxor hoje em Paris.",
+    "it": "Mehmet Ali costruì questa moschea in stile ottomano sulla Cittadella tra il 1830 e il 1848; l’orologio del cortile fu un dono del re di Francia, che ricevette l’obelisco di Luxor oggi a Parigi.",
+    "de": "Muhammad Ali baute diese Moschee im osmanischen Stil von 1830 bis 1848 auf der Zitadelle; die Uhr im Hof schenkte der König von Frankreich, der dafür den Obelisken von Luxor erhielt, der heute in Paris steht.",
+    "ru": "Мухаммед Али построил эту мечеть в османском стиле на Цитадели в 1830–1848 годах; часы во дворе подарил король Франции, получивший Луксорский обелиск, что стоит теперь в Париже.",
+    "zh": "穆罕默德·阿里于1830至1848年在城堡上建造了这座奥斯曼风格的清真寺；庭院里的钟是法国国王送的礼物，法国则得到了如今立在巴黎的卢克索方尖碑。",
+    "hi": "मुहम्मद अली ने 1830 से 1848 के बीच क़िले पर उस्मानी शैली की यह मस्जिद बनवाई; इसके आँगन की घड़ी फ़्रांस के राजा का उपहार थी, जिन्हें बदले में लक्सर का स्तंभ मिला जो अब पेरिस में है।",
+    "ar": "بنى محمد علي هذا المسجد على الطراز العثماني فوق القلعة بين 1830 و1848؛ وساعة صحنه هدية من ملك فرنسا الذي حصل على مسلّة الأقصر القائمة اليوم في باريس."
+   }
+  },
+  {
+   "qid": "Q130958",
+   "lat": 29.97527,
+   "lon": 31.13768,
+   "type": "landmark",
+   "note": {
+    "en": "Carved straight out of the bedrock, the Sphinx is 73 metres long and 20 metres high; for most of its history the desert sand buried it up to the shoulders.",
+    "es": "Tallada directamente en la roca, la Esfinge mide 73 metros de largo y 20 de alto; durante buena parte de su historia la arena del desierto la enterró hasta los hombros.",
+    "fr": "Taillé à même la roche, le Sphinx mesure 73 mètres de long et 20 de haut ; pendant une grande partie de son histoire, le sable du désert l’a enfoui jusqu’aux épaules.",
+    "pt": "Esculpida diretamente na rocha, a Esfinge mede 73 metros de comprimento e 20 de altura; durante grande parte da sua história a areia do deserto enterrou-a até aos ombros.",
+    "it": "Scolpita direttamente nella roccia, la Sfinge è lunga 73 metri e alta 20; per gran parte della sua storia la sabbia del deserto l’ha sepolta fino alle spalle.",
+    "de": "Direkt aus dem Fels gehauen, ist die Sphinx 73 Meter lang und 20 Meter hoch; die meiste Zeit ihrer Geschichte lag sie bis zu den Schultern im Wüstensand.",
+    "ru": "Высеченный прямо в скале, Сфинкс имеет 73 метра в длину и 20 в высоту; большую часть его истории песок пустыни засыпал его по плечи.",
+    "zh": "狮身人面像直接在基岩上雕成，长73米、高20米；在它历史的大部分时间里，沙漠的黄沙一直埋到它的肩膀。",
+    "hi": "सीधे चट्टान को काटकर बना स्फ़िंक्स 73 मीटर लंबा और 20 मीटर ऊँचा है; अपने इतिहास के ज़्यादातर समय रेगिस्तान की रेत ने इसे कंधों तक ढके रखा।",
+    "ar": "نُحت أبو الهول مباشرة في الصخر، وطوله 73 مترًا وارتفاعه 20 مترًا؛ وطوال معظم تاريخه دفنته رمال الصحراء حتى كتفيه."
+   }
+  },
+  {
+   "qid": "Q37200",
+   "lat": 29.97917,
+   "lon": 31.13421,
+   "type": "landmark",
+   "note": {
+    "en": "Built for the pharaoh Khufu around 2560 BC, at 146 metres it was the tallest structure made by people for almost 4,000 years, and it is the only Wonder of the Ancient World still standing.",
+    "es": "Construida para el faraón Keops hacia el 2560 a. C., con 146 metros fue la obra humana más alta durante casi 4000 años, y es la única maravilla del mundo antiguo que sigue en pie.",
+    "fr": "Bâtie pour le pharaon Khéops vers 2560 av. J.-C., elle fut avec 146 mètres la plus haute construction humaine pendant près de 4 000 ans, et c’est la seule merveille du monde antique encore debout.",
+    "pt": "Construída para o faraó Quéops por volta de 2560 a. C., com 146 metros foi a obra humana mais alta durante quase 4000 anos, e é a única maravilha do mundo antigo ainda de pé.",
+    "it": "Costruita per il faraone Cheope verso il 2560 a.C., con 146 metri fu la costruzione umana più alta per quasi 4000 anni, ed è l’unica meraviglia del mondo antico ancora in piedi.",
+    "de": "Um 2560 v. Chr. für den Pharao Cheops gebaut, war sie mit 146 Metern fast 4000 Jahre lang das höchste Bauwerk der Menschen und ist das einzige noch stehende Weltwunder der Antike.",
+    "ru": "Построенная для фараона Хеопса около 2560 года до н. э., со своими 146 метрами она почти 4000 лет оставалась самым высоким сооружением человека и это единственное сохранившееся чудо света древности.",
+    "zh": "大金字塔约于公元前2560年为法老胡夫而建，146米的高度让它在近4000年里都是人类建造的最高建筑，也是古代世界七大奇迹中唯一留存至今的。",
+    "hi": "लगभग 2560 ईसा पूर्व फ़राओ ख़ूफ़ू के लिए बना यह पिरामिड 146 मीटर के साथ लगभग 4,000 वर्ष तक मनुष्य की बनाई सबसे ऊँची संरचना रहा, और प्राचीन विश्व के अजूबों में बस यही आज खड़ा है।",
+    "ar": "بُني للفرعون خوفو نحو 2560 قبل الميلاد، وبارتفاع 146 مترًا ظل أعلى بناء صنعه البشر قرابة 4000 عام، وهو العجيبة الوحيدة الباقية من عجائب الدنيا القديمة."
+   }
+  },
+  {
+   "qid": "Q192418",
+   "lat": 29.87121,
+   "lon": 31.21659,
+   "type": "landmark",
+   "note": {
+    "en": "The architect Imhotep stacked six steps of stone for the pharaoh Djoser around 2670 BC: it is the first pyramid and the oldest great stone building in the world.",
+    "es": "El arquitecto Imhotep apiló seis escalones de piedra para el faraón Zoser hacia el 2670 a. C.: es la primera pirámide y el gran edificio de piedra más antiguo del mundo.",
+    "fr": "L’architecte Imhotep empila six degrés de pierre pour le pharaon Djéser vers 2670 av. J.-C. : c’est la première pyramide et le plus ancien grand édifice de pierre du monde.",
+    "pt": "O arquiteto Imhotep empilhou seis degraus de pedra para o faraó Djoser por volta de 2670 a. C.: é a primeira pirâmide e o grande edifício de pedra mais antigo do mundo.",
+    "it": "L’architetto Imhotep sovrappose sei gradoni di pietra per il faraone Djoser verso il 2670 a.C.: è la prima piramide e il più antico grande edificio in pietra del mondo.",
+    "de": "Der Baumeister Imhotep stapelte um 2670 v. Chr. für den Pharao Djoser sechs Stufen aus Stein: die erste Pyramide und der älteste große Steinbau der Welt.",
+    "ru": "Около 2670 года до н. э. зодчий Имхотеп поставил для фараона Джосера шесть каменных ступеней: это первая пирамида и древнейшее большое каменное здание в мире.",
+    "zh": "约公元前2670年，建筑师伊姆霍特普为法老左塞尔叠起六层石阶：这是第一座金字塔，也是世界上最古老的大型石造建筑。",
+    "hi": "लगभग 2670 ईसा पूर्व वास्तुकार इम्होतेप ने फ़राओ जोसेर के लिए पत्थर की छह सीढ़ियाँ एक के ऊपर एक रखीं: यह पहला पिरामिड और दुनिया की सबसे पुरानी बड़ी पत्थर की इमारत है।",
+    "ar": "رصّ المهندس إمحوتب ست درجات من الحجر للفرعون زوسر نحو 2670 قبل الميلاد: إنه أول هرم وأقدم مبنى حجري ضخم في العالم."
+   }
+  },
+  {
+   "qid": "Q135332",
+   "lat": 29.80855,
+   "lon": 31.20624,
+   "type": "landmark",
+   "note": {
+    "en": "Built for Sneferu, Khufu's father, it is the first true pyramid with smooth sides that worked; it takes its name from the reddish colour of its stone.",
+    "es": "Construida para Snefru, padre de Keops, es la primera pirámide verdadera de caras lisas que salió bien; su nombre viene del tono rojizo de su piedra.",
+    "fr": "Bâtie pour Snéfrou, père de Khéops, c’est la première vraie pyramide à faces lisses réussie ; elle doit son nom à la teinte rougeâtre de sa pierre.",
+    "pt": "Construída para Seneferu, pai de Quéops, é a primeira pirâmide verdadeira de faces lisas que resultou; o nome vem do tom avermelhado da sua pedra.",
+    "it": "Costruita per Snefru, padre di Cheope, è la prima vera piramide a facce lisce riuscita; il nome viene dal colore rossiccio della sua pietra.",
+    "de": "Für Snofru, den Vater des Cheops, gebaut, ist sie die erste gelungene echte Pyramide mit glatten Seiten; ihren Namen hat sie vom rötlichen Ton ihres Steins.",
+    "ru": "Построенная для Снофру, отца Хеопса, это первая удачная настоящая пирамида с гладкими гранями; своё название она получила за красноватый цвет камня.",
+    "zh": "红色金字塔是为胡夫的父亲斯尼夫鲁建造的，是第一座成功建成的光滑侧面真正金字塔；它因石块的红色调而得名。",
+    "hi": "ख़ूफ़ू के पिता स्नेफ़्रू के लिए बना यह पहला सफल सच्चा पिरामिड है, जिसकी सतहें चिकनी हैं; इसका नाम इसके पत्थर के लाल रंग से पड़ा।",
+    "ar": "بُني لسنفرو، والد خوفو، وهو أول هرم حقيقي ناجح بأوجه ملساء؛ وقد اكتسب اسمه من اللون المائل إلى الحمرة لحجارته."
+   }
+  },
+  {
+   "qid": "Q459608",
+   "lat": 29.79024,
+   "lon": 31.20947,
+   "type": "landmark",
+   "note": {
+    "en": "Also built for Sneferu: halfway up its builders made the slope gentler, perhaps because it was cracking, which gave it its bend; much of its smooth casing is still in place.",
+    "es": "También es de Snefru: a media altura sus constructores suavizaron la pendiente, quizá porque se agrietaba, y de ahí su codo; aún conserva gran parte de su revestimiento liso.",
+    "fr": "Bâtie elle aussi pour Snéfrou : à mi-hauteur, les bâtisseurs adoucirent la pente, peut-être parce qu’elle se fissurait, d’où sa cassure ; elle garde une grande partie de son revêtement lisse.",
+    "pt": "Também é de Seneferu: a meia altura os construtores suavizaram a inclinação, talvez porque estava a rachar, e daí a sua curva; ainda conserva grande parte do revestimento liso.",
+    "it": "Anche questa è di Snefru: a metà altezza i costruttori addolcirono la pendenza, forse perché si stava crepando, da cui la sua piega; conserva ancora gran parte del rivestimento liscio.",
+    "de": "Auch sie wurde für Snofru gebaut: Auf halber Höhe flachten die Baumeister die Neigung ab, vielleicht weil sie Risse bekam, daher der Knick; ein Großteil ihrer glatten Verkleidung ist noch erhalten.",
+    "ru": "Её тоже построили для Снофру: на середине высоты строители уменьшили наклон, возможно из-за трещин, отсюда излом; на ней ещё сохранилась большая часть гладкой облицовки.",
+    "zh": "它同样是为斯尼夫鲁建造的：建到一半时工匠把坡度放缓，也许是因为出现了裂缝，于是有了这个弯折；它的光滑外壳大部分仍然保留着。",
+    "hi": "यह भी स्नेफ़्रू के लिए बना: आधी ऊँचाई पर निर्माताओं ने ढलान कम कर दी, शायद दरारें पड़ने के कारण, इसीलिए इसमें मोड़ है; इसकी चिकनी परत का बड़ा हिस्सा अब भी बचा है।",
+    "ar": "بُني هو أيضًا لسنفرو: في منتصف ارتفاعه خفّف البنّاؤون الميل، ربما لأنه بدأ يتشقق، ومن هنا انحناؤه؛ وما زال يحتفظ بجزء كبير من كسوته الملساء."
+   }
+  },
+  {
+   "qid": "Q13444093",
+   "lat": 29.38837,
+   "lon": 31.15713,
+   "type": "landmark",
+   "note": {
+    "en": "Its outer casing slid down long ago, leaving a tower of steep steps standing on a hill of rubble; locals call it the false pyramid.",
+    "es": "Su revestimiento exterior se desplomó hace mucho y dejó una torre de escalones empinados sobre una colina de escombros; los lugareños la llaman la pirámide falsa.",
+    "fr": "Son revêtement extérieur a glissé il y a longtemps, laissant une tour à gradins abrupts sur une colline de décombres ; les habitants l’appellent la fausse pyramide.",
+    "pt": "O seu revestimento exterior desabou há muito, deixando uma torre de degraus íngremes sobre uma colina de escombros; os habitantes chamam-lhe a falsa pirâmide.",
+    "it": "Il suo rivestimento esterno è franato tanto tempo fa, lasciando una torre di gradoni ripidi su una collina di macerie; la gente del posto la chiama la falsa piramide.",
+    "de": "Ihre äußere Verkleidung rutschte vor langer Zeit ab und ließ einen Turm aus steilen Stufen auf einem Schutthügel zurück; die Einheimischen nennen sie die falsche Pyramide.",
+    "ru": "Её внешняя облицовка давно обрушилась, оставив башню из крутых ступеней на холме из обломков; местные жители называют её ложной пирамидой.",
+    "zh": "它的外层很久以前就滑落了，只剩一座陡峭的阶梯塔立在碎石堆成的小山上；当地人称它为「假金字塔」。",
+    "hi": "इसकी बाहरी परत बहुत पहले खिसक गई, और मलबे के टीले पर खड़ी खड़ी सीढ़ियों वाली एक मीनार बची रह गई; स्थानीय लोग इसे नक़ली पिरामिड कहते हैं।",
+    "ar": "انهارت كسوته الخارجية منذ زمن بعيد، فبقي برج من درجات شديدة الانحدار فوق تلّ من الركام؛ ويسميه أهل المنطقة الهرم الكذّاب."
+   }
+  }
+ ]
+}
