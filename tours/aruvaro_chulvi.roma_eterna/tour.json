@@ -1,0 +1,188 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "roma_eterna",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "ancient",
+ "i18n": {
+  "en": {
+   "title": "Eternal Rome",
+   "summary": "From St Peter's to the Colosseum across the heart of Rome: Hadrian's tomb turned papal fortress, the Pantheon and its dome, the Trevi Fountain, the white Vittoriano and the Arch of Constantine."
+  },
+  "es": {
+   "title": "Roma eterna",
+   "summary": "De San Pedro al Coliseo por el corazón de Roma: la tumba de Adriano convertida en fortaleza de los papas, el Panteón y su cúpula, la Fontana di Trevi, el blanco Vittoriano y el Arco de Constantino."
+  },
+  "fr": {
+   "title": "Rome éternelle",
+   "summary": "De Saint-Pierre au Colisée à travers le cœur de Rome : le tombeau d’Hadrien devenu forteresse des papes, le Panthéon et sa coupole, la fontaine de Trevi, le blanc Vittoriano et l’arc de Constantin."
+  },
+  "pt": {
+   "title": "Roma eterna",
+   "summary": "De São Pedro ao Coliseu pelo coração de Roma: o túmulo de Adriano transformado em fortaleza dos papas, o Panteão e a sua cúpula, a Fontana di Trevi, o branco Vittoriano e o Arco de Constantino."
+  },
+  "it": {
+   "title": "Roma eterna",
+   "summary": "Da San Pietro al Colosseo attraverso il cuore di Roma: la tomba di Adriano diventata fortezza dei papi, il Pantheon e la sua cupola, la Fontana di Trevi, il bianco Vittoriano e l’Arco di Costantino."
+  },
+  "de": {
+   "title": "Ewiges Rom",
+   "summary": "Vom Petersdom zum Kolosseum durch das Herz Roms: Hadrians Grabmal als päpstliche Festung, das Pantheon und seine Kuppel, der Trevi-Brunnen, das weiße Vittoriano und der Konstantinsbogen."
+  },
+  "ru": {
+   "title": "Вечный Рим",
+   "summary": "От собора Святого Петра к Колизею через сердце Рима: гробница Адриана, ставшая крепостью пап, Пантеон с его куполом, фонтан Треви, белый Витториано и арка Константина."
+  },
+  "zh": {
+   "title": "永恒之城罗马",
+   "summary": "从圣彼得大教堂飞越罗马中心到斗兽场：变成教宗要塞的哈德良陵墓、万神殿和它的穹顶、特雷维喷泉、洁白的维托里亚诺纪念堂和君士坦丁凯旋门。"
+  },
+  "hi": {
+   "title": "शाश्वत रोम",
+   "summary": "संत पीटर से कोलोसियम तक रोम के दिल से होकर: हाद्रियान का मक़बरा जो पोपों का क़िला बना, पैंथियन और उसका गुंबद, त्रेवी फव्वारा, सफ़ेद वित्तोरियानो और कॉन्स्टेंटाइन का तोरण।"
+  },
+  "ar": {
+   "title": "روما الخالدة",
+   "summary": "من كاتدرائية القديس بطرس إلى الكولوسيوم عبر قلب روما: ضريح هادريان الذي صار حصنًا للبابوات، والبانثيون وقبّته، ونافورة تريفي، والفيتوريانو الأبيض، وقوس قسطنطين."
+  }
+ },
+ "start": {
+  "lat": 41.8981,
+  "lon": 12.3933,
+  "alt": 500,
+  "heading": 85
+ },
+ "stops": [
+  {
+   "qid": "Q12512",
+   "lat": 41.90217,
+   "lon": 12.45338,
+   "type": "landmark",
+   "note": {
+    "en": "The largest church in the world inside; it took 120 years, from 1506 to 1626, with Bramante, Michelangelo, who designed the dome, and Maderno; Bernini's colonnades embrace the square.",
+    "es": "Es la iglesia más grande del mundo por dentro; se tardó 120 años, de 1506 a 1626, con Bramante, Miguel Ángel, autor de la cúpula, y Maderno; las columnatas de Bernini abrazan la plaza.",
+    "fr": "La plus grande église du monde à l’intérieur ; il fallut 120 ans, de 1506 à 1626, avec Bramante, Michel-Ange, auteur de la coupole, et Maderno ; les colonnades du Bernin embrassent la place.",
+    "pt": "É a maior igreja do mundo por dentro; levou 120 anos, de 1506 a 1626, com Bramante, Miguel Ângelo, autor da cúpula, e Maderno; as colunatas de Bernini abraçam a praça.",
+    "it": "È la chiesa più grande del mondo all’interno; ci vollero 120 anni, dal 1506 al 1626, con Bramante, Michelangelo, autore della cupola, e Maderno; i colonnati del Bernini abbracciano la piazza.",
+    "de": "Die innen größte Kirche der Welt; der Bau dauerte 120 Jahre, von 1506 bis 1626, mit Bramante, Michelangelo, der die Kuppel entwarf, und Maderno; Berninis Kolonnaden umarmen den Platz.",
+    "ru": "Это самая большая по внутреннему объёму церковь мира; её строили 120 лет, с 1506 по 1626 год, Браманте, Микеланджело, автор купола, и Мадерно; колоннады Бернини обнимают площадь.",
+    "zh": "这是内部空间世界最大的教堂；从1506年到1626年整整建了120年，参与者有布拉曼特、设计穹顶的米开朗琪罗和马代尔诺；贝尔尼尼的柱廊像双臂一样环抱广场。",
+    "hi": "भीतर से यह दुनिया का सबसे बड़ा गिरजाघर है; 1506 से 1626 तक इसे बनने में 120 साल लगे, ब्रामांते, गुंबद बनाने वाले माइकलएंजेलो और मादेर्नो के हाथों; बेर्नीनी के स्तंभ-वीथियाँ चौक को बाँहों में भरती हैं।",
+    "ar": "أكبر كنيسة في العالم من الداخل؛ استغرق بناؤها 120 عامًا من 1506 إلى 1626 على يد برامانتي ومايكل أنجلو مصمم القبة وماديرنو؛ وتحتضن أروقة برنيني الساحة."
+   }
+  },
+  {
+   "qid": "Q486382",
+   "lat": 41.90304,
+   "lon": 12.46636,
+   "type": "landmark",
+   "note": {
+    "en": "Emperor Hadrian built it as his tomb in 134–139; the popes turned it into a fortress joined to the Vatican by a raised corridor, and it was once the tallest building in Rome.",
+    "es": "El emperador Adriano lo construyó como su tumba en 134–139; los papas lo convirtieron en fortaleza unida al Vaticano por un pasadizo elevado, y fue el edificio más alto de Roma.",
+    "fr": "L’empereur Hadrien le bâtit comme tombeau en 134–139 ; les papes en firent une forteresse reliée au Vatican par un passage surélevé, et ce fut jadis le plus haut édifice de Rome.",
+    "pt": "O imperador Adriano construiu-o como seu túmulo em 134–139; os papas transformaram-no numa fortaleza ligada ao Vaticano por uma passagem elevada, e foi o edifício mais alto de Roma.",
+    "it": "L’imperatore Adriano lo costruì come sua tomba nel 134–139; i papi ne fecero una fortezza collegata al Vaticano da un passaggio sopraelevato, e fu un tempo l’edificio più alto di Roma.",
+    "de": "Kaiser Hadrian ließ es 134–139 als sein Grabmal bauen; die Päpste machten daraus eine Festung, die ein erhöhter Gang mit dem Vatikan verbindet, und es war einst das höchste Gebäude Roms.",
+    "ru": "Император Адриан построил его как свою гробницу в 134–139 годах; папы превратили его в крепость, соединённую с Ватиканом надземным переходом, и когда-то это было самое высокое здание Рима.",
+    "zh": "哈德良皇帝在134至139年把它建为自己的陵墓；后来教宗把它改成要塞，用一条高架通道连到梵蒂冈，它曾是罗马最高的建筑。",
+    "hi": "सम्राट हाद्रियान ने इसे 134–139 में अपने मक़बरे के रूप में बनवाया; पोपों ने इसे एक ऊँचे गलियारे से वेटिकन से जुड़ा क़िला बना दिया, और कभी यह रोम की सबसे ऊँची इमारत थी।",
+    "ar": "بناه الإمبراطور هادريان ضريحًا له في 134–139؛ وحوّله البابوات إلى حصن يصله بالفاتيكان ممر مرتفع، وكان يومًا أعلى مبنى في روما."
+   }
+  },
+  {
+   "qid": "Q99309",
+   "lat": 41.89856,
+   "lon": 12.47683,
+   "type": "landmark",
+   "note": {
+    "en": "Rebuilt under Hadrian around AD 126, its dome of unreinforced concrete, 43 metres across, is still the largest of its kind in the world; light enters only through the round opening at the top.",
+    "es": "Reconstruido con Adriano hacia el año 126, su cúpula de hormigón sin armar, de 43 metros, sigue siendo la mayor de su clase del mundo; la luz solo entra por el óculo de arriba.",
+    "fr": "Reconstruit sous Hadrien vers 126, sa coupole de béton non armé, large de 43 mètres, reste la plus grande de ce type au monde ; la lumière n’entre que par l’oculus du sommet.",
+    "pt": "Reconstruído com Adriano por volta do ano 126, a sua cúpula de betão sem armadura, com 43 metros, continua a ser a maior do seu tipo no mundo; a luz só entra pelo óculo do topo.",
+    "it": "Ricostruito sotto Adriano verso il 126, la sua cupola in calcestruzzo non armato, larga 43 metri, è ancora la più grande del suo genere al mondo; la luce entra solo dall’oculo in cima.",
+    "de": "Unter Hadrian um 126 neu errichtet; seine Kuppel aus unbewehrtem Beton, 43 Meter weit, ist bis heute die größte ihrer Art auf der Welt; Licht fällt nur durch die runde Öffnung oben.",
+    "ru": "Перестроенный при Адриане около 126 года, он перекрыт куполом из неармированного бетона диаметром 43 метра — до сих пор крупнейшим такого рода в мире; свет проникает лишь через круглое отверстие наверху.",
+    "zh": "它约在公元126年于哈德良时期重建，直径43米的无钢筋混凝土穹顶至今仍是世界上同类穹顶中最大的；光线只从顶上的圆洞照进来。",
+    "hi": "हाद्रियान के समय लगभग 126 ईस्वी में दोबारा बना; बिना सरियों वाले कंक्रीट का इसका 43 मीटर चौड़ा गुंबद आज भी दुनिया में अपनी तरह का सबसे बड़ा है; रोशनी केवल ऊपर के गोल छेद से आती है।",
+    "ar": "أُعيد بناؤه في عهد هادريان نحو عام 126، وقبّته من الخرسانة غير المسلّحة بقطر 43 مترًا ما زالت الأكبر من نوعها في العالم؛ ولا يدخل الضوء إلا من الفتحة المستديرة في أعلاها."
+   }
+  },
+  {
+   "qid": "Q185382",
+   "lat": 41.90095,
+   "lon": 12.48332,
+   "type": "landmark",
+   "note": {
+    "en": "The largest Baroque fountain in the world, 26 metres high and 49 wide, finished in 1762 at the end of the Aqua Virgo aqueduct of 19 BC; tradition says a coin thrown in brings you back to Rome.",
+    "es": "La mayor fuente barroca del mundo, de 26 metros de alto y 49 de ancho, terminada en 1762 al final del acueducto del Aqua Virgo, del 19 a. C.; la tradición dice que una moneda lanzada te hace volver a Roma.",
+    "fr": "La plus grande fontaine baroque du monde, haute de 26 mètres et large de 49, achevée en 1762 au bout de l’aqueduc de l’Aqua Virgo de 19 av. J.-C. ; selon la tradition, une pièce jetée fait revenir à Rome.",
+    "pt": "A maior fonte barroca do mundo, com 26 metros de altura e 49 de largura, terminada em 1762 no fim do aqueduto do Aqua Virgo, de 19 a. C.; a tradição diz que uma moeda atirada faz voltar a Roma.",
+    "it": "La più grande fontana barocca del mondo, alta 26 metri e larga 49, terminata nel 1762 alla fine dell’acquedotto dell’Aqua Virgo del 19 a.C.; la tradizione dice che una moneta lanciata fa tornare a Roma.",
+    "de": "Der größte Barockbrunnen der Welt, 26 Meter hoch und 49 breit, 1762 vollendet am Ende des Aquädukts Aqua Virgo von 19 v. Chr.; der Brauch sagt, eine hineingeworfene Münze bringt einen nach Rom zurück.",
+    "ru": "Крупнейший барочный фонтан мира, 26 метров в высоту и 49 в ширину, достроен в 1762 году в конце акведука Аква Вирго 19 года до н. э.; по поверью, брошенная монета вернёт вас в Рим.",
+    "zh": "世界上最大的巴洛克喷泉，高26米、宽49米，1762年建成于公元前19年处女水道的终点；传说往里扔一枚硬币就能再回罗马。",
+    "hi": "दुनिया का सबसे बड़ा बारोक फव्वारा, 26 मीटर ऊँचा और 49 मीटर चौड़ा, 1762 में 19 ईसा पूर्व की आक्वा विर्गो जलसेतु के अंत में पूरा हुआ; परंपरा है कि इसमें सिक्का फेंकने वाला रोम लौटता है।",
+    "ar": "أكبر نافورة باروكية في العالم، ارتفاعها 26 مترًا وعرضها 49، اكتملت عام 1762 عند نهاية قناة أكوا فيرغو التي تعود إلى 19 قبل الميلاد؛ وتقول العادة إن قطعة نقد تُلقى فيها تعيدك إلى روما."
+   }
+  },
+  {
+   "qid": "Q506234",
+   "lat": 41.89463,
+   "lon": 12.48304,
+   "type": "landmark",
+   "note": {
+    "en": "Built from 1885 to 1935 for Victor Emmanuel II, the first king of united Italy, in white marble; it holds the Tomb of the Unknown Soldier, and Romans nicknamed it the typewriter.",
+    "es": "Se levantó de 1885 a 1935 en honor de Víctor Manuel II, primer rey de la Italia unida, en mármol blanco; guarda la tumba del Soldado Desconocido y los romanos lo apodan la máquina de escribir.",
+    "fr": "Élevé de 1885 à 1935 en marbre blanc pour Victor-Emmanuel II, premier roi de l’Italie unie, il abrite la tombe du Soldat inconnu, et les Romains le surnomment la machine à écrire.",
+    "pt": "Ergueu-se de 1885 a 1935 em honra de Vítor Emanuel II, primeiro rei da Itália unida, em mármore branco; guarda o túmulo do Soldado Desconhecido e os romanos chamam-lhe a máquina de escrever.",
+    "it": "Costruito dal 1885 al 1935 in marmo bianco per Vittorio Emanuele II, primo re dell’Italia unita, custodisce la tomba del Milite Ignoto, e i romani lo chiamano la macchina da scrivere.",
+    "de": "Von 1885 bis 1935 aus weißem Marmor für Viktor Emanuel II., den ersten König des geeinten Italien, errichtet; es birgt das Grab des Unbekannten Soldaten, und die Römer nennen es die Schreibmaschine.",
+    "ru": "Возведён в 1885–1935 годах из белого мрамора в честь Виктора Эммануила II, первого короля объединённой Италии; здесь могила Неизвестного солдата, а римляне прозвали его «пишущей машинкой».",
+    "zh": "这座白色大理石纪念堂于1885至1935年为统一后意大利的首位国王维托里奥·埃马努埃莱二世而建；里面有无名烈士墓，罗马人戏称它为「打字机」。",
+    "hi": "एकीकृत इटली के पहले राजा विक्टर इमैनुएल द्वितीय के सम्मान में 1885 से 1935 तक सफ़ेद संगमरमर से बना; इसमें अज्ञात सैनिक की समाधि है, और रोम के लोग इसे 'टाइपराइटर' कहते हैं।",
+    "ar": "شُيّد بين 1885 و1935 من الرخام الأبيض تكريمًا لفيكتور إيمانويل الثاني، أول ملك لإيطاليا الموحّدة؛ ويضم قبر الجندي المجهول، ويلقّبه الرومان بالآلة الكاتبة."
+   }
+  },
+  {
+   "qid": "Q5786",
+   "lat": 41.88976,
+   "lon": 12.49067,
+   "type": "landmark",
+   "note": {
+    "en": "The largest Roman triumphal arch, 21 metres high, dedicated in 315 for Constantine's victory at the Milvian Bridge; much of its sculpture was taken from older monuments.",
+    "es": "El mayor arco de triunfo romano, de 21 metros, dedicado en 315 por la victoria de Constantino en el puente Milvio; buena parte de sus esculturas se tomó de monumentos más antiguos.",
+    "fr": "Le plus grand arc de triomphe romain, haut de 21 mètres, dédié en 315 à la victoire de Constantin au pont Milvius ; une grande partie de ses sculptures fut prise à des monuments plus anciens.",
+    "pt": "O maior arco de triunfo romano, com 21 metros, dedicado em 315 à vitória de Constantino na ponte Mílvia; boa parte das suas esculturas foi retirada de monumentos mais antigos.",
+    "it": "Il più grande arco trionfale romano, alto 21 metri, dedicato nel 315 alla vittoria di Costantino a Ponte Milvio; buona parte delle sue sculture fu presa da monumenti più antichi.",
+    "de": "Der größte römische Triumphbogen, 21 Meter hoch, 315 für Konstantins Sieg an der Milvischen Brücke geweiht; viele seiner Skulpturen stammen von älteren Monumenten.",
+    "ru": "Крупнейшая римская триумфальная арка высотой 21 метр, посвящённая в 315 году победе Константина у Мульвиева моста; многие её скульптуры взяты с более древних памятников.",
+    "zh": "这是最大的罗马凯旋门，高21米，于315年为纪念君士坦丁在米尔维安桥的胜利而建；它的许多雕刻是从更古老的纪念碑上拆来的。",
+    "hi": "सबसे बड़ा रोमन विजय तोरण, 21 मीटर ऊँचा, 315 में मिल्वियन पुल पर कॉन्स्टेंटाइन की जीत की याद में समर्पित; इसकी बहुत-सी मूर्तियाँ पुराने स्मारकों से ली गई थीं।",
+    "ar": "أكبر قوس نصر روماني، ارتفاعه 21 مترًا، كُرّس عام 315 لانتصار قسطنطين عند جسر ميلفيو؛ وكثير من منحوتاته أُخذ من نصب أقدم."
+   }
+  },
+  {
+   "qid": "Q10285",
+   "lat": 41.89025,
+   "lon": 12.49232,
+   "type": "landmark",
+   "note": {
+    "en": "Begun under Vespasian in AD 72 and opened by Titus in 80, it is the largest amphitheatre ever built; some 50,000 spectators watched gladiators and wild beasts here.",
+    "es": "Empezado con Vespasiano en el año 72 e inaugurado por Tito en el 80, es el mayor anfiteatro jamás construido; unos 50 000 espectadores veían aquí gladiadores y fieras.",
+    "fr": "Commencé sous Vespasien en 72 et inauguré par Titus en 80, c’est le plus grand amphithéâtre jamais construit ; quelque 50 000 spectateurs y regardaient gladiateurs et fauves.",
+    "pt": "Começado com Vespasiano no ano 72 e inaugurado por Tito em 80, é o maior anfiteatro alguma vez construído; uns 50 000 espectadores viam aqui gladiadores e feras.",
+    "it": "Iniziato sotto Vespasiano nel 72 e inaugurato da Tito nell’80, è il più grande anfiteatro mai costruito; circa 50 000 spettatori vi guardavano gladiatori e belve.",
+    "de": "Unter Vespasian im Jahr 72 begonnen und 80 von Titus eröffnet, ist es das größte je gebaute Amphitheater; rund 50 000 Zuschauer sahen hier Gladiatoren und wilde Tiere.",
+    "ru": "Начатый при Веспасиане в 72 году и открытый Титом в 80-м, это крупнейший амфитеатр из когда-либо построенных; около 50 000 зрителей смотрели здесь бои гладиаторов и зверей.",
+    "zh": "斗兽场于公元72年韦斯巴芗在位时动工，80年由提图斯启用，是有史以来最大的圆形剧场；约5万名观众曾在这里观看角斗士和猛兽搏斗。",
+    "hi": "सम्राट वेस्पासियन के समय 72 ईस्वी में शुरू और 80 में तीतुस द्वारा खोला गया यह अब तक का सबसे बड़ा अखाड़ा है; यहाँ लगभग 50,000 दर्शक ग्लैडिएटरों और जंगली जानवरों के खेल देखते थे।",
+    "ar": "بدأ بناؤه في عهد فسبازيان عام 72 وافتتحه تيتوس عام 80، وهو أكبر مدرّج شُيّد على الإطلاق؛ وكان نحو 50 ألف متفرج يشاهدون فيه المجالدين والوحوش."
+   }
+  }
+ ]
+}
