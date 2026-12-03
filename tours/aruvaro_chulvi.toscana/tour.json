@@ -1,0 +1,188 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "toscana",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "art",
+  "history"
+ ],
+ "era": "medieval",
+ "i18n": {
+  "en": {
+   "title": "Tuscany: Pisa, Florence, San Gimignano and Siena",
+   "summary": "From the Leaning Tower of Pisa to the Piazza del Campo: Brunelleschi's dome, the Palazzo Vecchio, the shops of the Ponte Vecchio, the towers of San Gimignano and the striped cathedral of Siena."
+  },
+  "es": {
+   "title": "Toscana: Pisa, Florencia, San Gimignano y Siena",
+   "summary": "De la Torre inclinada de Pisa a la Piazza del Campo: la cúpula de Brunelleschi, el Palazzo Vecchio, las tiendas del Ponte Vecchio, las torres de San Gimignano y la catedral a rayas de Siena."
+  },
+  "fr": {
+   "title": "Toscane : Pise, Florence, San Gimignano et Sienne",
+   "summary": "De la tour penchée de Pise à la Piazza del Campo : la coupole de Brunelleschi, le Palazzo Vecchio, les boutiques du Ponte Vecchio, les tours de San Gimignano et la cathédrale rayée de Sienne."
+  },
+  "pt": {
+   "title": "Toscana: Pisa, Florença, San Gimignano e Siena",
+   "summary": "Da Torre inclinada de Pisa à Piazza del Campo: a cúpula de Brunelleschi, o Palazzo Vecchio, as lojas da Ponte Vecchio, as torres de San Gimignano e a catedral às riscas de Siena."
+  },
+  "it": {
+   "title": "Toscana: Pisa, Firenze, San Gimignano e Siena",
+   "summary": "Dalla Torre pendente di Pisa a Piazza del Campo: la cupola del Brunelleschi, Palazzo Vecchio, le botteghe di Ponte Vecchio, le torri di San Gimignano e il duomo a strisce di Siena."
+  },
+  "de": {
+   "title": "Toskana: Pisa, Florenz, San Gimignano und Siena",
+   "summary": "Vom Schiefen Turm von Pisa zur Piazza del Campo: Brunelleschis Kuppel, der Palazzo Vecchio, die Läden des Ponte Vecchio, die Türme von San Gimignano und der gestreifte Dom von Siena."
+  },
+  "ru": {
+   "title": "Тоскана: Пиза, Флоренция, Сан-Джиминьяно и Сиена",
+   "summary": "От Пизанской башни до площади Пьяцца-дель-Кампо: купол Брунеллески, Палаццо Веккьо, лавки на мосту Понте-Веккьо, башни Сан-Джиминьяно и полосатый собор Сиены."
+  },
+  "zh": {
+   "title": "托斯卡纳：比萨、佛罗伦萨、圣吉米尼亚诺与锡耶纳",
+   "summary": "从比萨斜塔飞到田野广场：布鲁内莱斯基的穹顶、旧宫、维琪奥桥上的店铺、圣吉米尼亚诺的高塔，以及锡耶纳条纹相间的大教堂。"
+  },
+  "hi": {
+   "title": "तोस्काना: पीसा, फ़्लोरेंस, सान जिमिन्यानो और सिएना",
+   "summary": "पीसा की झुकी मीनार से पियात्सा देल काम्पो तक: ब्रुनेलेस्की का गुंबद, पलात्सो वेक्क्यो, पोंते वेक्क्यो की दुकानें, सान जिमिन्यानो की मीनारें और सिएना का धारीदार कैथेड्रल।"
+  },
+  "ar": {
+   "title": "توسكانا: بيزا وفلورنسا وسان جيمينيانو وسيينا",
+   "summary": "من برج بيزا المائل إلى ساحة إل كامبو: قبة برونليسكي، وقصر فيكيو، ومتاجر جسر بونتي فيكيو، وأبراج سان جيمينيانو، وكاتدرائية سيينا المخططة."
+  }
+ },
+ "start": {
+  "lat": 43.7194,
+  "lon": 10.3347,
+  "alt": 500,
+  "heading": 85
+ },
+ "stops": [
+  {
+   "qid": "Q39054",
+   "lat": 43.723,
+   "lon": 10.39663,
+   "type": "landmark",
+   "note": {
+    "en": "The tower began to lean while it was being built, in the 12th century, because of the soft ground; work from 1990 to 2001 straightened it by about 45 centimetres.",
+    "es": "La torre empezó a inclinarse mientras se construía, en el siglo XII, por lo blando del suelo; unas obras de 1990 a 2001 la enderezaron unos 45 centímetros.",
+    "fr": "La tour commença à pencher pendant sa construction, au XIIe siècle, à cause du sol mou ; des travaux de 1990 à 2001 l’ont redressée d’environ 45 centimètres.",
+    "pt": "A torre começou a inclinar-se enquanto era construída, no século XII, por causa do solo mole; obras de 1990 a 2001 endireitaram-na cerca de 45 centímetros.",
+    "it": "La torre cominciò a pendere mentre veniva costruita, nel XII secolo, per il terreno cedevole; i lavori dal 1990 al 2001 l’hanno raddrizzata di circa 45 centimetri.",
+    "de": "Der Turm begann sich schon beim Bau im 12. Jahrhundert wegen des weichen Bodens zu neigen; Arbeiten von 1990 bis 2001 richteten ihn um etwa 45 Zentimeter auf.",
+    "ru": "Башня начала крениться ещё во время строительства в XII веке из-за мягкого грунта; работы 1990–2001 годов выпрямили её примерно на 45 сантиметров.",
+    "zh": "斜塔在12世纪建造时就因地基松软开始倾斜；1990至2001年的工程把它扶正了约45厘米。",
+    "hi": "नरम ज़मीन के कारण यह मीनार 12वीं सदी में बनते समय ही झुकने लगी थी; 1990 से 2001 के काम ने इसे लगभग 45 सेंटीमीटर सीधा किया।",
+    "ar": "بدأ البرج يميل أثناء بنائه في القرن الثاني عشر بسبب ليونة الأرض؛ وقد قوّمته أعمال جرت بين 1990 و2001 بنحو 45 سنتيمترًا."
+   }
+  },
+  {
+   "qid": "Q191739",
+   "lat": 43.77312,
+   "lon": 11.25695,
+   "type": "landmark",
+   "note": {
+    "en": "Brunelleschi raised its dome from 1420 to 1436 without a wooden frame below, laying bricks in a herringbone pattern; it is still the largest brick dome ever built.",
+    "es": "Brunelleschi levantó su cúpula de 1420 a 1436 sin cimbra de madera debajo, colocando los ladrillos en espiga; sigue siendo la mayor cúpula de ladrillo jamás construida.",
+    "fr": "Brunelleschi éleva sa coupole de 1420 à 1436 sans cintre de bois dessous, en posant les briques en arête de poisson ; c’est toujours la plus grande coupole en brique jamais construite.",
+    "pt": "Brunelleschi ergueu a sua cúpula de 1420 a 1436 sem cimbre de madeira por baixo, colocando os tijolos em espinha; continua a ser a maior cúpula de tijolo alguma vez construída.",
+    "it": "Brunelleschi innalzò la cupola dal 1420 al 1436 senza centina di legno, posando i mattoni a spina di pesce; è ancora la più grande cupola in muratura mai costruita.",
+    "de": "Brunelleschi errichtete die Kuppel von 1420 bis 1436 ohne Lehrgerüst aus Holz und setzte die Ziegel im Fischgrätmuster; sie ist bis heute die größte je gebaute Ziegelkuppel.",
+    "ru": "Брунеллески возвёл купол в 1420–1436 годах без деревянной опалубки, укладывая кирпичи ёлочкой; это до сих пор самый большой кирпичный купол из когда-либо построенных.",
+    "zh": "布鲁内莱斯基于1420至1436年建造了这座穹顶，下面没用木制拱架，砖块以人字形砌筑；它至今仍是有史以来最大的砖砌穹顶。",
+    "hi": "ब्रुनेलेस्की ने 1420 से 1436 तक नीचे लकड़ी के ढाँचे के बिना, ईंटों को मछली की हड्डी जैसे पैटर्न में लगाकर इसका गुंबद बनाया; यह आज भी अब तक का सबसे बड़ा ईंटों का गुंबद है।",
+    "ar": "رفع برونليسكي قبتها بين 1420 و1436 دون هيكل خشبي تحتها، راصًّا الطوب على شكل عظم السمكة؛ وما زالت أكبر قبة من الطوب بُنيت على الإطلاق."
+   }
+  },
+  {
+   "qid": "Q271928",
+   "lat": 43.76931,
+   "lon": 11.25614,
+   "type": "landmark",
+   "note": {
+    "en": "Built from 1299 as the seat of the Florentine republic, it is still the city hall; Michelangelo's David stood at its door until 1873, and a copy stands there now.",
+    "es": "Se construyó desde 1299 como sede de la república florentina y sigue siendo el ayuntamiento; el David de Miguel Ángel estuvo en su puerta hasta 1873, y hoy hay allí una copia.",
+    "fr": "Bâti à partir de 1299 comme siège de la république florentine, c’est toujours l’hôtel de ville ; le David de Michel-Ange se dressait à sa porte jusqu’en 1873, une copie l’y remplace.",
+    "pt": "Construído desde 1299 como sede da república florentina, continua a ser a câmara municipal; o David de Miguel Ângelo esteve à sua porta até 1873, e hoje há ali uma cópia.",
+    "it": "Costruito dal 1299 come sede della repubblica fiorentina, è ancora il municipio; il David di Michelangelo stette davanti alla sua porta fino al 1873, oggi c’è una copia.",
+    "de": "Ab 1299 als Sitz der Florentiner Republik gebaut, ist er noch heute das Rathaus; Michelangelos David stand bis 1873 an seinem Tor, heute steht dort eine Kopie.",
+    "ru": "Построенный с 1299 года как резиденция Флорентийской республики, он и сейчас служит ратушей; «Давид» Микеланджело стоял у его дверей до 1873 года, теперь там копия.",
+    "zh": "旧宫自1299年起作为佛罗伦萨共和国的政府所在地修建，至今仍是市政厅；米开朗琪罗的大卫像在门口立到1873年，如今那里是一件复制品。",
+    "hi": "1299 से फ़्लोरेंस गणराज्य के मुख्यालय के रूप में बना यह आज भी नगर भवन है; माइकलएंजेलो का डेविड 1873 तक इसके द्वार पर खड़ा था, अब वहाँ उसकी प्रतिकृति है।",
+    "ar": "بُني ابتداءً من 1299 مقرًّا لجمهورية فلورنسا وما زال دار البلدية؛ ووقف تمثال داود لمايكل أنجلو عند بابه حتى 1873، وتقوم هناك اليوم نسخة منه."
+   }
+  },
+  {
+   "qid": "Q208633",
+   "lat": 43.76801,
+   "lon": 11.25314,
+   "type": "landmark",
+   "note": {
+    "en": "Rebuilt in 1345, it was full of butchers until 1593, when the Medici put goldsmiths in their place; it was the only Florence bridge spared in 1944.",
+    "es": "Reconstruido en 1345, estuvo lleno de carniceros hasta 1593, cuando los Médici pusieron orfebres en su lugar; fue el único puente de Florencia que se salvó en 1944.",
+    "fr": "Reconstruit en 1345, il fut occupé par des bouchers jusqu’en 1593, quand les Médicis les remplacèrent par des orfèvres ; ce fut le seul pont de Florence épargné en 1944.",
+    "pt": "Reconstruída em 1345, esteve cheia de talhos até 1593, quando os Médici puseram ourives no seu lugar; foi a única ponte de Florença poupada em 1944.",
+    "it": "Ricostruito nel 1345, fu pieno di macellai fino al 1593, quando i Medici misero al loro posto gli orafi; fu l’unico ponte di Firenze risparmiato nel 1944.",
+    "de": "1345 neu gebaut, war sie bis 1593 voller Metzger, bis die Medici ihnen Goldschmiede vorzogen; sie war die einzige Brücke von Florenz, die 1944 verschont blieb.",
+    "ru": "Перестроенный в 1345 году, мост до 1593 года был занят мясными лавками, пока Медичи не заменили их ювелирами; в 1944 году это был единственный уцелевший мост Флоренции.",
+    "zh": "维琪奥桥于1345年重建，直到1593年桥上都是肉铺，后来美第奇家族改让金匠入驻；1944年它是佛罗伦萨唯一幸免的桥。",
+    "hi": "1345 में दोबारा बने इस पुल पर 1593 तक क़साइयों की दुकानें थीं, फिर मेदिची परिवार ने उनकी जगह सुनारों को बसाया; 1944 में फ़्लोरेंस का बस यही पुल बचा।",
+    "ar": "أُعيد بناؤه عام 1345، وظل مليئًا بالجزارين حتى 1593 حين أحلّ آل ميديتشي الصاغة مكانهم؛ وكان الجسر الوحيد في فلورنسا الذي نجا عام 1944."
+   }
+  },
+  {
+   "qid": "Q91413",
+   "lat": 43.46763,
+   "lon": 11.04292,
+   "type": "landmark",
+   "note": {
+    "en": "Rich families once raised some 72 tower-houses here to show off their power; 14 survive, and the tallest, the Torre Grossa of 1311, is 54 metres high.",
+    "es": "Las familias ricas levantaron aquí unas 72 casas-torre para presumir de su poder; quedan 14, y la más alta, la Torre Grossa de 1311, mide 54 metros.",
+    "fr": "Les familles riches élevèrent ici quelque 72 maisons-tours pour montrer leur puissance ; il en reste 14, et la plus haute, la Torre Grossa de 1311, mesure 54 mètres.",
+    "pt": "As famílias ricas ergueram aqui umas 72 casas-torre para mostrar o seu poder; restam 14, e a mais alta, a Torre Grossa de 1311, mede 54 metros.",
+    "it": "Le famiglie ricche vi innalzarono circa 72 case-torri per mostrare il loro potere; ne restano 14, e la più alta, la Torre Grossa del 1311, è alta 54 metri.",
+    "de": "Reiche Familien bauten hier einst etwa 72 Geschlechtertürme, um ihre Macht zu zeigen; 14 stehen noch, der höchste, die Torre Grossa von 1311, misst 54 Meter.",
+    "ru": "Богатые семьи когда-то возвели здесь около 72 домов-башен, чтобы показать своё могущество; уцелело 14, и самая высокая, Торре-Гросса 1311 года, достигает 54 метров.",
+    "zh": "富裕家族曾在这里建起约72座塔楼住宅来炫耀权势；如今留存14座，最高的是1311年的大塔，高54米。",
+    "hi": "अमीर परिवारों ने अपनी ताक़त दिखाने के लिए यहाँ लगभग 72 मीनार-घर बनाए थे; 14 बचे हैं, और सबसे ऊँचा, 1311 का तोर्रे ग्रोस्सा, 54 मीटर ऊँचा है।",
+    "ar": "شيّدت العائلات الثرية هنا نحو 72 بيتًا برجيًّا للتباهي بنفوذها؛ بقي منها 14، وأعلاها توري غروسا الذي بُني عام 1311 بارتفاع 54 مترًا."
+   }
+  },
+  {
+   "qid": "Q282554",
+   "lat": 43.31782,
+   "lon": 11.32901,
+   "type": "landmark",
+   "note": {
+    "en": "Siena planned to make this striped cathedral the transept of a far larger one; the Black Death of 1348 stopped the work, and the unfinished wall still stands beside it.",
+    "es": "Siena quiso convertir esta catedral a rayas en el crucero de otra mucho mayor; la peste negra de 1348 detuvo las obras, y el muro inacabado sigue en pie a su lado.",
+    "fr": "Sienne voulut faire de cette cathédrale rayée le transept d’une autre bien plus grande ; la peste noire de 1348 arrêta les travaux, et le mur inachevé se dresse encore à côté.",
+    "pt": "Siena quis transformar esta catedral às riscas no transepto de outra muito maior; a peste negra de 1348 parou as obras, e o muro inacabado continua de pé ao seu lado.",
+    "it": "Siena volle fare di questo duomo a strisce il transetto di uno molto più grande; la peste nera del 1348 fermò i lavori, e il muro incompiuto è ancora in piedi accanto.",
+    "de": "Siena wollte diesen gestreiften Dom zum Querhaus eines viel größeren machen; die Pest von 1348 stoppte den Bau, und die unvollendete Mauer steht noch daneben.",
+    "ru": "Сиена хотела сделать этот полосатый собор трансептом гораздо большего; чума 1348 года остановила работы, и недостроенная стена до сих пор стоит рядом.",
+    "zh": "锡耶纳曾打算把这座条纹大教堂变成一座更大教堂的耳堂；1348年的黑死病让工程停下，那面未完成的高墙至今仍立在旁边。",
+    "hi": "सिएना इस धारीदार कैथेड्रल को कहीं बड़े गिरजाघर का आड़ा हिस्सा बनाना चाहता था; 1348 की महामारी ने काम रोक दिया, और अधूरी दीवार आज भी इसके पास खड़ी है।",
+    "ar": "أرادت سيينا أن تجعل هذه الكاتدرائية المخططة جناحًا لكاتدرائية أكبر بكثير؛ فأوقف الطاعون الأسود عام 1348 الأعمال، وما زال الجدار غير المكتمل قائمًا بجانبها."
+   }
+  },
+  {
+   "qid": "Q1190961",
+   "lat": 43.31799,
+   "lon": 11.33228,
+   "type": "landmark",
+   "note": {
+    "en": "The Torre del Mangia, 88 metres high, was named after its first bell-ringer; twice a year, on 2 July and 16 August, horses race the Palio around the shell-shaped square below.",
+    "es": "La Torre del Mangia, de 88 metros, debe su nombre a su primer campanero; dos veces al año, el 2 de julio y el 16 de agosto, los caballos corren el Palio en la plaza en forma de concha.",
+    "fr": "La Torre del Mangia, haute de 88 mètres, doit son nom à son premier sonneur ; deux fois par an, le 2 juillet et le 16 août, les chevaux courent le Palio sur la place en coquille.",
+    "pt": "A Torre del Mangia, com 88 metros, deve o nome ao seu primeiro sineiro; duas vezes por ano, a 2 de julho e 16 de agosto, os cavalos correm o Palio na praça em forma de concha.",
+    "it": "La Torre del Mangia, alta 88 metri, prende il nome dal suo primo campanaro; due volte l’anno, il 2 luglio e il 16 agosto, i cavalli corrono il Palio nella piazza a conchiglia.",
+    "de": "Der 88 Meter hohe Torre del Mangia ist nach seinem ersten Glöckner benannt; zweimal im Jahr, am 2. Juli und 16. August, laufen Pferde den Palio auf dem muschelförmigen Platz darunter.",
+    "ru": "88-метровая башня Манджа названа в честь первого звонаря; дважды в год, 2 июля и 16 августа, на площади в форме раковины проходят конные скачки Палио.",
+    "zh": "88米高的曼贾塔得名于它的第一位敲钟人；每年7月2日和8月16日两次，赛马会在塔下贝壳形的广场上举行帕利奥赛马。",
+    "hi": "88 मीटर ऊँची मांजा मीनार का नाम इसके पहले घंटा बजाने वाले पर पड़ा; साल में दो बार, 2 जुलाई और 16 अगस्त को, नीचे सीप के आकार के चौक में पालियो घुड़दौड़ होती है।",
+    "ar": "سُمّي برج مانجا البالغ ارتفاعه 88 مترًا باسم أول قارع لأجراسه؛ ومرتين كل عام، في 2 يوليو و16 أغسطس، تتسابق الخيول في سباق باليو حول الساحة الصدفية الشكل أسفله."
+   }
+  }
+ ]
+}
