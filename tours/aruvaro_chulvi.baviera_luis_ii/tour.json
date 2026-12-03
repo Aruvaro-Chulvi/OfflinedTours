@@ -1,0 +1,170 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "baviera_luis_ii",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "era": "c19",
+ "i18n": {
+  "en": {
+   "title": "Bavaria of King Ludwig II",
+   "summary": "The palaces of the fairy-tale king and the places of his life: his Versailles on an island in the Chiemsee, Nymphenburg where he was born, Linderhof, the Rococo church of Wies, the castle of his childhood and Neuschwanstein."
+  },
+  "es": {
+   "title": "La Baviera del rey Luis II",
+   "summary": "Los palacios del rey de cuento y los lugares de su vida: su Versalles en una isla del Chiemsee, Nymphenburg, donde nació, Linderhof, la iglesia rococó de Wies, el castillo de su infancia y Neuschwanstein."
+  },
+  "fr": {
+   "title": "La Bavière du roi Louis II",
+   "summary": "Les palais du roi de conte de fées et les lieux de sa vie : son Versailles sur une île du Chiemsee, Nymphenburg où il naquit, Linderhof, l’église rococo de Wies, le château de son enfance et Neuschwanstein."
+  },
+  "pt": {
+   "title": "A Baviera do rei Luís II",
+   "summary": "Os palácios do rei de conto de fadas e os lugares da sua vida: o seu Versalhes numa ilha do Chiemsee, Nymphenburg, onde nasceu, Linderhof, a igreja rococó de Wies, o castelo da sua infância e Neuschwanstein."
+  },
+  "it": {
+   "title": "La Baviera di re Ludovico II",
+   "summary": "I palazzi del re delle fiabe e i luoghi della sua vita: la sua Versailles su un’isola del Chiemsee, Nymphenburg dove nacque, Linderhof, la chiesa rococò di Wies, il castello della sua infanzia e Neuschwanstein."
+  },
+  "de": {
+   "title": "Das Bayern König Ludwigs II.",
+   "summary": "Die Schlösser des Märchenkönigs und die Orte seines Lebens: sein Versailles auf einer Insel im Chiemsee, Nymphenburg, wo er geboren wurde, Linderhof, die Rokokokirche in der Wies, die Burg seiner Kindheit und Neuschwanstein."
+  },
+  "ru": {
+   "title": "Бавария короля Людвига II",
+   "summary": "Дворцы сказочного короля и места его жизни: его Версаль на острове в Кимзее, Нимфенбург, где он родился, Линдерхоф, церковь в стиле рококо в Висе, замок его детства и Нойшванштайн."
+  },
+  "zh": {
+   "title": "路德维希二世的巴伐利亚",
+   "summary": "童话国王的宫殿和他一生中的地方：基姆湖岛上的「凡尔赛宫」、他出生的宁芬堡、林德霍夫宫、维斯的洛可可教堂、他童年的城堡和新天鹅堡。"
+  },
+  "hi": {
+   "title": "राजा लुडविग द्वितीय का बवेरिया",
+   "summary": "परीकथा वाले राजा के महल और उसके जीवन की जगहें: कीमज़ी झील के द्वीप पर उसका वर्साय, निम्फ़ेनबुर्ग जहाँ वह जन्मा, लिंडरहोफ़, वीस का रोकोको गिरजाघर, उसके बचपन का क़िला और नॉयश्वानश्टाइन।"
+  },
+  "ar": {
+   "title": "بافاريا الملك لودفيغ الثاني",
+   "summary": "قصور ملك الحكايات وأماكن حياته: فرسايه على جزيرة في بحيرة كيمزيه، وقصر نيمفنبورغ حيث وُلد، وقصر ليندرهوف، وكنيسة فيس الروكوكية، وقلعة طفولته، ونويشفانشتاين."
+  }
+ },
+ "start": {
+  "lat": 47.8405,
+  "lon": 12.4623,
+  "alt": 500,
+  "heading": 296
+ },
+ "stops": [
+  {
+   "qid": "Q118618",
+   "lat": 47.86045,
+   "lon": 12.40221,
+   "type": "landmark",
+   "note": {
+    "en": "Ludwig II built his own Versailles on this island from 1878 in homage to Louis XIV; it was never finished, and he spent only about ten days in it.",
+    "es": "Luis II construyó aquí su propio Versalles desde 1878, en homenaje a Luis XIV; nunca se terminó y él solo pasó en él unos diez días.",
+    "fr": "Louis II bâtit ici son propre Versailles à partir de 1878, en hommage à Louis XIV ; il ne fut jamais achevé et le roi n’y passa qu’une dizaine de jours.",
+    "pt": "Luís II construiu aqui o seu próprio Versalhes a partir de 1878, em homenagem a Luís XIV; nunca foi terminado e ele só lá passou uns dez dias.",
+    "it": "Ludovico II costruì qui la sua Versailles dal 1878, in omaggio a Luigi XIV; non fu mai terminata e lui vi trascorse solo una decina di giorni.",
+    "de": "Ludwig II. baute hier ab 1878 sein eigenes Versailles als Huldigung an Ludwig XIV.; es wurde nie vollendet, und er verbrachte nur etwa zehn Tage darin.",
+    "ru": "Людвиг II строил здесь с 1878 года собственный Версаль в честь Людовика XIV; дворец так и не достроили, а король прожил в нём лишь около десяти дней.",
+    "zh": "路德维希二世从1878年起在这座岛上建造自己的凡尔赛宫，以向路易十四致敬；宫殿始终没有完工，他只在里面住过大约十天。",
+    "hi": "लुडविग द्वितीय ने लुई चौदहवें के सम्मान में 1878 से इस द्वीप पर अपना वर्साय बनवाया; यह कभी पूरा नहीं हुआ, और वह इसमें बस लगभग दस दिन रहा।",
+    "ar": "بنى لودفيغ الثاني فرسايه الخاص على هذه الجزيرة ابتداءً من 1878 تكريمًا للويس الرابع عشر؛ ولم يكتمل قط، ولم يقضِ فيه سوى نحو عشرة أيام."
+   }
+  },
+  {
+   "qid": "Q131631",
+   "lat": 48.15825,
+   "lon": 11.5033,
+   "type": "landmark",
+   "note": {
+    "en": "Begun in 1664 to celebrate the birth of an heir, it was the summer home of the Bavarian rulers; Ludwig II was born here on 25 August 1845.",
+    "es": "Se empezó en 1664 para celebrar el nacimiento de un heredero y fue la residencia de verano de los soberanos bávaros; aquí nació Luis II el 25 de agosto de 1845.",
+    "fr": "Commencé en 1664 pour fêter la naissance d’un héritier, ce fut la résidence d’été des souverains bavarois ; Louis II y naquit le 25 août 1845.",
+    "pt": "Começado em 1664 para celebrar o nascimento de um herdeiro, foi a residência de verão dos soberanos bávaros; aqui nasceu Luís II, a 25 de agosto de 1845.",
+    "it": "Iniziato nel 1664 per festeggiare la nascita di un erede, fu la residenza estiva dei sovrani bavaresi; qui nacque Ludovico II il 25 agosto 1845.",
+    "de": "1664 zur Feier der Geburt eines Thronfolgers begonnen, war es die Sommerresidenz der bayerischen Herrscher; Ludwig II. wurde hier am 25. August 1845 geboren.",
+    "ru": "Начатый в 1664 году в честь рождения наследника, он был летней резиденцией баварских правителей; здесь 25 августа 1845 года родился Людвиг II.",
+    "zh": "宁芬堡于1664年为庆祝继承人诞生而动工，是巴伐利亚统治者的夏宫；路德维希二世于1845年8月25日在这里出生。",
+    "hi": "एक उत्तराधिकारी के जन्म की ख़ुशी में 1664 में शुरू हुआ यह बवेरिया के शासकों का ग्रीष्म निवास था; लुडविग द्वितीय का जन्म यहीं 25 अगस्त 1845 को हुआ।",
+    "ar": "بدأ بناؤه عام 1664 احتفالًا بولادة وريث، وكان المقر الصيفي لحكام بافاريا؛ وفيه وُلد لودفيغ الثاني في 25 أغسطس 1845."
+   }
+  },
+  {
+   "qid": "Q162052",
+   "lat": 47.57162,
+   "lon": 10.96076,
+   "type": "landmark",
+   "note": {
+    "en": "The only one of his palaces that Ludwig II finished and lived in for long; in its park he had an artificial cave built with a lake, a golden boat and coloured lights.",
+    "es": "Es el único de sus palacios que Luis II terminó y en el que vivió mucho tiempo; en su parque mandó hacer una gruta artificial con un lago, una barca dorada y luces de colores.",
+    "fr": "C’est le seul de ses palais que Louis II acheva et habita longtemps ; dans son parc il fit creuser une grotte artificielle avec un lac, une barque dorée et des lumières de couleur.",
+    "pt": "É o único dos seus palácios que Luís II terminou e onde viveu muito tempo; no parque mandou fazer uma gruta artificial com um lago, um barco dourado e luzes coloridas.",
+    "it": "È l’unico dei suoi palazzi che Ludovico II terminò e in cui visse a lungo; nel parco fece costruire una grotta artificiale con un lago, una barca dorata e luci colorate.",
+    "de": "Das einzige seiner Schlösser, das Ludwig II. vollendete und lange bewohnte; im Park ließ er eine künstliche Grotte mit See, goldenem Boot und farbigem Licht bauen.",
+    "ru": "Единственный из его дворцов, который Людвиг II достроил и где подолгу жил; в парке он велел устроить искусственный грот с озером, золочёной лодкой и цветным светом.",
+    "zh": "这是路德维希二世唯一建成并长期居住的宫殿；他在园中修了一座人工洞窟，里面有湖、金色小船和彩色灯光。",
+    "hi": "यह लुडविग द्वितीय का अकेला महल है जो पूरा हुआ और जिसमें वह लंबे समय तक रहा; इसके बाग़ में उसने झील, सुनहरी नाव और रंगीन रोशनी वाली एक नक़ली गुफ़ा बनवाई।",
+    "ar": "إنه القصر الوحيد من قصوره الذي أتمّه لودفيغ الثاني وعاش فيه طويلًا؛ وفي حديقته أمر ببناء مغارة اصطناعية فيها بحيرة وقارب مذهّب وأضواء ملوّنة."
+   }
+  },
+  {
+   "qid": "Q156675",
+   "lat": 47.68058,
+   "lon": 10.90044,
+   "type": "landmark",
+   "note": {
+    "en": "A plain white church in a meadow hides one of the brightest Rococo interiors in the world; the Zimmermann brothers built it from 1745 to 1754 for the pilgrims.",
+    "es": "Una iglesia blanca y sencilla en mitad de un prado esconde uno de los interiores rococó más luminosos del mundo; los hermanos Zimmermann la construyeron de 1745 a 1754 para los peregrinos.",
+    "fr": "Une simple église blanche au milieu d’un pré cache l’un des intérieurs rococo les plus lumineux du monde ; les frères Zimmermann la bâtirent de 1745 à 1754 pour les pèlerins.",
+    "pt": "Uma igreja branca e simples no meio de um prado esconde um dos interiores rococó mais luminosos do mundo; os irmãos Zimmermann construíram-na de 1745 a 1754 para os peregrinos.",
+    "it": "Una semplice chiesa bianca in mezzo a un prato nasconde uno degli interni rococò più luminosi del mondo; i fratelli Zimmermann la costruirono dal 1745 al 1754 per i pellegrini.",
+    "de": "Eine schlichte weiße Kirche auf einer Wiese birgt einen der hellsten Rokoko-Innenräume der Welt; die Brüder Zimmermann bauten sie von 1745 bis 1754 für die Wallfahrer.",
+    "ru": "Простая белая церковь посреди луга скрывает один из самых светлых интерьеров рококо в мире; братья Циммерман построили её в 1745–1754 годах для паломников.",
+    "zh": "草地上这座朴素的白色教堂，里面却是世界上最明亮的洛可可室内装饰之一；齐默尔曼兄弟于1745至1754年为朝圣者建造了它。",
+    "hi": "घास के मैदान में खड़ा यह सादा सफ़ेद गिरजाघर भीतर दुनिया की सबसे उजली रोकोको सजावटों में से एक छिपाए है; त्सिमरमान भाइयों ने इसे 1745 से 1754 तक तीर्थयात्रियों के लिए बनाया।",
+    "ar": "تخفي كنيسة بيضاء بسيطة وسط مرج واحدًا من أكثر الدواخل الروكوكية إشراقًا في العالم؛ بناها الأخوان تسيمرمان بين 1745 و1754 للحجاج."
+   }
+  },
+  {
+   "qid": "Q161988",
+   "lat": 47.55557,
+   "lon": 10.73606,
+   "type": "landmark",
+   "note": {
+    "en": "Ludwig's father, Maximilian II, rebuilt this ruin from 1832; Ludwig spent his childhood here, and from its windows he later watched Neuschwanstein rise on the rock opposite.",
+    "es": "El padre de Luis, Maximiliano II, reconstruyó esta ruina desde 1832; Luis pasó aquí su infancia y desde sus ventanas vio después alzarse Neuschwanstein en la roca de enfrente.",
+    "fr": "Le père de Louis, Maximilien II, rebâtit cette ruine à partir de 1832 ; Louis y passa son enfance, et de ses fenêtres il regarda plus tard Neuschwanstein s’élever sur le rocher d’en face.",
+    "pt": "O pai de Luís, Maximiliano II, reconstruiu esta ruína a partir de 1832; Luís passou aqui a infância e das suas janelas viu depois erguer-se Neuschwanstein na rocha em frente.",
+    "it": "Il padre di Ludovico, Massimiliano II, ricostruì questa rovina dal 1832; Ludovico vi trascorse l’infanzia, e dalle sue finestre vide poi sorgere Neuschwanstein sulla rupe di fronte.",
+    "de": "Ludwigs Vater Maximilian II. baute die Ruine ab 1832 wieder auf; Ludwig verbrachte hier seine Kindheit und sah später von den Fenstern aus Neuschwanstein auf dem Felsen gegenüber wachsen.",
+    "ru": "Отец Людвига, Максимилиан II, отстроил эти руины с 1832 года; Людвиг провёл здесь детство, а позже из его окон смотрел, как на скале напротив поднимается Нойшванштайн.",
+    "zh": "路德维希的父亲马克西米利安二世从1832年起把这座废墟重建为城堡；路德维希在这里度过童年，后来又从这里的窗口看着新天鹅堡在对面的山岩上拔地而起。",
+    "hi": "लुडविग के पिता मैक्सिमिलियन द्वितीय ने 1832 से इस खंडहर को फिर से बनवाया; लुडविग का बचपन यहीं बीता, और बाद में वह इसकी खिड़कियों से सामने की चट्टान पर नॉयश्वानश्टाइन को उठते देखता था।",
+    "ar": "أعاد ماكسيميليان الثاني، والد لودفيغ، بناء هذه الأطلال ابتداءً من 1832؛ وقضى لودفيغ فيها طفولته، ومن نوافذها راقب لاحقًا قلعة نويشفانشتاين ترتفع على الصخرة المقابلة."
+   }
+  },
+  {
+   "qid": "Q4152",
+   "lat": 47.55757,
+   "lon": 10.74962,
+   "type": "landmark",
+   "note": {
+    "en": "Begun in 1869, Ludwig II lived in it for only 172 days and never saw it finished; it opened to visitors seven weeks after his death in 1886.",
+    "es": "Empezado en 1869, Luis II solo vivió en él 172 días y nunca lo vio terminado; se abrió a los visitantes siete semanas después de su muerte, en 1886.",
+    "fr": "Commencé en 1869, Louis II n’y vécut que 172 jours et ne le vit jamais achevé ; il fut ouvert aux visiteurs sept semaines après sa mort, en 1886.",
+    "pt": "Começado em 1869, Luís II só viveu nele 172 dias e nunca o viu terminado; abriu aos visitantes sete semanas depois da sua morte, em 1886.",
+    "it": "Iniziato nel 1869, Ludovico II vi visse solo 172 giorni e non lo vide mai finito; fu aperto ai visitatori sette settimane dopo la sua morte, nel 1886.",
+    "de": "1869 begonnen, wohnte Ludwig II. nur 172 Tage darin und sah es nie vollendet; sieben Wochen nach seinem Tod 1886 wurde es für Besucher geöffnet.",
+    "ru": "Начатый в 1869 году, замок видел Людвига II лишь 172 дня, и король так и не увидел его законченным; через семь недель после его смерти в 1886 году замок открыли для посетителей.",
+    "zh": "新天鹅堡于1869年动工，路德维希二世只在里面住了172天，始终没看到它完工；1886年他去世七周后，城堡就向游客开放了。",
+    "hi": "1869 में शुरू हुए इस क़िले में लुडविग द्वितीय बस 172 दिन रहा और इसे कभी पूरा होते नहीं देखा; 1886 में उसकी मृत्यु के सात हफ़्ते बाद यह दर्शकों के लिए खोल दिया गया।",
+    "ar": "بدأ بناؤها عام 1869، ولم يعش فيها لودفيغ الثاني سوى 172 يومًا ولم يرها مكتملة؛ وفُتحت للزوار بعد سبعة أسابيع من وفاته عام 1886."
+   }
+  }
+ ]
+}
