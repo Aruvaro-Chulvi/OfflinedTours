@@ -1,0 +1,169 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "pekin_gran_muralla",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "i18n": {
+  "en": {
+   "title": "Beijing and the Great Wall",
+   "summary": "From the Temple of Heaven to the Great Wall at Badaling: the Gate of Heavenly Peace, the Forbidden City, the lake and hill of the Summer Palace and the tomb of the Yongle Emperor in the valley of the Ming Tombs."
+  },
+  "es": {
+   "title": "Pekín y la Gran Muralla",
+   "summary": "Del Templo del Cielo a la Gran Muralla en Badaling: la Puerta de la Paz Celestial, la Ciudad Prohibida, el lago y la colina del Palacio de Verano y la tumba del emperador Yongle en el valle de las Tumbas Ming."
+  },
+  "fr": {
+   "title": "Pékin et la Grande Muraille",
+   "summary": "Du temple du Ciel à la Grande Muraille de Badaling : la porte de la Paix céleste, la Cité interdite, le lac et la colline du Palais d’été et le tombeau de l’empereur Yongle dans la vallée des tombeaux des Ming."
+  },
+  "pt": {
+   "title": "Pequim e a Grande Muralha",
+   "summary": "Do Templo do Céu à Grande Muralha em Badaling: a Porta da Paz Celestial, a Cidade Proibida, o lago e a colina do Palácio de Verão e o túmulo do imperador Yongle no vale dos Túmulos Ming."
+  },
+  "it": {
+   "title": "Pechino e la Grande Muraglia",
+   "summary": "Dal Tempio del Cielo alla Grande Muraglia a Badaling: la Porta della Pace Celeste, la Città Proibita, il lago e la collina del Palazzo d’Estate e la tomba dell’imperatore Yongle nella valle delle Tombe Ming."
+  },
+  "de": {
+   "title": "Peking und die Große Mauer",
+   "summary": "Vom Himmelstempel zur Großen Mauer bei Badaling: das Tor des Himmlischen Friedens, die Verbotene Stadt, See und Hügel des Sommerpalasts und das Grab des Yongle-Kaisers im Tal der Ming-Gräber."
+  },
+  "ru": {
+   "title": "Пекин и Великая стена",
+   "summary": "От Храма Неба до Великой стены у Бадалина: ворота Тяньаньмэнь, Запретный город, озеро и холм Летнего дворца и гробница императора Юнлэ в долине гробниц династии Мин."
+  },
+  "zh": {
+   "title": "北京与长城",
+   "summary": "从天坛飞到八达岭长城：天安门、紫禁城、颐和园的湖与山，以及明十三陵山谷中的永乐皇帝长陵。"
+  },
+  "hi": {
+   "title": "बीजिंग और चीन की महान दीवार",
+   "summary": "स्वर्ग मंदिर से बादालिंग की महान दीवार तक: स्वर्गीय शांति का द्वार, निषिद्ध नगर, ग्रीष्म महल की झील और पहाड़ी, और मिंग मक़बरों की घाटी में योंगले सम्राट का मक़बरा।"
+  },
+  "ar": {
+   "title": "بكين وسور الصين العظيم",
+   "summary": "من معبد السماء إلى سور الصين العظيم عند بادالينغ: بوابة السلام السماوي، والمدينة المحرّمة، وبحيرة القصر الصيفي وتلّه، وضريح الإمبراطور يونغله في وادي مقابر مينغ."
+  }
+ },
+ "start": {
+  "lat": 39.8414,
+  "lon": 116.4317,
+  "alt": 500,
+  "heading": 335
+ },
+ "stops": [
+  {
+   "qid": "Q125445",
+   "lat": 39.88225,
+   "lon": 116.40662,
+   "type": "landmark",
+   "note": {
+    "en": "Here the emperors prayed for good harvests; the round Hall of Prayer, built in wood with a triple blue roof, burned after a lightning strike in 1889 and was rebuilt as before.",
+    "es": "Aquí los emperadores rezaban por las buenas cosechas; el salón redondo de la Oración, de madera y con triple tejado azul, ardió por un rayo en 1889 y se rehízo igual que antes.",
+    "fr": "Ici, les empereurs priaient pour de bonnes récoltes ; la salle ronde de la Prière, en bois sous un triple toit bleu, brûla après un coup de foudre en 1889 et fut rebâtie à l’identique.",
+    "pt": "Aqui os imperadores rezavam por boas colheitas; o salão redondo da Oração, de madeira e com triplo telhado azul, ardeu após um raio em 1889 e foi refeito igual.",
+    "it": "Qui gli imperatori pregavano per buoni raccolti; la sala rotonda della Preghiera, in legno con triplo tetto blu, bruciò per un fulmine nel 1889 e fu ricostruita com’era.",
+    "de": "Hier beteten die Kaiser um gute Ernten; die runde Halle der Gebete aus Holz mit dreifachem blauem Dach brannte 1889 nach einem Blitzschlag ab und wurde wie zuvor wieder aufgebaut.",
+    "ru": "Здесь императоры молились о добром урожае; круглый деревянный Зал молитв под тройной синей крышей сгорел от удара молнии в 1889 году и был отстроен заново в прежнем виде.",
+    "zh": "皇帝们在这里祈求五谷丰登；木构、三重蓝瓦屋顶的圆形祈年殿在1889年遭雷击焚毁，后来按原样重建。",
+    "hi": "यहाँ सम्राट अच्छी फ़सल के लिए प्रार्थना करते थे; तिहरी नीली छत वाला लकड़ी का गोल प्रार्थना भवन 1889 में बिजली गिरने से जल गया और फिर पहले जैसा ही बनाया गया।",
+    "ar": "هنا كان الأباطرة يصلّون من أجل حصاد وفير؛ واحترقت قاعة الصلاة المستديرة المبنية من الخشب تحت سقف أزرق ثلاثي إثر صاعقة عام 1889، ثم أُعيد بناؤها كما كانت."
+   }
+  },
+  {
+   "qid": "Q83973",
+   "lat": 39.90734,
+   "lon": 116.39122,
+   "type": "landmark",
+   "note": {
+    "en": "Built in 1420 and rebuilt in 1651, it was the main gate of the Imperial City; on 1 October 1949 Mao Zedong proclaimed the People's Republic of China from its balcony.",
+    "es": "Construida en 1420 y rehecha en 1651, era la puerta principal de la Ciudad Imperial; el 1 de octubre de 1949 Mao Zedong proclamó desde su balcón la República Popular China.",
+    "fr": "Bâtie en 1420 et reconstruite en 1651, c’était la porte principale de la Cité impériale ; le 1er octobre 1949, Mao Zedong y proclama la République populaire de Chine.",
+    "pt": "Construída em 1420 e refeita em 1651, era a porta principal da Cidade Imperial; a 1 de outubro de 1949 Mao Zedong proclamou da sua varanda a República Popular da China.",
+    "it": "Costruita nel 1420 e rifatta nel 1651, era la porta principale della Città Imperiale; il 1º ottobre 1949 Mao Zedong vi proclamò la Repubblica Popolare Cinese.",
+    "de": "1420 erbaut und 1651 erneuert, war es das Haupttor der Kaiserstadt; am 1. Oktober 1949 rief Mao Zedong von hier aus die Volksrepublik China aus.",
+    "ru": "Построенные в 1420 году и перестроенные в 1651-м, это были главные ворота Императорского города; 1 октября 1949 года Мао Цзэдун провозгласил с них Китайскую Народную Республику.",
+    "zh": "天安门始建于1420年，1651年重建，是皇城的正门；1949年10月1日，毛泽东在城楼上宣告中华人民共和国成立。",
+    "hi": "1420 में बना और 1651 में दोबारा बना यह शाही नगर का मुख्य द्वार था; 1 अक्टूबर 1949 को माओ त्से-तुंग ने यहीं से जनवादी चीन गणराज्य की घोषणा की।",
+    "ar": "بُنيت عام 1420 وأُعيد بناؤها عام 1651، وكانت البوابة الرئيسية للمدينة الإمبراطورية؛ ومنها أعلن ماو تسي تونغ في 1 أكتوبر 1949 قيام جمهورية الصين الشعبية."
+   }
+  },
+  {
+   "qid": "Q80290",
+   "lat": 39.9167,
+   "lon": 116.39079,
+   "type": "landmark",
+   "note": {
+    "en": "Built from 1406 to 1420, it was home to 24 emperors of the Ming and Qing dynasties for almost 500 years; its yellow roofs were the colour reserved for the emperor.",
+    "es": "Construida de 1406 a 1420, fue la casa de 24 emperadores de las dinastías Ming y Qing durante casi 500 años; sus tejados amarillos eran del color reservado al emperador.",
+    "fr": "Bâtie de 1406 à 1420, elle fut la demeure de 24 empereurs des dynasties Ming et Qing pendant près de 500 ans ; ses toits jaunes avaient la couleur réservée à l’empereur.",
+    "pt": "Construída de 1406 a 1420, foi a casa de 24 imperadores das dinastias Ming e Qing durante quase 500 anos; os seus telhados amarelos tinham a cor reservada ao imperador.",
+    "it": "Costruita dal 1406 al 1420, fu la casa di 24 imperatori delle dinastie Ming e Qing per quasi 500 anni; i suoi tetti gialli avevano il colore riservato all’imperatore.",
+    "de": "Von 1406 bis 1420 erbaut, war sie fast 500 Jahre lang die Residenz von 24 Kaisern der Ming- und Qing-Dynastie; ihre gelben Dächer trugen die dem Kaiser vorbehaltene Farbe.",
+    "ru": "Построенный в 1406–1420 годах, он почти 500 лет был домом 24 императоров династий Мин и Цин; его жёлтые крыши были цвета, положенного только императору.",
+    "zh": "紫禁城建于1406至1420年，近500年间是明清两代24位皇帝的居所；黄色屋顶是皇帝专用的颜色。",
+    "hi": "1406 से 1420 तक बना यह लगभग 500 वर्षों तक मिंग और छिंग राजवंशों के 24 सम्राटों का घर रहा; इसकी पीली छतें उस रंग की हैं जो केवल सम्राट के लिए था।",
+    "ar": "بُنيت بين 1406 و1420، وكانت مقر 24 إمبراطورًا من سلالتي مينغ وتشينغ قرابة 500 عام؛ وسقوفها الصفراء بلون كان حكرًا على الإمبراطور."
+   }
+  },
+  {
+   "qid": "Q4132",
+   "lat": 39.99783,
+   "lon": 116.26798,
+   "type": "landmark",
+   "note": {
+    "en": "Its Kunming Lake was largely dug by hand, and the earth built up Longevity Hill; the Long Corridor on the shore is 728 metres long and painted with thousands of scenes.",
+    "es": "Su lago Kunming se excavó en gran parte a mano, y con la tierra se alzó la colina de la Longevidad; el Corredor Largo de la orilla mide 728 metros y está pintado con miles de escenas.",
+    "fr": "Son lac Kunming fut en grande partie creusé à la main, et la terre servit à élever la colline de la Longévité ; la Longue Galerie du rivage mesure 728 mètres et porte des milliers de scènes peintes.",
+    "pt": "O seu lago Kunming foi em grande parte escavado à mão, e com a terra ergueu-se a colina da Longevidade; o Corredor Longo da margem mede 728 metros e está pintado com milhares de cenas.",
+    "it": "Il suo lago Kunming fu scavato in gran parte a mano, e con la terra si alzò la collina della Longevità; il Lungo Corridoio sulla riva è lungo 728 metri e dipinto con migliaia di scene.",
+    "de": "Der Kunming-See wurde großteils von Hand ausgehoben, und aus der Erde entstand der Hügel der Langlebigkeit; der Lange Wandelgang am Ufer ist 728 Meter lang und mit Tausenden Szenen bemalt.",
+    "ru": "Озеро Куньминху во многом выкопано вручную, а из вынутой земли насыпан холм Долголетия; Длинная галерея на берегу тянется на 728 метров и расписана тысячами сцен.",
+    "zh": "昆明湖大部分是人工挖成的，挖出的土堆成了万寿山；湖边的长廊长728米，绘有数千幅彩画。",
+    "hi": "इसकी कुनमिंग झील का बड़ा हिस्सा हाथ से खोदा गया, और उसी मिट्टी से दीर्घायु पहाड़ी बनी; किनारे का लंबा गलियारा 728 मीटर लंबा है और उस पर हज़ारों दृश्य चित्रित हैं।",
+    "ar": "حُفرت بحيرة كونمينغ في معظمها باليد، ومن ترابها رُفعت تلة طول العمر؛ ويمتد الرواق الطويل على الضفة 728 مترًا مزيّنًا بآلاف المشاهد المرسومة."
+   }
+  },
+  {
+   "qid": "Q41135",
+   "lat": 40.3013,
+   "lon": 116.24337,
+   "type": "landmark",
+   "note": {
+    "en": "Thirteen Ming emperors are buried in this valley; the largest tomb is that of the Yongle Emperor, whose great hall stands on 60 columns, each a single trunk of precious nanmu wood.",
+    "es": "Trece emperadores Ming están enterrados en este valle; la tumba mayor es la del emperador Yongle, cuyo gran salón se apoya en 60 columnas, cada una de un solo tronco de la preciada madera de nanmu.",
+    "fr": "Treize empereurs Ming sont enterrés dans cette vallée ; le plus grand tombeau est celui de l’empereur Yongle, dont la grande salle repose sur 60 colonnes, chacune d’un seul tronc de précieux bois de nanmu.",
+    "pt": "Treze imperadores Ming estão sepultados neste vale; o maior túmulo é o do imperador Yongle, cujo grande salão assenta em 60 colunas, cada uma de um só tronco da preciosa madeira de nanmu.",
+    "it": "Tredici imperatori Ming sono sepolti in questa valle; la tomba più grande è quella dell’imperatore Yongle, la cui grande sala poggia su 60 colonne, ognuna di un solo tronco del prezioso legno di nanmu.",
+    "de": "Dreizehn Ming-Kaiser sind in diesem Tal begraben; das größte Grab ist das des Yongle-Kaisers, dessen große Halle auf 60 Säulen ruht, jede aus einem einzigen Stamm des kostbaren Nanmu-Holzes.",
+    "ru": "В этой долине похоронены тринадцать императоров династии Мин; крупнейшая гробница — императора Юнлэ, чей большой зал стоит на 60 колоннах, каждая из цельного ствола драгоценного дерева наньму.",
+    "zh": "这条山谷里安葬着十三位明代皇帝；最大的是永乐皇帝的长陵，它的祾恩殿由60根整根金丝楠木柱支撑。",
+    "hi": "इस घाटी में तेरह मिंग सम्राट दफ़न हैं; सबसे बड़ा मक़बरा योंगले सम्राट का है, जिसका बड़ा भवन 60 खंभों पर टिका है, और हर खंभा क़ीमती नानमू लकड़ी के एक ही तने से बना है।",
+    "ar": "دُفن في هذا الوادي ثلاثة عشر إمبراطورًا من سلالة مينغ؛ وأكبر المقابر ضريح الإمبراطور يونغله، الذي تقوم قاعته الكبرى على 60 عمودًا، كل منها جذع واحد من خشب نانمو الثمين."
+   }
+  },
+  {
+   "qid": "Q798826",
+   "lat": 40.35426,
+   "lon": 116.00694,
+   "type": "landmark",
+   "note": {
+    "en": "This stretch of the wall was built under the Ming dynasty around 1505 to guard the pass to Beijing; it was restored and opened to visitors in 1957, and it climbs and drops steeply along the ridges.",
+    "es": "Este tramo de la muralla se levantó con la dinastía Ming hacia 1505 para guardar el paso hacia Pekín; se restauró y abrió a los visitantes en 1957, y sube y baja con fuerza por las crestas.",
+    "fr": "Ce tronçon de la muraille fut élevé sous les Ming vers 1505 pour garder le col menant à Pékin ; restauré, il fut ouvert aux visiteurs en 1957, et il monte et descend raide le long des crêtes.",
+    "pt": "Este troço da muralha foi erguido na dinastia Ming por volta de 1505 para guardar a passagem para Pequim; foi restaurado e aberto aos visitantes em 1957, e sobe e desce a pique pelas cristas.",
+    "it": "Questo tratto della muraglia fu costruito sotto i Ming verso il 1505 per proteggere il passo verso Pechino; restaurato, fu aperto ai visitatori nel 1957, e sale e scende ripido lungo i crinali.",
+    "de": "Dieser Mauerabschnitt wurde unter der Ming-Dynastie um 1505 gebaut, um den Pass nach Peking zu sichern; 1957 restauriert und für Besucher geöffnet, steigt und fällt er steil über die Grate.",
+    "ru": "Этот участок стены построили при династии Мин около 1505 года, чтобы охранять перевал к Пекину; в 1957 году его восстановили и открыли для посетителей, и он круто поднимается и спускается по гребням.",
+    "zh": "这段长城约于1505年明代修建，用来扼守通往北京的关口；1957年修复后对游客开放，城墙沿着山脊陡峭地起伏。",
+    "hi": "दीवार का यह हिस्सा मिंग राजवंश के समय लगभग 1505 में बीजिंग जाने वाले दर्रे की रक्षा के लिए बना; 1957 में इसे मरम्मत कर दर्शकों के लिए खोला गया, और यह पहाड़ी चोटियों पर तीखा चढ़ता-उतरता है।",
+    "ar": "بُني هذا الجزء من السور في عهد سلالة مينغ نحو عام 1505 لحراسة الممر المؤدي إلى بكين؛ ورُمّم وفُتح للزوار عام 1957، وهو يصعد وينحدر بشدة على امتداد القمم."
+   }
+  }
+ ]
+}
