@@ -1,0 +1,187 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "paris_versalles",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "cities"
+ ],
+ "i18n": {
+  "en": {
+   "title": "Paris and Versailles",
+   "summary": "From the palace of the Sun King to the hill of Montmartre: the Arc de Triomphe, the Eiffel Tower, the golden dome of Les Invalides, the Panthéon, Notre-Dame and the white basilica of Sacré-Cœur."
+  },
+  "es": {
+   "title": "París y Versalles",
+   "summary": "Del palacio del Rey Sol a la colina de Montmartre: el Arco de Triunfo, la Torre Eiffel, la cúpula dorada de los Inválidos, el Panteón, Notre-Dame y la blanca basílica del Sacré-Cœur."
+  },
+  "fr": {
+   "title": "Paris et Versailles",
+   "summary": "Du palais du Roi-Soleil à la butte Montmartre : l’Arc de triomphe, la tour Eiffel, le dôme doré des Invalides, le Panthéon, Notre-Dame et la blanche basilique du Sacré-Cœur."
+  },
+  "pt": {
+   "title": "Paris e Versalhes",
+   "summary": "Do palácio do Rei Sol à colina de Montmartre: o Arco do Triunfo, a Torre Eiffel, a cúpula dourada dos Inválidos, o Panteão, Notre-Dame e a branca basílica do Sacré-Cœur."
+  },
+  "it": {
+   "title": "Parigi e Versailles",
+   "summary": "Dalla reggia del Re Sole alla collina di Montmartre: l’Arco di Trionfo, la Torre Eiffel, la cupola dorata degli Invalides, il Panthéon, Notre-Dame e la bianca basilica del Sacré-Cœur."
+  },
+  "de": {
+   "title": "Paris und Versailles",
+   "summary": "Vom Schloss des Sonnenkönigs zum Hügel von Montmartre: Triumphbogen, Eiffelturm, die goldene Kuppel des Invalidendoms, das Panthéon, Notre-Dame und die weiße Basilika Sacré-Cœur."
+  },
+  "ru": {
+   "title": "Париж и Версаль",
+   "summary": "От дворца Короля-Солнца до холма Монмартр: Триумфальная арка, Эйфелева башня, золотой купол Дома инвалидов, Пантеон, Нотр-Дам и белая базилика Сакре-Кёр."
+  },
+  "zh": {
+   "title": "巴黎与凡尔赛",
+   "summary": "从太阳王的宫殿飞到蒙马特高地：凯旋门、埃菲尔铁塔、荣军院的金色穹顶、先贤祠、巴黎圣母院和洁白的圣心大教堂。"
+  },
+  "hi": {
+   "title": "पेरिस और वर्साय",
+   "summary": "सूर्य राजा के महल से मोंमार्त्र की पहाड़ी तक: विजय तोरण, एफ़िल टावर, इनवैलिड्स का सुनहरा गुंबद, पैंथियन, नोत्रदाम और सक्रे-कर का सफ़ेद गिरजाघर।"
+  },
+  "ar": {
+   "title": "باريس وفرساي",
+   "summary": "من قصر الملك الشمس إلى تلة مونمارتر: قوس النصر وبرج إيفل والقبة الذهبية لقصر الأنفاليد والبانثيون ونوتردام وكنيسة القلب المقدس البيضاء."
+  }
+ },
+ "start": {
+  "lat": 48.7815,
+  "lon": 2.0622,
+  "alt": 500,
+  "heading": 59
+ },
+ "stops": [
+  {
+   "qid": "Q2946",
+   "lat": 48.80468,
+   "lon": 2.12073,
+   "type": "landmark",
+   "note": {
+    "en": "Louis XIV moved his whole court here in 1682; in its Hall of Mirrors, with 357 mirrors, the treaty that ended the First World War was signed in 1919.",
+    "es": "Luis XIV trasladó aquí toda su corte en 1682; en su Galería de los Espejos, con 357 espejos, se firmó en 1919 el tratado que cerró la Primera Guerra Mundial.",
+    "fr": "Louis XIV y installa toute sa cour en 1682 ; dans sa galerie des Glaces, aux 357 miroirs, fut signé en 1919 le traité qui mit fin à la Première Guerre mondiale.",
+    "pt": "Luís XIV mudou para aqui toda a sua corte em 1682; na sua Galeria dos Espelhos, com 357 espelhos, assinou-se em 1919 o tratado que encerrou a Primeira Guerra Mundial.",
+    "it": "Luigi XIV vi trasferì tutta la corte nel 1682; nella sua Galleria degli Specchi, con 357 specchi, fu firmato nel 1919 il trattato che chiuse la Prima guerra mondiale.",
+    "de": "Ludwig XIV. verlegte 1682 seinen ganzen Hof hierher; im Spiegelsaal mit 357 Spiegeln wurde 1919 der Vertrag unterzeichnet, der den Ersten Weltkrieg beendete.",
+    "ru": "Людовик XIV перевёз сюда весь двор в 1682 году; в Зеркальной галерее с 357 зеркалами в 1919 году подписали договор, завершивший Первую мировую войну.",
+    "zh": "路易十四于1682年把整个宫廷迁到这里；1919年，结束第一次世界大战的和约就在装有357面镜子的镜厅里签署。",
+    "hi": "लुई चौदहवें ने 1682 में अपना पूरा दरबार यहाँ ला बसाया; 357 दर्पणों वाले इसके दर्पण कक्ष में 1919 में प्रथम विश्व युद्ध ख़त्म करने वाली संधि पर हस्ताक्षर हुए।",
+    "ar": "نقل لويس الرابع عشر بلاطه كله إلى هنا عام 1682؛ وفي قاعة المرايا ذات المرايا الـ357 وُقّعت عام 1919 المعاهدة التي أنهت الحرب العالمية الأولى."
+   }
+  },
+  {
+   "qid": "Q64436",
+   "lat": 48.87378,
+   "lon": 2.29504,
+   "type": "landmark",
+   "note": {
+    "en": "Napoleon ordered it in 1806 after Austerlitz, but it was finished only in 1836; twelve avenues meet around it, and under it lies the Unknown Soldier with his eternal flame.",
+    "es": "Napoleón lo encargó en 1806 tras Austerlitz, pero no se terminó hasta 1836; a su alrededor confluyen doce avenidas, y bajo él reposa el Soldado Desconocido con su llama eterna.",
+    "fr": "Napoléon le commanda en 1806 après Austerlitz, mais il ne fut achevé qu’en 1836 ; douze avenues rayonnent autour, et sous lui repose le Soldat inconnu avec sa flamme éternelle.",
+    "pt": "Napoleão encomendou-o em 1806 depois de Austerlitz, mas só foi terminado em 1836; à sua volta convergem doze avenidas, e debaixo dele repousa o Soldado Desconhecido com a sua chama eterna.",
+    "it": "Napoleone lo ordinò nel 1806 dopo Austerlitz, ma fu terminato solo nel 1836; intorno convergono dodici viali, e sotto riposa il Milite Ignoto con la sua fiamma eterna.",
+    "de": "Napoleon gab ihn 1806 nach Austerlitz in Auftrag, fertig wurde er erst 1836; zwölf Avenuen treffen sich um ihn, und unter ihm ruht der Unbekannte Soldat mit seiner ewigen Flamme.",
+    "ru": "Наполеон заказал её в 1806 году после Аустерлица, но закончили арку лишь в 1836-м; вокруг сходятся двенадцать проспектов, а под ней покоится Неизвестный солдат с вечным огнём.",
+    "zh": "拿破仑在1806年奥斯特里茨战役后下令修建，直到1836年才完工；十二条大道在它周围交会，门下安葬着无名烈士，长明火日夜不熄。",
+    "hi": "नेपोलियन ने आउस्टरलित्ज़ के बाद 1806 में इसका आदेश दिया, पर यह 1836 में जाकर पूरा हुआ; इसके चारों ओर बारह मार्ग मिलते हैं, और इसके नीचे अपनी अमर ज्योति के साथ अज्ञात सैनिक विश्राम करता है।",
+    "ar": "أمر به نابليون عام 1806 بعد أوسترليتز، لكنه لم يكتمل إلا عام 1836؛ تلتقي حوله اثنتا عشرة جادة، وتحته يرقد الجندي المجهول مع شعلته الأبدية."
+   }
+  },
+  {
+   "qid": "Q243",
+   "lat": 48.85826,
+   "lon": 2.2945,
+   "type": "landmark",
+   "note": {
+    "en": "Built for the World's Fair of 1889, it was meant to last twenty years; at 300 metres it was the tallest structure in the world until 1930.",
+    "es": "Se construyó para la Exposición Universal de 1889 y debía durar veinte años; con sus 300 metros fue la estructura más alta del mundo hasta 1930.",
+    "fr": "Construite pour l’Exposition universelle de 1889, elle ne devait durer que vingt ans ; avec ses 300 mètres, elle fut la plus haute structure du monde jusqu’en 1930.",
+    "pt": "Construída para a Exposição Universal de 1889, devia durar vinte anos; com os seus 300 metros foi a estrutura mais alta do mundo até 1930.",
+    "it": "Costruita per l’Esposizione universale del 1889, doveva durare vent’anni; con i suoi 300 metri fu la struttura più alta del mondo fino al 1930.",
+    "de": "Für die Weltausstellung 1889 gebaut, sollte er nur zwanzig Jahre stehen; mit 300 Metern war er bis 1930 das höchste Bauwerk der Welt.",
+    "ru": "Её построили к Всемирной выставке 1889 года и собирались простоять ей лишь двадцать лет; со своими 300 метрами до 1930 года она была самым высоким сооружением в мире.",
+    "zh": "铁塔为1889年世界博览会而建，原计划只保留二十年；它高300米，直到1930年都是世界上最高的建筑物。",
+    "hi": "यह 1889 के विश्व मेले के लिए बना था और इसे बस बीस साल टिकना था; 300 मीटर के साथ यह 1930 तक दुनिया की सबसे ऊँची संरचना रहा।",
+    "ar": "بُني لمعرض باريس العالمي عام 1889 وكان يُفترض أن يبقى عشرين عامًا فقط؛ وبارتفاع 300 متر ظل أعلى منشأة في العالم حتى 1930."
+   }
+  },
+  {
+   "qid": "Q188977",
+   "lat": 48.85595,
+   "lon": 2.31264,
+   "type": "landmark",
+   "note": {
+    "en": "Louis XIV founded it in 1670 as a home for wounded and old soldiers; under its golden dome lies Napoleon, whose remains came back from Saint Helena in 1840.",
+    "es": "Luis XIV lo fundó en 1670 como casa para soldados heridos y viejos; bajo su cúpula dorada reposa Napoleón, cuyos restos volvieron de Santa Elena en 1840.",
+    "fr": "Louis XIV le fonda en 1670 pour accueillir les soldats blessés et âgés ; sous son dôme doré repose Napoléon, dont les cendres revinrent de Sainte-Hélène en 1840.",
+    "pt": "Luís XIV fundou-o em 1670 como casa para soldados feridos e velhos; sob a sua cúpula dourada repousa Napoleão, cujos restos voltaram de Santa Helena em 1840.",
+    "it": "Luigi XIV lo fondò nel 1670 come casa per i soldati feriti e anziani; sotto la sua cupola dorata riposa Napoleone, i cui resti tornarono da Sant’Elena nel 1840.",
+    "de": "Ludwig XIV. gründete es 1670 als Heim für verwundete und alte Soldaten; unter seiner goldenen Kuppel ruht Napoleon, dessen Gebeine 1840 von Sankt Helena zurückkehrten.",
+    "ru": "Людовик XIV основал его в 1670 году как приют для раненых и старых солдат; под золотым куполом покоится Наполеон, чей прах вернули с острова Святой Елены в 1840 году.",
+    "zh": "路易十四于1670年创建荣军院，收容伤残和年老的士兵；金色穹顶下安葬着拿破仑，他的遗骸于1840年从圣赫勒拿岛运回。",
+    "hi": "लुई चौदहवें ने 1670 में इसे घायल और बूढ़े सैनिकों के घर के रूप में स्थापित किया; इसके सुनहरे गुंबद के नीचे नेपोलियन सोया है, जिसके अवशेष 1840 में सेंट हेलेना से लौटे।",
+    "ar": "أسسه لويس الرابع عشر عام 1670 دارًا للجنود الجرحى والمسنّين؛ وتحت قبته الذهبية يرقد نابليون، الذي أُعيد رفاته من جزيرة سانت هيلانة عام 1840."
+   }
+  },
+  {
+   "qid": "Q188856",
+   "lat": 48.84619,
+   "lon": 2.34614,
+   "type": "landmark",
+   "note": {
+    "en": "Begun as a church for Saint Genevieve, in 1791 it became the resting place of France's great men and women; here in 1851 Foucault's pendulum showed that the Earth turns.",
+    "es": "Empezado como iglesia de santa Genoveva, en 1791 pasó a ser el lugar de descanso de los grandes hombres y mujeres de Francia; aquí el péndulo de Foucault mostró en 1851 que la Tierra gira.",
+    "fr": "Commencé comme église Sainte-Geneviève, il devint en 1791 le lieu de repos des grands hommes et femmes de France ; ici, en 1851, le pendule de Foucault montra que la Terre tourne.",
+    "pt": "Começado como igreja de Santa Genoveva, em 1791 tornou-se o lugar de repouso dos grandes homens e mulheres de França; aqui o pêndulo de Foucault mostrou em 1851 que a Terra gira.",
+    "it": "Iniziato come chiesa di santa Genoveffa, nel 1791 divenne il luogo di riposo dei grandi uomini e donne di Francia; qui nel 1851 il pendolo di Foucault mostrò che la Terra gira.",
+    "de": "Als Kirche der heiligen Genoveva begonnen, wurde es 1791 die Ruhestätte großer Männer und Frauen Frankreichs; hier zeigte 1851 Foucaults Pendel, dass sich die Erde dreht.",
+    "ru": "Начатый как церковь святой Женевьевы, в 1791 году он стал усыпальницей великих людей Франции; здесь в 1851 году маятник Фуко показал, что Земля вращается.",
+    "zh": "先贤祠起初是献给圣日内维耶的教堂，1791年成为安葬法国伟人的地方；1851年，傅科摆在这里证明了地球在自转。",
+    "hi": "संत जेनेवीव के गिरजाघर के रूप में शुरू हुआ यह 1791 में फ़्रांस की महान हस्तियों का विश्राम स्थल बना; यहीं 1851 में फ़ूको के लोलक ने दिखाया कि पृथ्वी घूमती है।",
+    "ar": "بدأ كنيسةً للقديسة جنفييف، وصار عام 1791 مثوى عظماء فرنسا من الرجال والنساء؛ وهنا أظهر بندول فوكو عام 1851 أن الأرض تدور."
+   }
+  },
+  {
+   "qid": "Q2981",
+   "lat": 48.85299,
+   "lon": 2.34996,
+   "type": "landmark",
+   "note": {
+    "en": "Begun in 1163 on the Île de la Cité; on 15 April 2019 a fire brought down its spire and roof, and after five years of work it reopened in December 2024.",
+    "es": "Se empezó en 1163 en la isla de la Cité; el 15 de abril de 2019 un incendio derribó su aguja y su tejado, y tras cinco años de obras reabrió en diciembre de 2024.",
+    "fr": "Commencée en 1163 sur l’île de la Cité ; le 15 avril 2019, un incendie abattit sa flèche et sa toiture, et après cinq ans de travaux elle rouvrit en décembre 2024.",
+    "pt": "Começou-se em 1163 na ilha da Cité; a 15 de abril de 2019 um incêndio derrubou a sua flecha e o telhado, e após cinco anos de obras reabriu em dezembro de 2024.",
+    "it": "Iniziata nel 1163 sull’Île de la Cité; il 15 aprile 2019 un incendio ne abbatté la guglia e il tetto, e dopo cinque anni di lavori riaprì nel dicembre 2024.",
+    "de": "1163 auf der Île de la Cité begonnen; am 15. April 2019 brachte ein Brand Vierungsturm und Dach zum Einsturz, nach fünf Jahren Arbeit wurde sie im Dezember 2024 wiedereröffnet.",
+    "ru": "Собор начали строить в 1163 году на острове Сите; 15 апреля 2019 года пожар обрушил шпиль и крышу, а после пяти лет работ собор вновь открылся в декабре 2024 года.",
+    "zh": "巴黎圣母院于1163年在西岱岛动工；2019年4月15日的大火烧塌了尖塔和屋顶，经过五年修复，于2024年12月重新开放。",
+    "hi": "सीते द्वीप पर 1163 में शुरू हुआ; 15 अप्रैल 2019 की आग में इसका शिखर और छत गिर गए, और पाँच साल के काम के बाद यह दिसंबर 2024 में फिर खुला।",
+    "ar": "بدأ بناؤها عام 1163 في جزيرة لا سيتيه؛ وفي 15 أبريل 2019 أسقط حريق برجها المدبّب وسقفها، وبعد خمس سنوات من العمل أُعيد افتتاحها في ديسمبر 2024."
+   }
+  },
+  {
+   "qid": "Q28785",
+   "lat": 48.88667,
+   "lon": 2.34303,
+   "type": "landmark",
+   "note": {
+    "en": "Built from 1875 to 1914 on Montmartre, the highest point in Paris; its stone gives off calcite when it rains, so the basilica stays white.",
+    "es": "Se levantó de 1875 a 1914 en Montmartre, el punto más alto de París; su piedra suelta calcita cuando llueve, y por eso la basílica sigue tan blanca.",
+    "fr": "Élevée de 1875 à 1914 sur Montmartre, le point culminant de Paris ; sa pierre libère de la calcite quand il pleut, et c’est pourquoi la basilique reste si blanche.",
+    "pt": "Ergueu-se de 1875 a 1914 em Montmartre, o ponto mais alto de Paris; a sua pedra liberta calcite quando chove, e por isso a basílica continua tão branca.",
+    "it": "Costruita dal 1875 al 1914 su Montmartre, il punto più alto di Parigi; la sua pietra rilascia calcite quando piove, ed è per questo che la basilica resta così bianca.",
+    "de": "Von 1875 bis 1914 auf dem Montmartre erbaut, dem höchsten Punkt von Paris; ihr Stein gibt bei Regen Kalzit ab, deshalb bleibt die Basilika so weiß.",
+    "ru": "Возведена в 1875–1914 годах на Монмартре, высшей точке Парижа; её камень под дождём выделяет кальцит, поэтому базилика остаётся такой белой.",
+    "zh": "圣心大教堂于1875至1914年建在巴黎最高点蒙马特高地；它的石材遇雨会析出方解石，所以教堂一直这么洁白。",
+    "hi": "1875 से 1914 तक पेरिस के सबसे ऊँचे स्थान मोंमार्त्र पर बना; बारिश होने पर इसका पत्थर कैल्साइट छोड़ता है, इसीलिए यह गिरजाघर इतना सफ़ेद रहता है।",
+    "ar": "شُيّدت بين 1875 و1914 على تلة مونمارتر، أعلى نقطة في باريس؛ ويُطلق حجرها الكالسيت حين تمطر، ولذلك تبقى الكنيسة بيضاء ناصعة."
+   }
+  }
+ ]
+}
