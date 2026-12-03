@@ -1,0 +1,205 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "londres_stonehenge",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "art"
+ ],
+ "i18n": {
+  "en": {
+   "title": "London, Windsor and Stonehenge",
+   "summary": "From the Thames to Salisbury Plain: Tower Bridge, the Tower of London, St Paul's, Westminster, Windsor Castle, Winchester, the stone circle of Stonehenge and the tallest spire in Britain."
+  },
+  "es": {
+   "title": "Londres, Windsor y Stonehenge",
+   "summary": "Del Támesis a la llanura de Salisbury: el Tower Bridge, la Torre de Londres, San Pablo, Westminster, el castillo de Windsor, Winchester, el círculo de piedras de Stonehenge y la aguja más alta de Gran Bretaña."
+  },
+  "fr": {
+   "title": "Londres, Windsor et Stonehenge",
+   "summary": "De la Tamise à la plaine de Salisbury : Tower Bridge, la Tour de Londres, Saint-Paul, Westminster, le château de Windsor, Winchester, le cercle de pierres de Stonehenge et la plus haute flèche de Grande-Bretagne."
+  },
+  "pt": {
+   "title": "Londres, Windsor e Stonehenge",
+   "summary": "Do Tamisa à planície de Salisbury: a Tower Bridge, a Torre de Londres, São Paulo, Westminster, o castelo de Windsor, Winchester, o círculo de pedras de Stonehenge e a flecha mais alta da Grã-Bretanha."
+  },
+  "it": {
+   "title": "Londra, Windsor e Stonehenge",
+   "summary": "Dal Tamigi alla piana di Salisbury: il Tower Bridge, la Torre di Londra, St Paul, Westminster, il castello di Windsor, Winchester, il cerchio di pietre di Stonehenge e la guglia più alta della Gran Bretagna."
+  },
+  "de": {
+   "title": "London, Windsor und Stonehenge",
+   "summary": "Von der Themse zur Ebene von Salisbury: Tower Bridge, Tower of London, St Paul’s, Westminster, Windsor Castle, Winchester, der Steinkreis von Stonehenge und der höchste Kirchturm Großbritanniens."
+  },
+  "ru": {
+   "title": "Лондон, Виндзор и Стоунхендж",
+   "summary": "От Темзы до Солсберийской равнины: Тауэрский мост, Тауэр, собор Святого Павла, Вестминстер, Виндзорский замок, Винчестер, каменный круг Стоунхенджа и самый высокий шпиль Британии."
+  },
+  "zh": {
+   "title": "伦敦、温莎与巨石阵",
+   "summary": "从泰晤士河飞到索尔兹伯里平原：塔桥、伦敦塔、圣保罗大教堂、威斯敏斯特宫、温莎城堡、温彻斯特、巨石阵和英国最高的教堂尖塔。"
+  },
+  "hi": {
+   "title": "लंदन, विंडसर और स्टोनहेंज",
+   "summary": "टेम्स से सैलिसबरी के मैदान तक: टावर ब्रिज, लंदन टावर, सेंट पॉल, वेस्टमिंस्टर, विंडसर क़िला, विंचेस्टर, स्टोनहेंज का पत्थरों का घेरा और ब्रिटेन का सबसे ऊँचा शिखर।"
+  },
+  "ar": {
+   "title": "لندن ووندسور وستونهنج",
+   "summary": "من نهر التايمز إلى سهل سالزبوري: جسر البرج وبرج لندن وكاتدرائية القديس بولس ووستمنستر وقلعة وندسور ووينشستر ودائرة أحجار ستونهنج وأعلى برج كنسي في بريطانيا."
+  }
+ },
+ "start": {
+  "lat": 51.461,
+  "lon": -0.063,
+  "alt": 500,
+  "heading": 350
+ },
+ "stops": [
+  {
+   "qid": "Q83125",
+   "lat": 51.50552,
+   "lon": -0.07537,
+   "type": "landmark",
+   "note": {
+    "en": "Opened in 1894, its two roadways still lift to let tall ships pass towards the Pool of London; the high walkways joining the towers were built for pedestrians.",
+    "es": "Inaugurado en 1894, sus dos tableros aún se levantan para dejar pasar los barcos altos; las pasarelas altas que unen las torres se hicieron para los peatones.",
+    "fr": "Ouvert en 1894, ses deux tabliers se lèvent encore pour laisser passer les grands navires ; les passerelles hautes entre les tours furent faites pour les piétons.",
+    "pt": "Inaugurada em 1894, os seus dois tabuleiros ainda se levantam para deixar passar os navios altos; as passagens altas que unem as torres foram feitas para os peões.",
+    "it": "Inaugurato nel 1894, i suoi due impalcati si sollevano ancora per far passare le navi alte; le passerelle in alto tra le torri furono costruite per i pedoni.",
+    "de": "1894 eröffnet, heben sich ihre zwei Fahrbahnen noch heute für hohe Schiffe; die hohen Stege zwischen den Türmen waren für Fußgänger gedacht.",
+    "ru": "Открытый в 1894 году, мост до сих пор поднимает два пролёта, пропуская высокие суда; верхние галереи между башнями строили для пешеходов.",
+    "zh": "塔桥于1894年通车，两段桥面至今仍会升起，让高大的船只通过；连接两座塔楼的高空走道原本是为行人修建的。",
+    "hi": "1894 में खुले इस पुल के दो हिस्से आज भी ऊँचे जहाज़ों को रास्ता देने के लिए उठते हैं; मीनारों को जोड़ने वाले ऊँचे पैदल रास्ते पैदल यात्रियों के लिए बने थे।",
+    "ar": "افتُتح عام 1894، وما زال جزءا طريقه يرتفعان لعبور السفن العالية؛ أما الممرّان العلويان بين البرجين فبُنيا للمشاة."
+   }
+  },
+  {
+   "qid": "Q62378",
+   "lat": 51.50808,
+   "lon": -0.07608,
+   "type": "landmark",
+   "note": {
+    "en": "William the Conqueror built its White Tower around 1078; the Crown Jewels are kept here, and legend says the kingdom will fall if the ravens ever leave.",
+    "es": "Guillermo el Conquistador levantó su Torre Blanca hacia 1078; aquí se guardan las Joyas de la Corona, y la leyenda dice que el reino caerá si los cuervos se marchan.",
+    "fr": "Guillaume le Conquérant éleva sa Tour Blanche vers 1078 ; on y garde les joyaux de la Couronne, et la légende dit que le royaume tombera si les corbeaux s’en vont.",
+    "pt": "Guilherme, o Conquistador, ergueu a sua Torre Branca por volta de 1078; aqui guardam-se as Joias da Coroa, e a lenda diz que o reino cairá se os corvos partirem.",
+    "it": "Guglielmo il Conquistatore costruì la sua Torre Bianca verso il 1078; qui sono custoditi i Gioielli della Corona, e la leggenda dice che il regno cadrà se i corvi se ne andranno.",
+    "de": "Wilhelm der Eroberer baute um 1078 den White Tower; hier werden die Kronjuwelen aufbewahrt, und die Sage sagt, das Königreich falle, wenn die Raben je fortfliegen.",
+    "ru": "Белую башню построил Вильгельм Завоеватель около 1078 года; здесь хранятся королевские регалии, а легенда гласит, что королевство падёт, если вороны покинут крепость.",
+    "zh": "征服者威廉约在1078年建造了白塔；英国王冠珠宝就收藏在这里，传说如果渡鸦离开，王国就会覆灭。",
+    "hi": "विलियम विजेता ने लगभग 1078 में इसका सफ़ेद टावर बनवाया; यहाँ राजमुकुट के रत्न रखे हैं, और कथा है कि अगर कौवे यहाँ से चले गए तो राज्य गिर जाएगा।",
+    "ar": "بنى وليام الفاتح برجه الأبيض نحو عام 1078؛ وتُحفظ هنا جواهر التاج، وتقول الأسطورة إن المملكة ستسقط إن رحلت الغربان عنه."
+   }
+  },
+  {
+   "qid": "Q173882",
+   "lat": 51.51379,
+   "lon": -0.09831,
+   "type": "landmark",
+   "note": {
+    "en": "Christopher Wren rebuilt it after the Great Fire of 1666 and finished it in 1710; its dome, 111 metres high, has a gallery where a whisper carries round the wall.",
+    "es": "Christopher Wren la reconstruyó tras el gran incendio de 1666 y la terminó en 1710; su cúpula, de 111 metros, tiene una galería donde un susurro recorre todo el muro.",
+    "fr": "Christopher Wren la rebâtit après le grand incendie de 1666 et l’acheva en 1710 ; sa coupole, haute de 111 mètres, a une galerie où un murmure fait le tour du mur.",
+    "pt": "Christopher Wren reconstruiu-a depois do grande incêndio de 1666 e terminou-a em 1710; a sua cúpula, com 111 metros, tem uma galeria onde um sussurro percorre toda a parede.",
+    "it": "Christopher Wren la ricostruì dopo il grande incendio del 1666 e la terminò nel 1710; la sua cupola, alta 111 metri, ha una galleria dove un sussurro fa il giro del muro.",
+    "de": "Christopher Wren baute sie nach dem Großen Brand von 1666 neu und vollendete sie 1710; ihre 111 Meter hohe Kuppel hat eine Galerie, in der ein Flüstern rund um die Wand wandert.",
+    "ru": "Кристофер Рен отстроил его после Великого пожара 1666 года и закончил в 1710 году; в куполе высотой 111 метров есть галерея, где шёпот обходит всю стену.",
+    "zh": "1666年伦敦大火后，克里斯托弗·雷恩重建了这座大教堂，并于1710年完工；它111米高的穹顶里有一条回音廊，低声细语能沿着墙传一整圈。",
+    "hi": "1666 की भीषण आग के बाद क्रिस्टोफ़र रेन ने इसे दोबारा बनाया और 1710 में पूरा किया; इसके 111 मीटर ऊँचे गुंबद में एक दीर्घा है जहाँ फुसफुसाहट पूरी दीवार पर घूम जाती है।",
+    "ar": "أعاد كريستوفر رين بناءها بعد الحريق الكبير عام 1666 وأتمّها عام 1710؛ وفي قبتها البالغ ارتفاعها 111 مترًا رواق ينتقل فيه الهمس على امتداد الجدار."
+   }
+  },
+  {
+   "qid": "Q62408",
+   "lat": 51.49932,
+   "lon": -0.12458,
+   "type": "landmark",
+   "note": {
+    "en": "After the fire of 1834, Barry and Pugin rebuilt the palace of Parliament; Big Ben is not the tower but its great bell, which weighs 13.7 tonnes.",
+    "es": "Tras el incendio de 1834, Barry y Pugin reconstruyeron el palacio del Parlamento; el Big Ben no es la torre, sino su gran campana, que pesa 13,7 toneladas.",
+    "fr": "Après l’incendie de 1834, Barry et Pugin rebâtirent le palais du Parlement ; Big Ben n’est pas la tour mais sa grosse cloche, qui pèse 13,7 tonnes.",
+    "pt": "Depois do incêndio de 1834, Barry e Pugin reconstruíram o palácio do Parlamento; o Big Ben não é a torre, mas o seu grande sino, que pesa 13,7 toneladas.",
+    "it": "Dopo l’incendio del 1834, Barry e Pugin ricostruirono il palazzo del Parlamento; il Big Ben non è la torre ma la sua grande campana, che pesa 13,7 tonnellate.",
+    "de": "Nach dem Brand von 1834 bauten Barry und Pugin den Parlamentspalast neu; Big Ben ist nicht der Turm, sondern seine große Glocke, die 13,7 Tonnen wiegt.",
+    "ru": "После пожара 1834 года Барри и Пьюджин отстроили здание парламента; Биг-Бен — это не башня, а её большой колокол весом 13,7 тонны.",
+    "zh": "1834年大火之后，巴里和普金重建了议会大厦；大本钟其实不是钟楼，而是楼里那口重13.7吨的大钟。",
+    "hi": "1834 की आग के बाद बैरी और प्यूजिन ने संसद भवन को फिर से बनाया; बिग बेन मीनार नहीं, बल्कि उसका 13.7 टन भारी बड़ा घंटा है।",
+    "ar": "بعد حريق 1834 أعاد باري وبوجين بناء قصر البرلمان؛ وبيغ بن ليس البرج بل جرسه الكبير الذي يزن 13.7 طنًا."
+   }
+  },
+  {
+   "qid": "Q42646",
+   "lat": 51.48393,
+   "lon": -0.60439,
+   "type": "landmark",
+   "note": {
+    "en": "Founded by William the Conqueror after 1066, it is the oldest and largest castle in the world still lived in; its Round Tower stands on the original mound.",
+    "es": "Fundado por Guillermo el Conquistador después de 1066, es el castillo habitado más antiguo y más grande del mundo; su Torre Redonda se alza sobre el montículo original.",
+    "fr": "Fondé par Guillaume le Conquérant après 1066, c’est le plus ancien et le plus grand château habité du monde ; sa Tour Ronde se dresse sur la motte d’origine.",
+    "pt": "Fundado por Guilherme, o Conquistador, depois de 1066, é o castelo habitado mais antigo e maior do mundo; a sua Torre Redonda ergue-se sobre o monte original.",
+    "it": "Fondato da Guglielmo il Conquistatore dopo il 1066, è il castello abitato più antico e più grande del mondo; la sua Torre Rotonda sorge sulla motta originale.",
+    "de": "Von Wilhelm dem Eroberer nach 1066 gegründet, ist es die älteste und größte noch bewohnte Burg der Welt; ihr Round Tower steht auf dem ursprünglichen Burghügel.",
+    "ru": "Основанный Вильгельмом Завоевателем после 1066 года, это самый старый и самый большой из обитаемых замков мира; его Круглая башня стоит на первоначальном холме.",
+    "zh": "温莎城堡由征服者威廉在1066年后创建，是世界上仍有人居住的最古老、最大的城堡；圆塔就建在最初的土丘上。",
+    "hi": "1066 के बाद विलियम विजेता द्वारा स्थापित यह दुनिया का सबसे पुराना और सबसे बड़ा बसा हुआ क़िला है; इसका गोल टावर मूल टीले पर खड़ा है।",
+    "ar": "أسسها وليام الفاتح بعد عام 1066، وهي أقدم قلعة مأهولة في العالم وأكبرها؛ ويقوم برجها المستدير على التلّ الأصلي."
+   }
+  },
+  {
+   "qid": "Q476529",
+   "lat": 51.06072,
+   "lon": -1.31333,
+   "type": "landmark",
+   "note": {
+    "en": "One of the longest Gothic cathedrals in Europe; the novelist Jane Austen is buried in its nave.",
+    "es": "Es una de las catedrales góticas más largas de Europa; en su nave está enterrada la novelista Jane Austen.",
+    "fr": "C’est l’une des plus longues cathédrales gothiques d’Europe ; la romancière Jane Austen est enterrée dans sa nef.",
+    "pt": "É uma das catedrais góticas mais longas da Europa; na sua nave está sepultada a romancista Jane Austen.",
+    "it": "È una delle cattedrali gotiche più lunghe d’Europa; nella sua navata è sepolta la scrittrice Jane Austen.",
+    "de": "Sie ist eine der längsten gotischen Kathedralen Europas; im Langhaus ist die Schriftstellerin Jane Austen begraben.",
+    "ru": "Это один из самых длинных готических соборов Европы; в его нефе похоронена писательница Джейн Остин.",
+    "zh": "这是欧洲最长的哥特式大教堂之一；小说家简·奥斯汀就安葬在它的中殿里。",
+    "hi": "यह यूरोप के सबसे लंबे गॉथिक कैथेड्रलों में से एक है; उपन्यासकार जेन ऑस्टेन इसके मध्य भाग में दफ़न हैं।",
+    "ar": "إنها من أطول الكاتدرائيات القوطية في أوروبا؛ وفي صحنها دُفنت الروائية جين أوستن."
+   }
+  },
+  {
+   "qid": "Q39671",
+   "lat": 51.17886,
+   "lon": -1.82619,
+   "type": "landmark",
+   "note": {
+    "en": "Raised between about 3000 and 2000 BC, it lines up with the midsummer sunrise and the midwinter sunset; its smaller bluestones were brought from Wales, over 200 km away.",
+    "es": "Se levantó entre el 3000 y el 2000 a. C. y se alinea con la salida del sol en el solsticio de verano y la puesta en el de invierno; sus piedras azules pequeñas vinieron de Gales, a más de 200 km.",
+    "fr": "Élevé entre 3000 et 2000 av. J.-C. environ, il est aligné sur le lever du soleil au solstice d’été et son coucher au solstice d’hiver ; ses petites pierres bleues vinrent du pays de Galles, à plus de 200 km.",
+    "pt": "Erguido entre cerca de 3000 e 2000 a. C., está alinhado com o nascer do sol no solstício de verão e o pôr do sol no de inverno; as suas pequenas pedras azuis vieram do País de Gales, a mais de 200 km.",
+    "it": "Innalzato tra il 3000 e il 2000 a.C. circa, è allineato con l’alba del solstizio d’estate e il tramonto di quello d’inverno; le sue piccole pietre blu vennero dal Galles, a oltre 200 km.",
+    "de": "Zwischen etwa 3000 und 2000 v. Chr. errichtet, ist es auf den Sonnenaufgang zur Sommer- und den Sonnenuntergang zur Wintersonnenwende ausgerichtet; die kleineren Blausteine kamen aus über 200 km entferntem Wales.",
+    "ru": "Возведённый примерно между 3000 и 2000 годами до н. э., он ориентирован на восход солнца в летнее солнцестояние и закат в зимнее; малые «голубые камни» привезли из Уэльса, более чем за 200 км.",
+    "zh": "巨石阵约建于公元前3000年至前2000年，对准夏至的日出和冬至的日落；较小的青石是从200多公里外的威尔士运来的。",
+    "hi": "लगभग 3000 से 2000 ईसा पूर्व के बीच बना यह घेरा ग्रीष्म संक्रांति के सूर्योदय और शीत संक्रांति के सूर्यास्त की सीध में है; इसके छोटे नीले पत्थर 200 किमी से ज़्यादा दूर वेल्स से लाए गए थे।",
+    "ar": "أُقيم بين نحو 3000 و2000 قبل الميلاد، وهو مصطفّ مع شروق الشمس في الانقلاب الصيفي وغروبها في الانقلاب الشتوي؛ وجُلبت حجارته الزرقاء الصغيرة من ويلز على بعد أكثر من 200 كيلومتر."
+   }
+  },
+  {
+   "qid": "Q390150",
+   "lat": 51.06496,
+   "lon": -1.79733,
+   "type": "landmark",
+   "note": {
+    "en": "Built in just 38 years, from 1220 to 1258; its 123-metre spire is the tallest in Britain, and it keeps one of the four surviving original copies of Magna Carta of 1215.",
+    "es": "Se construyó en solo 38 años, de 1220 a 1258; su aguja de 123 metros es la más alta de Gran Bretaña, y guarda una de las cuatro copias originales que quedan de la Carta Magna de 1215.",
+    "fr": "Construite en 38 ans seulement, de 1220 à 1258 ; sa flèche de 123 mètres est la plus haute de Grande-Bretagne, et elle garde l’un des quatre exemplaires originaux conservés de la Grande Charte de 1215.",
+    "pt": "Construída em apenas 38 anos, de 1220 a 1258; a sua flecha de 123 metros é a mais alta da Grã-Bretanha, e guarda uma das quatro cópias originais que restam da Magna Carta de 1215.",
+    "it": "Costruita in soli 38 anni, dal 1220 al 1258; la sua guglia di 123 metri è la più alta della Gran Bretagna, e custodisce una delle quattro copie originali rimaste della Magna Carta del 1215.",
+    "de": "In nur 38 Jahren gebaut, von 1220 bis 1258; ihr 123 Meter hoher Turm ist der höchste Großbritanniens, und sie bewahrt eine der vier erhaltenen Originalausfertigungen der Magna Carta von 1215.",
+    "ru": "Построен всего за 38 лет, с 1220 по 1258 год; его 123-метровый шпиль — самый высокий в Британии, и здесь хранится один из четырёх сохранившихся подлинников Великой хартии вольностей 1215 года.",
+    "zh": "大教堂从1220年到1258年只用了38年就建成；它123米高的尖塔是英国最高的，教堂里还保存着1215年《大宪章》现存的四份原件之一。",
+    "hi": "1220 से 1258 तक सिर्फ़ 38 वर्षों में बना; इसका 123 मीटर ऊँचा शिखर ब्रिटेन में सबसे ऊँचा है, और इसमें 1215 के मैग्ना कार्टा की बची हुई चार मूल प्रतियों में से एक रखी है।",
+    "ar": "بُنيت في 38 عامًا فقط بين 1220 و1258؛ برجها المدبّب بارتفاع 123 مترًا هو الأعلى في بريطانيا، وتحفظ إحدى النسخ الأصلية الأربع الباقية من الماغنا كارتا لعام 1215."
+   }
+  }
+ ]
+}
