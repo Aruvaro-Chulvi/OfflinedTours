@@ -1,0 +1,169 @@
+{
+ "format": "offlined-tour/1",
+ "slug": "estambul",
+ "game": "flight",
+ "author": "Álvaro C. Chulvi",
+ "license": "CC-BY-4.0",
+ "themes": [
+  "history",
+  "religion"
+ ],
+ "i18n": {
+  "en": {
+   "title": "Istanbul between two continents",
+   "summary": "Over the old city and the Bosphorus: Hagia Sophia, the Blue Mosque with its six minarets, Topkapı Palace, Sinan's Süleymaniye Mosque, the Galata Tower and Dolmabahçe Palace on the water."
+  },
+  "es": {
+   "title": "Estambul entre dos continentes",
+   "summary": "Sobre la ciudad vieja y el Bósforo: Santa Sofía, la Mezquita Azul con sus seis minaretes, el palacio de Topkapı, la mezquita de Süleymaniye de Sinán, la torre de Gálata y el palacio de Dolmabahçe junto al agua."
+  },
+  "fr": {
+   "title": "Istanbul entre deux continents",
+   "summary": "Au-dessus de la vieille ville et du Bosphore : Sainte-Sophie, la Mosquée bleue et ses six minarets, le palais de Topkapı, la mosquée Süleymaniye de Sinan, la tour de Galata et le palais de Dolmabahçe au bord de l’eau."
+  },
+  "pt": {
+   "title": "Istambul entre dois continentes",
+   "summary": "Sobre a cidade velha e o Bósforo: Santa Sofia, a Mesquita Azul com os seus seis minaretes, o palácio de Topkapı, a mesquita de Süleymaniye de Sinan, a torre de Gálata e o palácio de Dolmabahçe junto à água."
+  },
+  "it": {
+   "title": "Istanbul tra due continenti",
+   "summary": "Sopra la città vecchia e il Bosforo: Santa Sofia, la Moschea Blu con i suoi sei minareti, il palazzo di Topkapı, la moschea Süleymaniye di Sinan, la torre di Galata e il palazzo di Dolmabahçe sull’acqua."
+  },
+  "de": {
+   "title": "Istanbul zwischen zwei Kontinenten",
+   "summary": "Über der Altstadt und dem Bosporus: die Hagia Sophia, die Blaue Moschee mit ihren sechs Minaretten, der Topkapı-Palast, Sinans Süleymaniye-Moschee, der Galataturm und der Dolmabahçe-Palast am Wasser."
+  },
+  "ru": {
+   "title": "Стамбул между двумя континентами",
+   "summary": "Над старым городом и Босфором: Святая София, Голубая мечеть с шестью минаретами, дворец Топкапы, мечеть Сулеймание работы Синана, Галатская башня и дворец Долмабахче на берегу."
+  },
+  "zh": {
+   "title": "横跨两大洲的伊斯坦布尔",
+   "summary": "飞越老城和博斯普鲁斯海峡：圣索菲亚大教堂、有六座宣礼塔的蓝色清真寺、托普卡帕宫、锡南设计的苏莱曼尼耶清真寺、加拉塔塔和水边的多尔玛巴赫切宫。"
+  },
+  "hi": {
+   "title": "दो महाद्वीपों के बीच इस्तांबुल",
+   "summary": "पुराने शहर और बॉस्फ़ोरस के ऊपर: आया सोफ़िया, छह मीनारों वाली नीली मस्जिद, तोपकापी महल, सिनान की सुलेमानिये मस्जिद, गलाता मीनार और पानी किनारे दोल्माबाह्चे महल।"
+  },
+  "ar": {
+   "title": "إسطنبول بين قارتين",
+   "summary": "فوق المدينة القديمة والبوسفور: آيا صوفيا، والمسجد الأزرق بمآذنه الست، وقصر طوب قابي، وجامع السليمانية من تصميم سنان، وبرج غلطة، وقصر دولما بهجة على الماء."
+  }
+ },
+ "start": {
+  "lat": 41.0449,
+  "lon": 29.0153,
+  "alt": 500,
+  "heading": 216
+ },
+ "stops": [
+  {
+   "qid": "Q12506",
+   "lat": 41.00852,
+   "lon": 28.98005,
+   "type": "landmark",
+   "note": {
+    "en": "Justinian finished it in 537; for nearly a thousand years it was the largest cathedral in the world, then a mosque from 1453, a museum from 1934 and a mosque again since 2020.",
+    "es": "Justiniano la terminó en 537; durante casi mil años fue la mayor catedral del mundo, mezquita desde 1453, museo desde 1934 y otra vez mezquita desde 2020.",
+    "fr": "Justinien l’acheva en 537 ; pendant près de mille ans ce fut la plus grande cathédrale du monde, puis une mosquée dès 1453, un musée dès 1934 et de nouveau une mosquée depuis 2020.",
+    "pt": "Justiniano terminou-a em 537; durante quase mil anos foi a maior catedral do mundo, mesquita desde 1453, museu desde 1934 e de novo mesquita desde 2020.",
+    "it": "Giustiniano la terminò nel 537; per quasi mille anni fu la più grande cattedrale del mondo, moschea dal 1453, museo dal 1934 e di nuovo moschea dal 2020.",
+    "de": "Justinian vollendete sie 537; fast tausend Jahre war sie die größte Kathedrale der Welt, ab 1453 Moschee, ab 1934 Museum und seit 2020 wieder Moschee.",
+    "ru": "Юстиниан завершил её в 537 году; почти тысячу лет это был крупнейший собор мира, с 1453 года — мечеть, с 1934 года — музей, а с 2020 года снова мечеть.",
+    "zh": "查士丁尼于537年建成这座教堂；近一千年里它都是世界上最大的大教堂，1453年起成为清真寺，1934年改为博物馆，2020年起又恢复为清真寺。",
+    "hi": "जस्टिनियन ने इसे 537 में पूरा किया; लगभग एक हज़ार साल तक यह दुनिया का सबसे बड़ा कैथेड्रल रहा, 1453 से मस्जिद, 1934 से संग्रहालय और 2020 से फिर मस्जिद है।",
+    "ar": "أتمّها جستنيان عام 537؛ وظلت قرابة ألف عام أكبر كاتدرائية في العالم، ثم صارت مسجدًا منذ 1453، ومتحفًا منذ 1934، ومسجدًا من جديد منذ 2020."
+   }
+  },
+  {
+   "qid": "Q80541",
+   "lat": 41.00525,
+   "lon": 28.97688,
+   "type": "landmark",
+   "note": {
+    "en": "Built from 1609 to 1616 for Sultan Ahmed I, it takes its nickname from the blue tiles inside; it is one of the few mosques with six minarets.",
+    "es": "Se levantó de 1609 a 1616 para el sultán Ahmed I y su apodo viene de los azulejos azules de dentro; es una de las pocas mezquitas con seis minaretes.",
+    "fr": "Bâtie de 1609 à 1616 pour le sultan Ahmet Ier, elle doit son surnom aux carreaux bleus de l’intérieur ; c’est l’une des rares mosquées à six minarets.",
+    "pt": "Ergueu-se de 1609 a 1616 para o sultão Ahmed I, e a alcunha vem dos azulejos azuis do interior; é uma das poucas mesquitas com seis minaretes.",
+    "it": "Costruita dal 1609 al 1616 per il sultano Ahmed I, deve il soprannome alle piastrelle blu dell’interno; è una delle poche moschee con sei minareti.",
+    "de": "Von 1609 bis 1616 für Sultan Ahmed I. erbaut, verdankt sie ihren Beinamen den blauen Fliesen im Inneren; sie ist eine der wenigen Moscheen mit sechs Minaretten.",
+    "ru": "Построенная в 1609–1616 годах для султана Ахмеда I, она получила прозвище за синие изразцы внутри; это одна из немногих мечетей с шестью минаретами.",
+    "zh": "这座清真寺于1609至1616年为苏丹艾哈迈德一世修建，因内部的蓝色瓷砖而得名「蓝色清真寺」；它是少数拥有六座宣礼塔的清真寺之一。",
+    "hi": "1609 से 1616 तक सुल्तान अहमद प्रथम के लिए बनी इस मस्जिद का उपनाम भीतर की नीली टाइलों से पड़ा; यह उन गिनी-चुनी मस्जिदों में है जिनकी छह मीनारें हैं।",
+    "ar": "شُيّد بين 1609 و1616 للسلطان أحمد الأول، واكتسب لقبه من البلاط الأزرق في داخله؛ وهو من المساجد القليلة ذات المآذن الست."
+   }
+  },
+  {
+   "qid": "Q170495",
+   "lat": 41.01261,
+   "lon": 28.98437,
+   "type": "landmark",
+   "note": {
+    "en": "For almost four centuries after 1478 the Ottoman sultans ruled from this palace on the point between the Golden Horn and the Sea of Marmara; today it is a museum.",
+    "es": "Durante casi cuatro siglos desde 1478, los sultanes otomanos gobernaron desde este palacio en la punta entre el Cuerno de Oro y el mar de Mármara; hoy es un museo.",
+    "fr": "Pendant près de quatre siècles à partir de 1478, les sultans ottomans gouvernèrent depuis ce palais sur la pointe entre la Corne d’Or et la mer de Marmara ; c’est aujourd’hui un musée.",
+    "pt": "Durante quase quatro séculos a partir de 1478, os sultões otomanos governaram deste palácio na ponta entre o Corno de Ouro e o mar de Mármara; hoje é um museu.",
+    "it": "Per quasi quattro secoli dal 1478 i sultani ottomani governarono da questo palazzo sulla punta tra il Corno d’Oro e il mar di Marmara; oggi è un museo.",
+    "de": "Fast vier Jahrhunderte lang regierten die osmanischen Sultane ab 1478 von diesem Palast auf der Landspitze zwischen Goldenem Horn und Marmarameer; heute ist er ein Museum.",
+    "ru": "Почти четыре века, начиная с 1478 года, османские султаны правили из этого дворца на мысу между Золотым Рогом и Мраморным морем; сегодня здесь музей.",
+    "zh": "从1478年起近四个世纪，奥斯曼苏丹都在这座位于金角湾与马尔马拉海之间岬角上的宫殿里治理帝国；如今它是一座博物馆。",
+    "hi": "1478 से लगभग चार सदियों तक उस्मानी सुल्तानों ने गोल्डन हॉर्न और मरमरा सागर के बीच के इस अंतरीप पर बने महल से शासन किया; आज यह संग्रहालय है।",
+    "ar": "قرابة أربعة قرون منذ 1478 حكم السلاطين العثمانيون من هذا القصر القائم على الرأس بين القرن الذهبي وبحر مرمرة؛ وهو اليوم متحف."
+   }
+  },
+  {
+   "qid": "Q178643",
+   "lat": 41.01606,
+   "lon": 28.96404,
+   "type": "landmark",
+   "note": {
+    "en": "The great architect Sinan built it for Suleiman the Magnificent from 1550 to 1557, on the hill above the Golden Horn; both lie in tombs in its garden.",
+    "es": "El gran arquitecto Sinán la construyó para Solimán el Magnífico de 1550 a 1557, en la colina sobre el Cuerno de Oro; ambos reposan en tumbas de su jardín.",
+    "fr": "Le grand architecte Sinan la bâtit pour Soliman le Magnifique de 1550 à 1557, sur la colline au-dessus de la Corne d’Or ; tous deux reposent dans des tombeaux de son jardin.",
+    "pt": "O grande arquiteto Sinan construiu-a para Solimão, o Magnífico, de 1550 a 1557, na colina sobre o Corno de Ouro; ambos repousam em túmulos do seu jardim.",
+    "it": "Il grande architetto Sinan la costruì per Solimano il Magnifico dal 1550 al 1557, sul colle sopra il Corno d’Oro; entrambi riposano in tombe del suo giardino.",
+    "de": "Der große Baumeister Sinan errichtete sie von 1550 bis 1557 für Süleyman den Prächtigen auf dem Hügel über dem Goldenen Horn; beide ruhen in Grabbauten in ihrem Garten.",
+    "ru": "Великий зодчий Синан построил её для Сулеймана Великолепного в 1550–1557 годах на холме над Золотым Рогом; оба похоронены в гробницах в её саду.",
+    "zh": "伟大的建筑师锡南于1550至1557年在金角湾上方的山丘上为苏莱曼大帝建造了这座清真寺；两人都安葬在寺院花园的陵墓里。",
+    "hi": "महान वास्तुकार सिनान ने इसे 1550 से 1557 तक गोल्डन हॉर्न के ऊपर की पहाड़ी पर सुलेमान महान के लिए बनाया; दोनों इसके बाग़ के मक़बरों में दफ़न हैं।",
+    "ar": "بناه المعماري الكبير سنان للسلطان سليمان القانوني بين 1550 و1557 على التلّ المطل على القرن الذهبي؛ ويرقد كلاهما في أضرحة في حديقته."
+   }
+  },
+  {
+   "qid": "Q91274",
+   "lat": 41.02563,
+   "lon": 28.97421,
+   "type": "landmark",
+   "note": {
+    "en": "The Genoese built it in 1348 as part of the walls of their colony of Galata; legend says that in the 17th century Hezarfen Ahmed Çelebi flew from it across the Bosphorus with wings.",
+    "es": "Los genoveses la levantaron en 1348 como parte de las murallas de su colonia de Gálata; la leyenda dice que en el siglo XVII Hezarfen Ahmed Çelebi voló desde ella sobre el Bósforo con unas alas.",
+    "fr": "Les Génois l’élevèrent en 1348 dans les remparts de leur colonie de Galata ; la légende dit qu’au XVIIe siècle Hezarfen Ahmed Çelebi s’en envola au-dessus du Bosphore avec des ailes.",
+    "pt": "Os genoveses ergueram-na em 1348 como parte das muralhas da sua colónia de Gálata; a lenda diz que no século XVII Hezarfen Ahmed Çelebi voou dela sobre o Bósforo com umas asas.",
+    "it": "I genovesi la costruirono nel 1348 nelle mura della loro colonia di Galata; la leggenda dice che nel XVII secolo Hezarfen Ahmed Çelebi volò da qui sopra il Bosforo con delle ali.",
+    "de": "Die Genuesen bauten ihn 1348 als Teil der Mauern ihrer Kolonie Galata; der Legende nach flog Hezarfen Ahmed Çelebi im 17. Jahrhundert von hier mit Flügeln über den Bosporus.",
+    "ru": "Генуэзцы построили её в 1348 году в стенах своей колонии Галата; по легенде, в XVII веке Хезарфен Ахмед Челеби перелетел с неё на крыльях через Босфор.",
+    "zh": "热那亚人于1348年把它建为加拉塔殖民地城墙的一部分；传说17世纪时，赫扎尔芬·艾哈迈德·切莱比曾装上翅膀从塔上飞越博斯普鲁斯海峡。",
+    "hi": "जेनोआ वालों ने इसे 1348 में अपनी गलाता बस्ती की दीवारों के हिस्से के रूप में बनाया; कथा है कि 17वीं सदी में हेज़ारफ़ेन अहमद चेलेबी पंख लगाकर यहाँ से बॉस्फ़ोरस पार उड़े थे।",
+    "ar": "بناه الجنويون عام 1348 جزءًا من أسوار مستعمرتهم في غلطة؛ وتقول الأسطورة إن هزارفن أحمد جلبي طار منه بجناحين فوق البوسفور في القرن السابع عشر."
+   }
+  },
+  {
+   "qid": "Q274141",
+   "lat": 41.03911,
+   "lon": 29.00055,
+   "type": "landmark",
+   "note": {
+    "en": "In 1856 the sultans left Topkapı for this European-style palace, 600 metres long on the shore of the Bosphorus; Atatürk died here in 1938, and its clocks are stopped at 9.05.",
+    "es": "En 1856 los sultanes dejaron Topkapı por este palacio de estilo europeo de 600 metros a orillas del Bósforo; aquí murió Atatürk en 1938, y sus relojes están parados a las 9.05.",
+    "fr": "En 1856, les sultans quittèrent Topkapı pour ce palais de style européen, long de 600 mètres au bord du Bosphore ; Atatürk y mourut en 1938, et ses horloges sont arrêtées à 9 h 05.",
+    "pt": "Em 1856 os sultões trocaram Topkapı por este palácio de estilo europeu com 600 metros à beira do Bósforo; aqui morreu Atatürk em 1938, e os seus relógios estão parados às 9h05.",
+    "it": "Nel 1856 i sultani lasciarono Topkapı per questo palazzo in stile europeo lungo 600 metri sulla riva del Bosforo; qui morì Atatürk nel 1938, e i suoi orologi sono fermi alle 9.05.",
+    "de": "1856 verließen die Sultane den Topkapı für diesen 600 Meter langen Palast im europäischen Stil am Bosporusufer; Atatürk starb hier 1938, und seine Uhren stehen auf 9.05 Uhr.",
+    "ru": "В 1856 году султаны переехали из Топкапы в этот дворец европейского стиля длиной 600 метров на берегу Босфора; здесь в 1938 году умер Ататюрк, и часы во дворце остановлены на 9:05.",
+    "zh": "1856年苏丹们搬离托普卡帕宫，住进这座沿博斯普鲁斯海峡延伸600米的欧式宫殿；阿塔图尔克于1938年在这里去世，宫里的钟都停在9点05分。",
+    "hi": "1856 में सुल्तान तोपकापी छोड़कर बॉस्फ़ोरस किनारे 600 मीटर लंबे इस यूरोपीय शैली के महल में आ गए; अतातुर्क की 1938 में यहीं मृत्यु हुई, और इसकी घड़ियाँ 9:05 पर रुकी हैं।",
+    "ar": "عام 1856 ترك السلاطين طوب قابي إلى هذا القصر الأوروبي الطراز الممتد 600 متر على ضفة البوسفور؛ وفيه توفي أتاتورك عام 1938، وساعاته متوقفة عند التاسعة وخمس دقائق."
+   }
+  }
+ ]
+}
