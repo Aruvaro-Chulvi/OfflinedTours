@@ -36,3 +36,18 @@ Guided tours for **Wiki Flight** (a route of rings over real places, with the Wi
 - Article titles come from Wikidata (CC0). Map tiles on the website © OpenStreetMap contributors.
 
 Part of [Offlined](https://www.offlined.org) by Álvaro C. Chulvi.
+
+## Part of the Offlined ecosystem
+
+Offlined is a desktop app fed by several open repositories; the [ecosystem page](https://www.offlined.org/en/ecosystem/) shows how they fit together.
+
+- [Offlined](https://github.com/Aruvaro-Chulvi/OFFLINED) — the desktop app itself (README and issues).
+- [Offlined Addons](https://github.com/Aruvaro-Chulvi/OfflinedAddons) — add-ons and their SDK, for the app's **Addons** menu.
+- [Offlined Guided Tours](https://github.com/Aruvaro-Chulvi/OfflinedTours) (this repository) — guided tours for **Wiki Flight**.
+- [Offlined Landmarks 3D](https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D) — 3D landmarks for **Wiki Flight**.
+- [Offlined Sea 3D Models](https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels) — 3D shipwrecks and reefs for **Wiki Submarine**.
+- [Offlined Sea Charts](https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts) — OpenStreetMap lighthouses, buoys and beacons for **Seas and Oceans**.
+- [Offlined Seafloor](https://github.com/Aruvaro-Chulvi/OfflinedSeafloor) — GEBCO seafloor relief for **Seas and Oceans**.
+- [WikiClassroom](https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom) — interactive school courses for **WikiClassroom** (*WikiAula* in the Spanish app).
+- [WikiTrees](https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees) — Wikipedia topic trees for **WikiTrees** (*WikiÁrboles* in the Spanish app).
+- [offlined.org](https://www.offlined.org/) — the website: downloads, guides and news.
