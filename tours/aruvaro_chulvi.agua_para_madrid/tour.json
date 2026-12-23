@@ -12,43 +12,43 @@
  "i18n": {
   "en": {
    "title": "Water for Madrid",
-   "summary": "Fly over the dams of the Canal de Isabel II, which brings drinking water to Madrid: from the first dam of 1858, which leaked, to the great dams of the Lozoya, the Manzanares and the Aulencia, and on to the city itself."
+   "summary": "Fly over the dams of the Canal de Isabel II, which brings drinking water to Madrid: from the first dam of 1858, which leaked, to the great dams that hold back the river Lozoya among the hills."
   },
   "es": {
    "title": "Agua para Madrid",
-   "summary": "Sobrevuela las presas del Canal de Isabel II, que lleva el agua potable a Madrid: desde la primera presa de 1858, que perdía agua, hasta las grandes presas del Lozoya, el Manzanares y el Aulencia, y llega hasta la propia ciudad."
+   "summary": "Sobrevuela las presas del Canal de Isabel II, que lleva el agua potable a Madrid: desde la primera presa de 1858, que perdía agua, hasta las grandes presas que retienen el río Lozoya entre los montes."
   },
   "fr": {
    "title": "De l’eau pour Madrid",
-   "summary": "Survolez les barrages du Canal de Isabel II, qui apporte l’eau potable à Madrid : du premier barrage de 1858, qui fuyait, aux grands barrages du Lozoya, du Manzanares et de l’Aulencia, jusqu’à la ville elle-même."
+   "summary": "Survolez les barrages du Canal de Isabel II, qui apporte l’eau potable à Madrid : du premier barrage de 1858, qui fuyait, aux grands barrages qui retiennent le Lozoya au milieu des collines."
   },
   "pt": {
    "title": "Água para Madrid",
-   "summary": "Sobrevoa as barragens do Canal de Isabel II, que leva a água potável a Madrid: desde a primeira barragem de 1858, que perdia água, até às grandes barragens do Lozoya, do Manzanares e do Aulencia, e chega à própria cidade."
+   "summary": "Sobrevoa as barragens do Canal de Isabel II, que leva a água potável a Madrid: desde a primeira barragem de 1858, que perdia água, até às grandes barragens que retêm o rio Lozoya entre os montes."
   },
   "it": {
    "title": "Acqua per Madrid",
-   "summary": "Sorvola le dighe del Canal de Isabel II, che porta l’acqua potabile a Madrid: dalla prima diga del 1858, che perdeva acqua, alle grandi dighe del Lozoya, del Manzanares e dell’Aulencia, fino alla città stessa."
+   "summary": "Sorvola le dighe del Canal de Isabel II, che porta l’acqua potabile a Madrid: dalla prima diga del 1858, che perdeva acqua, alle grandi dighe che trattengono il fiume Lozoya tra le colline."
   },
   "de": {
    "title": "Wasser für Madrid",
-   "summary": "Überfliege die Staudämme des Canal de Isabel II, der Madrid mit Trinkwasser versorgt: vom ersten, undichten Damm von 1858 bis zu den großen Dämmen an Lozoya, Manzanares und Aulencia und weiter bis in die Stadt."
+   "summary": "Überfliege die Staudämme des Canal de Isabel II, der Madrid mit Trinkwasser versorgt: vom ersten, undichten Damm von 1858 bis zu den großen Dämmen, die den Fluss Lozoya zwischen den Hügeln stauen."
   },
   "ru": {
    "title": "Вода для Мадрида",
-   "summary": "Пролети над плотинами Канала Изабеллы II, который снабжает Мадрид питьевой водой: от первой, протекавшей плотины 1858 года до больших плотин на реках Лосойя, Мансанарес и Ауленсия и дальше — до самого города."
+   "summary": "Пролети над плотинами Канала Изабеллы II, который снабжает Мадрид питьевой водой: от первой, протекавшей плотины 1858 года до больших плотин, сдерживающих реку Лосойя среди холмов."
   },
   "zh": {
    "title": "马德里之水",
-   "summary": "飞越为马德里输送饮用水的伊莎贝尔二世运河沿线水坝：从1858年那座会漏水的第一座水坝，到洛索亚河、曼萨纳雷斯河和奥伦西亚河上的大坝，最后飞抵马德里城中。"
+   "summary": "飞越为马德里输送饮用水的伊莎贝尔二世运河沿线水坝：从1858年那座会漏水的第一座水坝，到群山之间拦住洛索亚河的大坝。"
   },
   "hi": {
    "title": "मैड्रिड के लिए पानी",
-   "summary": "मैड्रिड को पीने का पानी पहुँचाने वाली इसाबेल द्वितीय नहर के बाँधों के ऊपर उड़ें: 1858 के पहले बाँध से, जिससे पानी रिसता था, लोसोया, मांसानारेस और आउलेंसिया नदियों के बड़े बाँधों तक, और फिर शहर तक।"
+   "summary": "मैड्रिड को पीने का पानी पहुँचाने वाली इसाबेल द्वितीय नहर के बाँधों के ऊपर उड़ें: 1858 के पहले बाँध से, जिससे पानी रिसता था, पहाड़ियों के बीच लोसोया नदी को रोकने वाले बड़े बाँधों तक।"
   },
   "ar": {
    "title": "ماء لمدريد",
-   "summary": "حلّق فوق سدود قناة إيزابيل الثانية التي توصل مياه الشرب إلى مدريد: من السدّ الأول عام 1858 الذي كان يسرّب الماء، إلى السدود الكبيرة على أنهار لوثويا ومانثاناريس وأولينثيا، وصولًا إلى المدينة نفسها."
+   "summary": "حلّق فوق سدود قناة إيزابيل الثانية التي توصل مياه الشرب إلى مدريد: من السدّ الأول عام 1858 الذي كان يسرّب الماء، إلى السدود الكبيرة التي تحجز نهر لوثويا بين التلال."
   }
  },
  "stops": [
@@ -117,60 +117,6 @@
    "lat": 40.9854,
    "lon": -3.64937,
    "type": "waterbody"
-  },
-  {
-   "qid": "Q3373807",
-   "lat": 40.70652,
-   "lon": -3.81806,
-   "type": "waterbody",
-   "note": {
-    "en": "The new dam, 1,355 m long, was built in just 12 months and doubled the amount of water this reservoir can hold.",
-    "es": "La presa nueva, de 1355 m de largo, se construyó en solo 12 meses y duplicó el agua que puede guardar este embalse.",
-    "fr": "Le nouveau barrage, long de 1 355 m, fut construit en seulement 12 mois et doubla la quantité d’eau que peut contenir ce réservoir.",
-    "pt": "A nova barragem, com 1355 m de comprimento, foi construída em apenas 12 meses e duplicou a água que esta albufeira pode guardar.",
-    "it": "La nuova diga, lunga 1355 m, fu costruita in soli 12 mesi e raddoppiò l’acqua che questo bacino può contenere.",
-    "de": "Der neue, 1355 m lange Damm wurde in nur 12 Monaten gebaut und verdoppelte die Wassermenge, die dieser Stausee fassen kann.",
-    "ru": "Новую плотину длиной 1355 м построили всего за 12 месяцев, и она вдвое увеличила объём воды, который вмещает это водохранилище.",
-    "zh": "这座长1355米的新坝仅用12个月就建成，使这座水库的蓄水量翻了一番。",
-    "hi": "1,355 मीटर लंबा नया बाँध सिर्फ़ 12 महीनों में बना और इससे इस जलाशय में पानी रखने की क्षमता दोगुनी हो गई।",
-    "ar": "بُني السدّ الجديد، وطوله 1355 مترًا، في 12 شهرًا فقط، فضاعف كمية الماء التي يتسع لها هذا الخزان."
-   }
-  },
-  {
-   "qid": "Q8775397",
-   "lat": 40.5356,
-   "lon": -4.04709,
-   "type": "waterbody",
-   "note": {
-    "en": "Finished in 1976, this dam made of piled-up rocks was then the tallest of its kind in Spain.",
-    "es": "Terminada en 1976, esta presa hecha de rocas amontonadas era entonces la más alta de su tipo en España.",
-    "fr": "Achevé en 1976, ce barrage fait de roches entassées était alors le plus haut de son type en Espagne.",
-    "pt": "Terminada em 1976, esta barragem feita de rochas amontoadas era então a mais alta do seu tipo em Espanha.",
-    "it": "Terminata nel 1976, questa diga fatta di rocce ammucchiate era allora la più alta del suo tipo in Spagna.",
-    "de": "Dieser 1976 fertiggestellte Damm aus aufgeschütteten Felsblöcken war damals der höchste seiner Art in Spanien.",
-    "ru": "Достроенная в 1976 году, эта плотина из насыпанных камней была тогда самой высокой плотиной такого типа в Испании.",
-    "zh": "这座由堆石筑成的大坝于1976年完工，当时是西班牙同类水坝中最高的。",
-    "hi": "1976 में पूरा हुआ, ढेर किए गए पत्थरों से बना यह बाँध उस समय स्पेन में अपनी तरह का सबसे ऊँचा बाँध था।",
-    "ar": "اكتمل هذا السدّ المبني من صخور مكدّسة عام 1976، وكان حينها الأعلى من نوعه في إسبانيا."
-   }
-  },
-  {
-   "qid": "Q2407104",
-   "lat": 40.43931,
-   "lon": -3.70072,
-   "type": "landmark",
-   "note": {
-    "en": "On 24 June 1858, with Queen Isabel II present, Madrid celebrated in San Bernardo street the arrival of the first water brought from the Lozoya river.",
-    "es": "El 24 de junio de 1858, ante la reina Isabel II, Madrid celebró en la calle de San Bernardo la llegada de la primera agua traída desde el río Lozoya.",
-    "fr": "Le 24 juin 1858, en présence de la reine Isabelle II, Madrid fêta rue San Bernardo l’arrivée de la première eau venue du Lozoya.",
-    "pt": "A 24 de junho de 1858, perante a rainha Isabel II, Madrid celebrou na rua de San Bernardo a chegada da primeira água trazida do rio Lozoya.",
-    "it": "Il 24 giugno 1858, alla presenza della regina Isabella II, Madrid festeggiò in via San Bernardo l’arrivo della prima acqua portata dal fiume Lozoya.",
-    "de": "Am 24. Juni 1858 feierte Madrid in Anwesenheit von Königin Isabella II. in der Calle San Bernardo die Ankunft des ersten Wassers aus dem Fluss Lozoya.",
-    "ru": "24 июня 1858 года в присутствии королевы Изабеллы II Мадрид отпраздновал на улице Сан-Бернардо прибытие первой воды из реки Лосойя.",
-    "zh": "1858年6月24日，在伊莎贝尔二世女王的见证下，马德里在圣贝尔纳多街庆祝从洛索亚河引来的第一股水抵达城中。",
-    "hi": "24 जून 1858 को रानी इसाबेल द्वितीय की उपस्थिति में मैड्रिड ने सान बेर्नार्दो सड़क पर लोसोया नदी से लाए गए पहले पानी के आगमन का उत्सव मनाया।",
-    "ar": "في 24 يونيو 1858، وبحضور الملكة إيزابيل الثانية، احتفلت مدريد في شارع سان برناردو بوصول أول ماء جُلب من نهر لوثويا."
-   }
   }
  ]
 }

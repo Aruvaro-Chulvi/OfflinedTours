@@ -12,43 +12,43 @@
  "i18n": {
   "en": {
    "title": "The temples of Angkor",
-   "summary": "Over the forest of the Khmer capital: Angkor Wat, the hilltop temple of Phnom Bakheng, the gate of Angkor Thom with its stone faces, the smiling towers of the Bayon, the trees of Ta Prohm and the pink temple of Banteay Srei."
+   "summary": "Over the forest of the Khmer capital: Angkor Wat, the hilltop temple of Phnom Bakheng, the gate of Angkor Thom with its stone faces, the smiling towers of the Bayon and the trees of Ta Prohm."
   },
   "es": {
    "title": "Los templos de Angkor",
-   "summary": "Sobre la selva de la capital jemer: Angkor Wat, el templo-montaña de Phnom Bakheng, la puerta de Angkor Thom con sus rostros de piedra, las torres sonrientes del Bayón, los árboles de Ta Prohm y el templo rosado de Banteay Srei."
+   "summary": "Sobre la selva de la capital jemer: Angkor Wat, el templo-montaña de Phnom Bakheng, la puerta de Angkor Thom con sus rostros de piedra, las torres sonrientes del Bayón y los árboles de Ta Prohm."
   },
   "fr": {
    "title": "Les temples d’Angkor",
-   "summary": "Au-dessus de la forêt de la capitale khmère : Angkor Vat, le temple-montagne du Phnom Bakheng, la porte d’Angkor Thom et ses visages de pierre, les tours souriantes du Bayon, les arbres de Ta Prohm et le temple rose de Banteay Srei."
+   "summary": "Au-dessus de la forêt de la capitale khmère : Angkor Vat, le temple-montagne du Phnom Bakheng, la porte d’Angkor Thom et ses visages de pierre, les tours souriantes du Bayon et les arbres de Ta Prohm."
   },
   "pt": {
    "title": "Os templos de Angkor",
-   "summary": "Sobre a selva da capital khmer: Angkor Wat, o templo-montanha de Phnom Bakheng, a porta de Angkor Thom com os seus rostos de pedra, as torres sorridentes do Bayon, as árvores de Ta Prohm e o templo rosado de Banteay Srei."
+   "summary": "Sobre a selva da capital khmer: Angkor Wat, o templo-montanha de Phnom Bakheng, a porta de Angkor Thom com os seus rostos de pedra, as torres sorridentes do Bayon e as árvores de Ta Prohm."
   },
   "it": {
    "title": "I templi di Angkor",
-   "summary": "Sopra la foresta della capitale khmer: Angkor Wat, il tempio-montagna di Phnom Bakheng, la porta di Angkor Thom con i volti di pietra, le torri sorridenti del Bayon, gli alberi di Ta Prohm e il tempio rosa di Banteay Srei."
+   "summary": "Sopra la foresta della capitale khmer: Angkor Wat, il tempio-montagna di Phnom Bakheng, la porta di Angkor Thom con i volti di pietra, le torri sorridenti del Bayon e gli alberi di Ta Prohm."
   },
   "de": {
    "title": "Die Tempel von Angkor",
-   "summary": "Über dem Wald der Khmer-Hauptstadt: Angkor Wat, der Tempelberg Phnom Bakheng, das Tor von Angkor Thom mit seinen Steingesichtern, die lächelnden Türme des Bayon, die Bäume von Ta Prohm und der rosa Tempel Banteay Srei."
+   "summary": "Über dem Wald der Khmer-Hauptstadt: Angkor Wat, der Tempelberg Phnom Bakheng, das Tor von Angkor Thom mit seinen Steingesichtern, die lächelnden Türme des Bayon und die Bäume von Ta Prohm."
   },
   "ru": {
    "title": "Храмы Ангкора",
-   "summary": "Над лесом кхмерской столицы: Ангкор-Ват, храм-гора Пном-Бакхенг, ворота Ангкор-Тхома с каменными ликами, улыбающиеся башни Байона, деревья Та-Прома и розовый храм Бантеай-Срей."
+   "summary": "Над лесом кхмерской столицы: Ангкор-Ват, храм-гора Пном-Бакхенг, ворота Ангкор-Тхома с каменными ликами, улыбающиеся башни Байона и деревья Та-Прома."
   },
   "zh": {
    "title": "吴哥的寺庙",
-   "summary": "飞越高棉古都的森林：吴哥窟、巴肯山上的山顶寺庙、刻着石面像的吴哥城城门、巴戎寺的微笑佛塔、塔普伦寺的巨树，以及粉色的女王宫。"
+   "summary": "飞越高棉古都的森林：吴哥窟、巴肯山上的山顶寺庙、刻着石面像的吴哥城城门、巴戎寺的微笑佛塔，以及塔普伦寺的巨树。"
   },
   "hi": {
    "title": "अंकोर के मंदिर",
-   "summary": "ख़मेर राजधानी के जंगल के ऊपर: अंकोर वाट, नोम बाखेंग का पहाड़ी मंदिर, पत्थर के चेहरों वाला अंकोर थॉम का द्वार, बायोन की मुस्कुराती मीनारें, ता प्रोम के पेड़ और बांतेय स्रेई का गुलाबी मंदिर।"
+   "summary": "ख़मेर राजधानी के जंगल के ऊपर: अंकोर वाट, नोम बाखेंग का पहाड़ी मंदिर, पत्थर के चेहरों वाला अंकोर थॉम का द्वार, बायोन की मुस्कुराती मीनारें और ता प्रोम के पेड़।"
   },
   "ar": {
    "title": "معابد أنغكور",
-   "summary": "فوق غابة العاصمة الخميرية: أنغكور وات، ومعبد فنوم باخينغ على التلّ، وبوابة أنغكور توم بوجوهها الحجرية، وأبراج بايون المبتسمة، وأشجار تا بروم، ومعبد بانتياي سري الوردي."
+   "summary": "فوق غابة العاصمة الخميرية: أنغكور وات، ومعبد فنوم باخينغ على التلّ، وبوابة أنغكور توم بوجوهها الحجرية، وأبراج بايون المبتسمة، وأشجار تا بروم."
   }
  },
  "start": {
@@ -146,24 +146,6 @@
     "zh": "塔普伦寺建于1186年，原是一座寺院，如今基本保持被发现时的样子：巨大的木棉树和榕树用树根紧紧抱住墙垣。",
     "hi": "1186 में एक मठ के रूप में स्थापित इस मंदिर को लगभग वैसा ही छोड़ा गया जैसा यह मिला था: विशाल सेमल और अंजीर के पेड़ अपनी जड़ों से इसकी दीवारें जकड़े हैं।",
     "ar": "أُسس عام 1186 ديرًا، وتُرك تقريبًا كما وُجد: أشجار قطن حريري وتين عملاقة تطوّق جدرانه بجذورها."
-   }
-  },
-  {
-   "qid": "Q790099",
-   "lat": 13.59885,
-   "lon": 103.96296,
-   "type": "landmark",
-   "note": {
-    "en": "Consecrated in 967 to Shiva, this small temple of pink sandstone was built by courtiers, not by a king; it has some of the finest carvings in Khmer art.",
-    "es": "Consagrado a Shiva en 967, este pequeño templo de arenisca rosada lo construyeron cortesanos, no un rey; tiene algunas de las tallas más finas del arte jemer.",
-    "fr": "Consacré à Shiva en 967, ce petit temple de grès rose fut bâti par des courtisans et non par un roi ; il porte parmi les plus fines sculptures de l’art khmer.",
-    "pt": "Consagrado a Xiva em 967, este pequeno templo de arenito rosado foi construído por cortesãos, não por um rei; tem alguns dos entalhes mais finos da arte khmer.",
-    "it": "Consacrato a Shiva nel 967, questo piccolo tempio di arenaria rosa fu costruito da cortigiani, non da un re; ha alcuni degli intagli più fini dell’arte khmer.",
-    "de": "Dieser kleine Tempel aus rosa Sandstein wurde 967 Shiva geweiht und von Höflingen, nicht von einem König gebaut; er trägt einige der feinsten Reliefs der Khmer-Kunst.",
-    "ru": "Этот небольшой храм из розового песчаника, посвящённый Шиве в 967 году, построили придворные, а не царь; в нём одни из самых тонких резных работ кхмерского искусства.",
-    "zh": "这座粉色砂岩小庙于967年献给湿婆神，是由朝臣而不是国王建造的；它有高棉艺术中最精美的一些雕刻。",
-    "hi": "967 में शिव को समर्पित गुलाबी बलुआ पत्थर का यह छोटा मंदिर किसी राजा ने नहीं, दरबारियों ने बनवाया था; इसमें ख़मेर कला की कुछ सबसे बारीक नक़्क़ाशी है।",
-    "ar": "كُرّس هذا المعبد الصغير من الحجر الرملي الوردي لشيفا عام 967، وبناه رجال البلاط لا الملك؛ وفيه بعض أدق المنحوتات في الفن الخميري."
    }
   }
  ]

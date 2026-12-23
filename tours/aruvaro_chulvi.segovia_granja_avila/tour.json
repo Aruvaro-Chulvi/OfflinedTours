@@ -11,44 +11,44 @@
  "era": "early_modern",
  "i18n": {
   "en": {
-   "title": "Segovia, La Granja and Ávila",
-   "summary": "From the Roman aqueduct and the late Gothic cathedral of Segovia to its castle on the rock, the palaces of the first Bourbon kings at La Granja and Riofrío, and the walls and fortress cathedral of Ávila."
+   "title": "Segovia, La Granja and Riofrío",
+   "summary": "From the Roman aqueduct and the late Gothic cathedral of Segovia to its castle on the rock, and on to the palaces of the first Bourbon kings at La Granja and Riofrío."
   },
   "es": {
-   "title": "Segovia, La Granja y Ávila",
-   "summary": "Del acueducto romano y la catedral gótica tardía de Segovia a su alcázar sobre la roca, los palacios de los primeros Borbones en La Granja y Riofrío, y la muralla y la catedral fortaleza de Ávila."
+   "title": "Segovia, La Granja y Riofrío",
+   "summary": "Del acueducto romano y la catedral gótica tardía de Segovia a su alcázar sobre la roca, y de ahí a los palacios de los primeros Borbones en La Granja y Riofrío."
   },
   "fr": {
-   "title": "Ségovie, La Granja et Ávila",
-   "summary": "De l’aqueduc romain et de la cathédrale gothique tardive de Ségovie à son alcazar sur son rocher, des palais des premiers Bourbons à La Granja et Riofrío jusqu’aux remparts et à la cathédrale forteresse d’Ávila."
+   "title": "Ségovie, La Granja et Riofrío",
+   "summary": "De l’aqueduc romain et de la cathédrale gothique tardive de Ségovie à son alcazar sur son rocher, puis aux palais des premiers Bourbons à La Granja et Riofrío."
   },
   "pt": {
-   "title": "Segóvia, La Granja e Ávila",
-   "summary": "Do aqueduto romano e da catedral gótica tardia de Segóvia ao seu alcácer sobre a rocha, os palácios dos primeiros Bourbons em La Granja e Riofrío, e as muralhas e a catedral fortaleza de Ávila."
+   "title": "Segóvia, La Granja e Riofrío",
+   "summary": "Do aqueduto romano e da catedral gótica tardia de Segóvia ao seu alcácer sobre a rocha, e daí aos palácios dos primeiros Bourbons em La Granja e Riofrío."
   },
   "it": {
-   "title": "Segovia, La Granja e Ávila",
-   "summary": "Dall’acquedotto romano e dalla cattedrale tardogotica di Segovia al suo alcázar sulla roccia, ai palazzi dei primi Borbone a La Granja e Riofrío, fino alle mura e alla cattedrale fortezza di Ávila."
+   "title": "Segovia, La Granja e Riofrío",
+   "summary": "Dall’acquedotto romano e dalla cattedrale tardogotica di Segovia al suo alcázar sulla roccia, e poi ai palazzi dei primi Borbone a La Granja e Riofrío."
   },
   "de": {
-   "title": "Segovia, La Granja und Ávila",
-   "summary": "Vom römischen Aquädukt und der spätgotischen Kathedrale Segovias über den Alcázar auf seinem Felsen und die Paläste der ersten Bourbonen in La Granja und Riofrío bis zu Stadtmauer und Wehrkathedrale von Ávila."
+   "title": "Segovia, La Granja und Riofrío",
+   "summary": "Vom römischen Aquädukt und der spätgotischen Kathedrale Segovias zum Alcázar auf seinem Felsen und weiter zu den Palästen der ersten Bourbonen in La Granja und Riofrío."
   },
   "ru": {
-   "title": "Сеговия, Ла-Гранха и Авила",
-   "summary": "От римского акведука и позднеготического собора Сеговии к её алькасару на скале, дворцам первых Бурбонов в Ла-Гранхе и Риофрио, а затем к стенам и собору-крепости Авилы."
+   "title": "Сеговия, Ла-Гранха и Риофрио",
+   "summary": "От римского акведука и позднеготического собора Сеговии к её алькасару на скале, а затем к дворцам первых Бурбонов в Ла-Гранхе и Риофрио."
   },
   "zh": {
-   "title": "塞哥维亚、拉格兰哈与阿维拉",
-   "summary": "从塞哥维亚的古罗马引水渠和晚期哥特式大教堂，到矗立在岩石上的城堡，再到首批波旁国王在拉格兰哈和里奥弗里奥的宫殿，最后飞往阿维拉的城墙和堡垒式大教堂。"
+   "title": "塞哥维亚、拉格兰哈与里奥弗里奥",
+   "summary": "从塞哥维亚的古罗马引水渠和晚期哥特式大教堂，到矗立在岩石上的城堡，再到首批波旁国王在拉格兰哈和里奥弗里奥的宫殿。"
   },
   "hi": {
-   "title": "सेगोविया, ला ग्रान्ख़ा और आविला",
-   "summary": "सेगोविया के रोमन जलसेतु और उत्तर-गॉथिक गिरजाघर से चट्टान पर बने उसके किले तक, ला ग्रान्ख़ा और रियोफ़्रीओ में पहले बूर्बों राजाओं के महलों तक, और फिर आविला की शहरपनाह और क़िलेनुमा गिरजाघर तक।"
+   "title": "सेगोविया, ला ग्रान्ख़ा और रियोफ़्रीओ",
+   "summary": "सेगोविया के रोमन जलसेतु और उत्तर-गॉथिक गिरजाघर से चट्टान पर बने उसके किले तक, और फिर ला ग्रान्ख़ा और रियोफ़्रीओ में पहले बूर्बों राजाओं के महलों तक।"
   },
   "ar": {
-   "title": "شقوبية ولا غرانخا وآبلة",
-   "summary": "من القناة الرومانية والكاتدرائية القوطية المتأخرة في شقوبية إلى قصرها المحصّن فوق الصخرة، ثم قصور أوائل ملوك آل بوربون في لا غرانخا وريوفريو، وصولًا إلى أسوار آبلة وكاتدرائيتها الحصينة."
+   "title": "شقوبية ولا غرانخا وريوفريو",
+   "summary": "من القناة الرومانية والكاتدرائية القوطية المتأخرة في شقوبية إلى قصرها المحصّن فوق الصخرة، ثم إلى قصور أوائل ملوك آل بوربون في لا غرانخا وريوفريو."
   }
  },
  "stops": [
@@ -140,30 +140,6 @@
     "zh": "伊莎贝尔·法尔内塞王后下令修建了这座宫殿，但她1766年去世时从未在这里住过；如今宫殿周围的森林里有马鹿和黇鹿出没。",
     "hi": "रानी इसाबेल दे फ़ार्नेसियो ने यह महल बनवाया, लेकिन 1766 में उनकी मृत्यु हो गई और वे इसमें कभी नहीं रहीं; आज इसके आसपास के जंगल में हिरण घूमते हैं।",
     "ar": "أمرت الملكة إيزابيل فارنيزي ببناء هذا القصر، لكنها توفيت عام 1766 من دون أن تسكنه قط؛ واليوم تجول الأيائل في الغابة المحيطة به."
-   }
-  },
-  {
-   "qid": "Q3050235",
-   "lat": 40.65747,
-   "lon": -4.70729,
-   "type": "landmark"
-  },
-  {
-   "qid": "Q1402296",
-   "lat": 40.65583,
-   "lon": -4.69722,
-   "type": "landmark",
-   "note": {
-    "en": "This cathedral was planned as both a church and a fortress: the rounded back of its apse is one of the towers of the city wall.",
-    "es": "Esta catedral se proyectó a la vez como templo y fortaleza: la parte trasera redondeada de su ábside es uno de los cubos de la muralla.",
-    "fr": "Cette cathédrale fut conçue à la fois comme église et comme forteresse : l’arrière arrondi de son abside est l’une des tours du rempart.",
-    "pt": "Esta catedral foi pensada ao mesmo tempo como igreja e fortaleza: a parte de trás arredondada da sua abside é uma das torres da muralha.",
-    "it": "Questa cattedrale fu progettata insieme come chiesa e fortezza: il retro arrotondato della sua abside è una delle torri delle mura.",
-    "de": "Diese Kathedrale wurde zugleich als Kirche und als Festung geplant: Die runde Rückseite ihrer Apsis ist einer der Türme der Stadtmauer.",
-    "ru": "Этот собор задумывали одновременно как храм и как крепость: закруглённая задняя часть его апсиды — одна из башен городской стены.",
-    "zh": "这座大教堂当初被设计成既是教堂又是堡垒：它圆形的后殿背面就是城墙上的一座塔楼。",
-    "hi": "इस गिरजाघर को एक साथ चर्च और क़िले के रूप में बनाया गया था: इसके गोल पिछले हिस्से (एप्स) की दीवार शहरपनाह की एक बुर्ज है।",
-    "ar": "صُمّمت هذه الكاتدرائية لتكون كنيسة وحصنًا في آن واحد: فالجزء الخلفي المستدير من حنيتها هو أحد أبراج سور المدينة."
    }
   }
  ]

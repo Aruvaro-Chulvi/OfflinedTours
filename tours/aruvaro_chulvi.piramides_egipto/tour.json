@@ -11,44 +11,44 @@
  "era": "ancient",
  "i18n": {
   "en": {
-   "title": "The pyramids of Egypt: from Cairo to Meidum",
-   "summary": "From the Citadel of Cairo down the Nile valley: the Sphinx and the Great Pyramid of Giza, Djoser's step pyramid at Saqqara, the Red and Bent pyramids of Dahshur and the collapsed pyramid of Meidum: how the Egyptians learned to build pyramids."
+   "title": "The pyramids of Egypt: from Cairo to Dahshur",
+   "summary": "From the Citadel of Cairo to the desert's edge: the Sphinx and the Great Pyramid of Giza, Djoser's step pyramid at Saqqara and the Red and Bent pyramids of Dahshur: how the Egyptians learned to build pyramids."
   },
   "es": {
-   "title": "Las pirámides de Egipto: de El Cairo a Meidum",
-   "summary": "De la Ciudadela de El Cairo valle del Nilo abajo: la Esfinge y la Gran Pirámide de Guiza, la pirámide escalonada de Zoser en Saqqara, las pirámides Roja y Acodada de Dahshur y la pirámide derrumbada de Meidum: cómo aprendieron los egipcios a hacer pirámides."
+   "title": "Las pirámides de Egipto: de El Cairo a Dahshur",
+   "summary": "De la Ciudadela de El Cairo al borde del desierto: la Esfinge y la Gran Pirámide de Guiza, la pirámide escalonada de Zoser en Saqqara y las pirámides Roja y Acodada de Dahshur: cómo aprendieron los egipcios a hacer pirámides."
   },
   "fr": {
-   "title": "Les pyramides d’Égypte : du Caire à Meïdoum",
-   "summary": "De la Citadelle du Caire en descendant la vallée du Nil : le Sphinx et la grande pyramide de Gizeh, la pyramide à degrés de Djéser à Saqqarah, les pyramides rouge et rhomboïdale de Dahchour et la pyramide effondrée de Meïdoum : comment les Égyptiens apprirent à bâtir des pyramides."
+   "title": "Les pyramides d’Égypte : du Caire à Dahchour",
+   "summary": "De la Citadelle du Caire au bord du désert : le Sphinx et la grande pyramide de Gizeh, la pyramide à degrés de Djéser à Saqqarah et les pyramides rouge et rhomboïdale de Dahchour : comment les Égyptiens apprirent à bâtir des pyramides."
   },
   "pt": {
-   "title": "As pirâmides do Egito: do Cairo a Meidum",
-   "summary": "Da Cidadela do Cairo pelo vale do Nilo abaixo: a Esfinge e a Grande Pirâmide de Gizé, a pirâmide escalonada de Djoser em Saqqara, as pirâmides Vermelha e Curvada de Dahshur e a pirâmide desmoronada de Meidum: como os egípcios aprenderam a fazer pirâmides."
+   "title": "As pirâmides do Egito: do Cairo a Dahshur",
+   "summary": "Da Cidadela do Cairo à beira do deserto: a Esfinge e a Grande Pirâmide de Gizé, a pirâmide escalonada de Djoser em Saqqara e as pirâmides Vermelha e Curvada de Dahshur: como os egípcios aprenderam a fazer pirâmides."
   },
   "it": {
-   "title": "Le piramidi d’Egitto: dal Cairo a Meidum",
-   "summary": "Dalla Cittadella del Cairo giù per la valle del Nilo: la Sfinge e la Grande Piramide di Giza, la piramide a gradoni di Djoser a Saqqara, le piramidi Rossa e Romboidale di Dahshur e la piramide crollata di Meidum: come gli Egizi impararono a costruire piramidi."
+   "title": "Le piramidi d’Egitto: dal Cairo a Dahshur",
+   "summary": "Dalla Cittadella del Cairo al margine del deserto: la Sfinge e la Grande Piramide di Giza, la piramide a gradoni di Djoser a Saqqara e le piramidi Rossa e Romboidale di Dahshur: come gli Egizi impararono a costruire piramidi."
   },
   "de": {
-   "title": "Die Pyramiden Ägyptens: von Kairo nach Meidum",
-   "summary": "Von der Zitadelle Kairos das Niltal hinab: die Sphinx und die Große Pyramide von Gizeh, die Stufenpyramide des Djoser in Sakkara, die Rote und die Knickpyramide von Dahschur und die eingestürzte Pyramide von Meidum: wie die Ägypter Pyramiden bauen lernten."
+   "title": "Die Pyramiden Ägyptens: von Kairo nach Dahschur",
+   "summary": "Von der Zitadelle Kairos an den Rand der Wüste: die Sphinx und die Große Pyramide von Gizeh, die Stufenpyramide des Djoser in Sakkara und die Rote und die Knickpyramide von Dahschur: wie die Ägypter Pyramiden bauen lernten."
   },
   "ru": {
-   "title": "Пирамиды Египта: от Каира до Медума",
-   "summary": "От каирской Цитадели вниз по долине Нила: Сфинкс и пирамида Хеопса в Гизе, ступенчатая пирамида Джосера в Саккаре, Розовая и Ломаная пирамиды в Дахшуре и обрушившаяся пирамида в Медуме: как египтяне научились строить пирамиды."
+   "title": "Пирамиды Египта: от Каира до Дахшура",
+   "summary": "От каирской Цитадели к краю пустыни: Сфинкс и пирамида Хеопса в Гизе, ступенчатая пирамида Джосера в Саккаре, Розовая и Ломаная пирамиды в Дахшуре: как египтяне научились строить пирамиды."
   },
   "zh": {
-   "title": "埃及金字塔：从开罗到美杜姆",
-   "summary": "从开罗城堡沿尼罗河谷南下：吉萨的狮身人面像和大金字塔、萨卡拉的左塞尔阶梯金字塔、达赫舒尔的红色金字塔和弯曲金字塔，以及坍塌的美杜姆金字塔：看古埃及人如何学会建造金字塔。"
+   "title": "埃及金字塔：从开罗到达赫舒尔",
+   "summary": "从开罗城堡飞到沙漠边缘：吉萨的狮身人面像和大金字塔、萨卡拉的左塞尔阶梯金字塔，以及达赫舒尔的红色金字塔和弯曲金字塔：看古埃及人如何学会建造金字塔。"
   },
   "hi": {
-   "title": "मिस्र के पिरामिड: काहिरा से मैदूम तक",
-   "summary": "काहिरा के क़िले से नील घाटी में नीचे की ओर: गीज़ा का स्फ़िंक्स और महान पिरामिड, सक्कारा में जोसेर का सीढ़ीदार पिरामिड, दहशूर के लाल और मुड़े पिरामिड, और मैदूम का ढहा पिरामिड: मिस्रियों ने पिरामिड बनाना कैसे सीखा।"
+   "title": "मिस्र के पिरामिड: काहिरा से दहशूर तक",
+   "summary": "काहिरा के क़िले से रेगिस्तान के किनारे तक: गीज़ा का स्फ़िंक्स और महान पिरामिड, सक्कारा में जोसेर का सीढ़ीदार पिरामिड, और दहशूर के लाल और मुड़े पिरामिड: मिस्रियों ने पिरामिड बनाना कैसे सीखा।"
   },
   "ar": {
-   "title": "أهرامات مصر: من القاهرة إلى ميدوم",
-   "summary": "من قلعة القاهرة جنوبًا في وادي النيل: أبو الهول والهرم الأكبر في الجيزة، وهرم زوسر المدرّج في سقارة، والهرمان الأحمر والمنحني في دهشور، وهرم ميدوم المنهار: كيف تعلّم المصريون بناء الأهرامات."
+   "title": "أهرامات مصر: من القاهرة إلى دهشور",
+   "summary": "من قلعة القاهرة إلى حافة الصحراء: أبو الهول والهرم الأكبر في الجيزة، وهرم زوسر المدرّج في سقارة، والهرمان الأحمر والمنحني في دهشور: كيف تعلّم المصريون بناء الأهرامات."
   }
  },
  "start": {
@@ -164,24 +164,6 @@
     "zh": "它同样是为斯尼夫鲁建造的：建到一半时工匠把坡度放缓，也许是因为出现了裂缝，于是有了这个弯折；它的光滑外壳大部分仍然保留着。",
     "hi": "यह भी स्नेफ़्रू के लिए बना: आधी ऊँचाई पर निर्माताओं ने ढलान कम कर दी, शायद दरारें पड़ने के कारण, इसीलिए इसमें मोड़ है; इसकी चिकनी परत का बड़ा हिस्सा अब भी बचा है।",
     "ar": "بُني هو أيضًا لسنفرو: في منتصف ارتفاعه خفّف البنّاؤون الميل، ربما لأنه بدأ يتشقق، ومن هنا انحناؤه؛ وما زال يحتفظ بجزء كبير من كسوته الملساء."
-   }
-  },
-  {
-   "qid": "Q13444093",
-   "lat": 29.38837,
-   "lon": 31.15713,
-   "type": "landmark",
-   "note": {
-    "en": "Its outer casing slid down long ago, leaving a tower of steep steps standing on a hill of rubble; locals call it the false pyramid.",
-    "es": "Su revestimiento exterior se desplomó hace mucho y dejó una torre de escalones empinados sobre una colina de escombros; los lugareños la llaman la pirámide falsa.",
-    "fr": "Son revêtement extérieur a glissé il y a longtemps, laissant une tour à gradins abrupts sur une colline de décombres ; les habitants l’appellent la fausse pyramide.",
-    "pt": "O seu revestimento exterior desabou há muito, deixando uma torre de degraus íngremes sobre uma colina de escombros; os habitantes chamam-lhe a falsa pirâmide.",
-    "it": "Il suo rivestimento esterno è franato tanto tempo fa, lasciando una torre di gradoni ripidi su una collina di macerie; la gente del posto la chiama la falsa piramide.",
-    "de": "Ihre äußere Verkleidung rutschte vor langer Zeit ab und ließ einen Turm aus steilen Stufen auf einem Schutthügel zurück; die Einheimischen nennen sie die falsche Pyramide.",
-    "ru": "Её внешняя облицовка давно обрушилась, оставив башню из крутых ступеней на холме из обломков; местные жители называют её ложной пирамидой.",
-    "zh": "它的外层很久以前就滑落了，只剩一座陡峭的阶梯塔立在碎石堆成的小山上；当地人称它为「假金字塔」。",
-    "hi": "इसकी बाहरी परत बहुत पहले खिसक गई, और मलबे के टीले पर खड़ी खड़ी सीढ़ियों वाली एक मीनार बची रह गई; स्थानीय लोग इसे नक़ली पिरामिड कहते हैं।",
-    "ar": "انهارت كسوته الخارجية منذ زمن بعيد، فبقي برج من درجات شديدة الانحدار فوق تلّ من الركام؛ ويسميه أهل المنطقة الهرم الكذّاب."
    }
   }
  ]
