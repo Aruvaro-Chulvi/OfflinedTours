@@ -48,7 +48,7 @@ Texts are plain text: no links, no `< > { } [ ] |`.
 | `type` | no | The colour of the ring: `landmark` (default), `city`, `mountain`, `river`, `waterbody`, `isle`, `edu`, `railwaystation`, `forest`, `glacier`, `event`. |
 | `note` | no | One sentence from the guide (up to 220 characters), shown when the ring is crossed. If there is a note, it goes in the 10 languages. |
 
-- Up to **80 km between two stops in a row** (a note above 40 km) and up to 600 km in total.
+- Up to **15 km between two stops in a row**.
 - A stop without an article in a language is skipped in that language. With fewer than 3 stops in a language, the tour is not offered in it.
 
 ## The 10 languages

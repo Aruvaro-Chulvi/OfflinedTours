@@ -9,7 +9,7 @@ const TYPES = ["landmark", "city", "mountain", "river", "waterbody", "isle", "ed
 const LICENSES = ["CC-BY-4.0", "CC0-1.0"];
 const THEMES = ["history", "art", "nature", "science", "religion", "coast", "cities", "culture"];
 const ERAS = ["prehistory", "ancient", "medieval", "early_modern", "c19", "c20"];
-const MAX_LEG = 80, WARN_LEG = 40, MAX_TOTAL = 600;
+const MAX_LEG = 15, MAX_TOTAL = 600;
 const MIN_STOPS = 3, MAX_STOPS = 25, MAX_START = 30, MIN_PER_LANG = 3;
 const MAX_TITLE = 80, MAX_SUMMARY = 300, MAX_NOTE = 220, MAX_AUTHOR = 60;
 const SLUG_RX = /^[a-z0-9_]{2,40}$/, QID_RX = /^Q[1-9][0-9]{0,11}$/;
@@ -88,8 +88,7 @@ function legs(pts, E, W, start) {
   if (start) { const d0 = km(start, pts[0]); total += d0; if (d0 > MAX_START) E.push(`The start is ${d0.toFixed(0)} km from the first stop (at most ${MAX_START}).`); }
   for (let i = 1; i < pts.length; i++) {
     const d = km(pts[i - 1], pts[i]); total += d;
-    if (d > MAX_LEG) E.push(`From stop ${i} to stop ${i + 1} there are ${d.toFixed(0)} km (at most ${MAX_LEG}).`);
-    else if (d > WARN_LEG) W.push(`From stop ${i} to stop ${i + 1} there are ${d.toFixed(0)} km: a long leg.`);
+    if (d > MAX_LEG) E.push(`From stop ${i} to stop ${i + 1} there are ${d.toFixed(1)} km (at most ${MAX_LEG}).`);
   }
   if (total > MAX_TOTAL) E.push(`The tour is ${total.toFixed(0)} km long (at most ${MAX_TOTAL}).`);
   return Math.round(total * 10) / 10;

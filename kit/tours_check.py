@@ -40,8 +40,7 @@ LICENSES = {"CC-BY-4.0": ("CC BY 4.0", "https://creativecommons.org/licenses/by/
 
 MAX_FILE_BYTES = 256 * 1024
 MIN_STOPS, MAX_STOPS = 3, 25
-MAX_LEG_KM = 80.0                                 # between two stops in a row
-WARN_LEG_KM = 40.0
+MAX_LEG_KM = 15.0                                 # between two stops in a row
 MAX_START_KM = 30.0                               # from the start to the first stop
 MAX_TOTAL_KM = 600.0
 MIN_STOPS_PER_LANG = 3                            # fewer stops with an article → hidden in that language
@@ -251,9 +250,7 @@ def legs_check(pts: list, rep: Report, start=None) -> float:
         d = km(pts[i - 1], pts[i])
         total += d
         if d > MAX_LEG_KM:
-            rep.err(f"From stop {i} to stop {i + 1} there are {d:.0f} km (at most {MAX_LEG_KM:.0f} km between two stops).")
-        elif d > WARN_LEG_KM:
-            rep.warn(f"From stop {i} to stop {i + 1} there are {d:.0f} km: a long leg.")
+            rep.err(f"From stop {i} to stop {i + 1} there are {d:.1f} km (at most {MAX_LEG_KM:.0f} km between two stops).")
         elif d < 0.3:
             rep.warn(f"Stops {i} and {i + 1} are only {d * 1000:.0f} m apart: the rings may overlap.")
     if total > MAX_TOTAL_KM:

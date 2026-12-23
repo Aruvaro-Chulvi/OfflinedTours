@@ -13,8 +13,7 @@ Make a guided tour for Wiki Flight in Offlined ("game": "flight") in the JSON fo
 https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/kit/FORMAT.md
 
 Rules:
-- 3 to 25 stops, in a sensible visiting order: at most 80 km between two stops in a row
-  and 600 km in total.
+- 3 to 25 stops, in a sensible visiting order: at most 15 km between two stops in a row.
 - Each stop has the real Wikidata id ("qid") of the place and its coordinates
   (lat, lon) in decimal degrees. Use only Wikidata ids you are sure of; never invent one.
 - "slug": a short id in lowercase a-z, 0-9 and _.
